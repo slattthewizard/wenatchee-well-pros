@@ -706,7 +706,8 @@
   },
   {
     "draft": "drafts/metallic-taste-well-water-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-02T12:44:09.501733Z"
   },
   {
     "draft": "drafts/well-water-smells-like-sewage-2026-09-27.md",
