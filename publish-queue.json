@@ -711,7 +711,8 @@
   },
   {
     "draft": "drafts/well-water-smells-like-sewage-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-04T22:13:12.207073Z"
   },
   {
     "draft": "drafts/salty-well-water-2026-09-27.md",
