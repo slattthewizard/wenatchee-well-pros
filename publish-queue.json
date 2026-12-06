@@ -716,7 +716,8 @@
   },
   {
     "draft": "drafts/salty-well-water-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-06T22:06:24.068953Z"
   },
   {
     "draft": "drafts/high-ph-well-water-2026-09-27.md",
