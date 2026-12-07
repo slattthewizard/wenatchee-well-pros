@@ -31,7 +31,7 @@ Nitrate is a form of nitrogen, and nitrogen is what makes things grow. That's th
 
 Decades of fertilizer, both synthetic and manure, have left nitrogen in the soil. Irrigation water carries it down through that soil and into the aquifer. Once it's in the groundwater, it moves with the water, sometimes for miles, sometimes for decades.
 
-Add in rural septic systems and livestock operations, and you've got three steady nitrate sources sitting on top of the same aquifers that feed our wells. Grant County sits inside the Columbia Basin Groundwater Management Area, which was created specifically because of nitrate contamination. This isn't a theoretical risk. The Washington Department of Health tracks nitrate as one of the most common contaminants in the state's groundwater, and you can read their guidance at [doh.wa.gov](https://doh.wa.gov/community-and-environment/contaminants/nitrate).
+Add in rural septic systems and livestock operations, and you've got three steady nitrate sources sitting on top of the same aquifers that feed our wells. Grant County sits inside the Columbia Basin Groundwater Management Area, which was created specifically because of nitrate contamination. This isn't a theoretical risk. The Washington Department of Health tracks nitrate as one of the most common contaminants in the state's groundwater, and you can read their guidance at [doh.wa.gov](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/nitrate).
 
 Shallow wells get hit hardest. If your well is less than 100 feet deep, sits downhill from orchard ground, or is within a few hundred feet of a septic drainfield or corral, your odds of elevated nitrate go up fast.
 

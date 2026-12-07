@@ -51,7 +51,7 @@ A few practical takeaways:
 - **Multiple PFAS compounds can add up.** Labs often test for a panel of 18 to 40+ individual PFAS chemicals. A handful of low results can combine into a meaningful total exposure.
 - **Guidance keeps evolving.** Because this is a newer and fast-moving area of drinking water science, it's worth rechecking DOH and EPA guidance every year or two rather than relying on old numbers.
 
-For current numbers and a plain-language explanation, the [Washington State Department of Health's PFAS page](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/pfas) and the [EPA's PFAS drinking water resources](https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas) are both kept current.
+For current numbers and a plain-language explanation, the [Washington State Department of Health's PFAS page](https://doh.wa.gov/community-and-environment/contaminants/pfas/household-drinking-water) and the [EPA's PFAS drinking water resources](https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas) are both kept current.
 
 Denise, who lives outside Cashmere on a well her family has used for three generations, told us she'd never even heard of PFAS until her daughter mentioned the new EPA rule. She ordered a panel test out of curiosity more than worry. It came back with two PFAS compounds detected, both below the federal limits but not zero. She didn't need treatment, but she now retests every couple of years just to keep an eye on the trend. That's the right instinct. A single clean test isn't a lifetime guarantee, especially near an evolving plume.
 

@@ -119,7 +119,7 @@ We inspect a lot of pump houses between October and March. The same five problem
 
 One more thing worth saying: if the pipes between the pump house and your home run shallow, insulating the building won't protect them. Supply lines in our area should be buried at least 4 feet down. If yours freeze underground, that's a different fix, covered in our guide to [thawing and preventing frozen well pipes](/blog/frozen-well-pipes/).
 
-For broader cold-weather guidance on protecting private well systems, the EPA's [private well owner resources](https://www.epa.gov/privatewells) are solid, and the [Washington State Department of Health's private well pages](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) cover state-specific maintenance and water safety basics.
+For broader cold-weather guidance on protecting private well systems, the EPA's [private well owner resources](https://www.epa.gov/privatewells) are solid, and the [Washington State Department of Health's private well pages](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) cover state-specific maintenance and water safety basics.
 
 ## Frequently Asked Questions
 

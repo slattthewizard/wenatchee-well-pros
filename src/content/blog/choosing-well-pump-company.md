@@ -53,7 +53,7 @@ In Washington, anyone constructing or altering a well, and that includes some pu
 
 Ask for a certificate of liability insurance. A pump truck parked over your wellhead is heavy equipment on your property. If a boom drops or a casing gets cracked and the company isn't insured, that bill can land on you.
 
-One more local check that costs nothing: ask how long they've worked wells in Chelan, Douglas, and Grant counties. Our aquifers, well depths, and water chemistry are specific. A crew that knows the difference between a 150-foot valley well in Monitor and a 500-foot basalt well above Chelan will size and spec your system better. The [Washington Department of Health's private well guidance](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) is a good free resource if you want background on how private wells are supposed to be maintained in this state.
+One more local check that costs nothing: ask how long they've worked wells in Chelan, Douglas, and Grant counties. Our aquifers, well depths, and water chemistry are specific. A crew that knows the difference between a 150-foot valley well in Monitor and a 500-foot basalt well above Chelan will size and spec your system better. The [Washington Department of Health's private well guidance](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) is a good free resource if you want background on how private wells are supposed to be maintained in this state.
 
 If you want to see how we answer these questions ourselves, [request a free estimate](/#contact) and put us on the spot. We don't mind.
 

@@ -118,7 +118,7 @@ Older farmhouses around Cashmere, Chelan, and the Wenatchee Valley also tend to 
 
 And our hard, mineral-heavy groundwater ages rubber components, check valve seats and pressure tank bladders included, faster than soft water would. A check valve that might last 12 years elsewhere can start slamming instead of closing smoothly by year 7 or 8 out here.
 
-The Washington State Department of Health tracks private well use across the state and offers general system maintenance guidance worth reviewing if you're on a private well, available through their [private wells program](https://doh.wa.gov/community-and-environment/drinking-water/private-wells). The EPA's [private well owner resources](https://www.epa.gov/privatewells) also cover basic annual system checks that catch problems like this before they cause damage.
+The Washington State Department of Health tracks private well use across the state and offers general system maintenance guidance worth reviewing if you're on a private well, available through their [private wells program](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water). The EPA's [private well owner resources](https://www.epa.gov/privatewells) also cover basic annual system checks that catch problems like this before they cause damage.
 
 ## When to Call a Pro Instead of DIY
 

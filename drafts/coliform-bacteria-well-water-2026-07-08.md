@@ -42,7 +42,7 @@ Lab reports use these terms almost interchangeably in conversation, but they mea
 
 Total coliform alone, without E. coli or fecal coliform, is by far the most common scenario on private wells around here. It usually traces back to something mechanical: a cracked well cap, a missing vent screen, or a casing seam that lets rain or snowmelt trickle down into the casing. It's annoying, but it's rarely a health crisis on its own.
 
-This is also how the EPA's own rules treat it. The federal Revised Total Coliform Rule uses total coliform as an indicator test precisely because it's a reliable early warning for the presence of other, harder-to-test-for pathogens. You can read the full standard at the [EPA's page on the Revised Total Coliform Rule](https://www.epa.gov/dwreginfo/revised-total-coliform-rule).
+This is also how the EPA's own rules treat it. The federal Revised Total Coliform Rule uses total coliform as an indicator test precisely because it's a reliable early warning for the presence of other, harder-to-test-for pathogens. You can read the full standard at the [EPA's page on the Revised Total Coliform Rule](https://www.epa.gov/dwreginfo/revised-total-coliform-rule-and-total-coliform-rule).
 
 ## Where Coliform Bacteria in Well Water Comes From Around Here
 

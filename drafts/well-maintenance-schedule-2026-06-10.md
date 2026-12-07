@@ -111,7 +111,7 @@ Call a professional when:
 - Anything electrical is involved beyond flipping a breaker. Well pumps run on 240 volts. Don't open control boxes or splice wiring.
 - The pump needs to come out of the well. Pulling a pump from 200 feet down takes equipment and experience, and a dropped pump turns a repair into a recovery job.
 - Your water tests positive for bacteria. Shock chlorination needs to be done right, with the right concentration and contact time, or it doesn't work.
-- The well casing or cap is damaged. That's your aquifer's last line of defense, and Washington has rules about well construction and repair through the [Department of Ecology](https://ecology.wa.gov/regulations-permits/permits-certifications/wells).
+- The well casing or cap is damaged. That's your aquifer's last line of defense, and Washington has rules about well construction and repair through the [Department of Ecology](https://ecology.wa.gov/water-shorelines/water-supply/wells).
 - You've lost water entirely. Diagnosing no-water situations means working through power, switch, tank, pump, and well in order, and a pro does it in an hour.
 
 There's no shame in the phone call. The most expensive repairs we see are the ones where somebody almost fixed it themselves.

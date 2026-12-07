@@ -53,7 +53,7 @@ A few things worth knowing about that number:
 - **Long-term exposure is the concern.** Drinking arsenic at low levels for years is linked to increased risk of skin, bladder, and lung cancers, plus cardiovascular and skin effects. One glass of 15 ppb water won't hurt you. Twenty years of it is the problem.
 - **Results between 5 and 10 ppb deserve a retest.** Arsenic levels can shift with the seasons and with how hard the aquifer is being pumped. One sample is a snapshot, not the whole movie.
 
-The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/arsenic) recommends every private well owner test for arsenic at least once, and retest if anything about the well changes.
+The [Washington State Department of Health](https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well) recommends every private well owner test for arsenic at least once, and retest if anything about the well changes.
 
 Marcus and Jenna found this out the practical way. They were buying a 1970s house on two acres outside Leavenworth last spring, on land that was orchard a lifetime ago. Their lender didn't require an arsenic test, but their inspector suggested one. It came back at 14 ppb. They negotiated a $2,000 credit at closing and installed treatment for less than that. Without the test, they'd have been drinking that water for years without a clue. If you're in that situation, our guide to [well inspections when buying a home](/blog/well-inspection-buying-home/) covers what else to check.
 

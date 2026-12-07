@@ -25,7 +25,7 @@ Wells drilled deeper into basalt formations tend to show more fluoride than shal
 
 ## Fluoride in Well Water vs. City Water: What's the Difference
 
-City water systems that fluoridate control the dose. Municipal treatment plants dial fluoride to the level public health agencies recommend for cavity prevention, currently 0.7 milligrams per liter (mg/L), and they monitor it constantly. Learn more from the [CDC's overview of community water fluoridation](https://www.cdc.gov/fluoridation/basics/index.html).
+City water systems that fluoridate control the dose. Municipal treatment plants dial fluoride to the level public health agencies recommend for cavity prevention, currently 0.7 milligrams per liter (mg/L), and they monitor it constantly. Learn more from the [CDC's overview of community water fluoridation](https://www.cdc.gov/fluoridation/about/index.html).
 
 Well water has no such control. Whatever concentration is naturally in your aquifer is what comes out of your tap, whether that's zero or well above what's considered safe. Nobody's adjusting it, and nobody's watching it change over time unless you test it yourself.
 

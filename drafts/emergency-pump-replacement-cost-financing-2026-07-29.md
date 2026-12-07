@@ -87,7 +87,7 @@ What you can do yourself is check the breaker panel, confirm the pressure switch
 
 Once the wiring, the wellhead, or anything down the hole is involved, that's a job for a licensed crew. Our [well pump replacement team](/well-pump-replacement-wenatchee/) and our [emergency well service](/emergency-well-service-wenatchee/) line cover Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake around the clock, and every quote is free before you agree to anything.
 
-While the well is open for the replacement, it's also a smart moment to test your water. The Washington State Department of Health recommends private well owners [test annually](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) for bacteria and nitrates, and if a technician is already on site, adding that test costs far less than a separate visit later.
+While the well is open for the replacement, it's also a smart moment to test your water. The Washington State Department of Health recommends private well owners [test annually](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) for bacteria and nitrates, and if a technician is already on site, adding that test costs far less than a separate visit later.
 
 If you're dealing with a dead pump and no clear plan for the bill, call us at [(509) 300-5151](tel:+15093005151) or [request a free estimate](/#contact). We'll give you a straight number, tell you honestly what insurance or a home warranty might cover, and walk you through financing if that's what gets your water back on today.
 

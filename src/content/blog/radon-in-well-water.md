@@ -45,9 +45,9 @@ That's also why radon in well water and radon in your home's air are two separat
 
 ## Is There a Safe Radon in Well Water Level?
 
-Here's where radon gets messier than arsenic or nitrates. The EPA has never finalized a nationwide legal limit for [radon in drinking water](https://www.epa.gov/radon/radon-drinking-water), though it has proposed standards over the years, generally in the range of 300 picocuries per liter (pCi/L), with a higher allowance of 4,000 pCi/L for water systems that also run an active program to address radon in indoor air.
+Here's where radon gets messier than arsenic or nitrates. The EPA has never finalized a nationwide legal limit for [radon in drinking water](https://www.epa.gov/reg-flex/sbar-panel-national-primary-drinking-water-regulations-radon), though it has proposed standards over the years, generally in the range of 300 picocuries per liter (pCi/L), with a higher allowance of 4,000 pCi/L for water systems that also run an active program to address radon in indoor air.
 
-Washington doesn't regulate radon in private well water either, though the [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/radon) publishes general guidance for well owners who want to test. That leaves you working from guidance rather than a hard legal cutoff:
+Washington doesn't regulate radon in private well water either, though the [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) publishes general guidance for well owners who want to test. That leaves you working from guidance rather than a hard legal cutoff:
 
 - **Under 300 pCi/L:** Generally considered lower risk from the water itself, though it's still worth checking your home's indoor air separately.
 - **300 to 4,000 pCi/L:** A gray zone. Many water treatment professionals recommend addressing it, especially if your indoor air radon is also elevated.

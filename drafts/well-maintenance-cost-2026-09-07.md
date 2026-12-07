@@ -91,7 +91,7 @@ Four things do most of the work.
 
 **Do not let small electrical faults ride.** A breaker that trips "only sometimes" or a pump that hums before it starts is a $200 to $450 control box or capacitor problem today. Ignored, it is a burned motor and a pump pull.
 
-**Keep records.** Well depth, pump horsepower, install date, gauge readings, and the last water test. It shortens every future diagnosis, which means you pay for less diagnostic time. Washington keeps well construction records and rules through the [Department of Ecology](https://ecology.wa.gov/regulations-permits/permits-certifications/wells), and your well log is worth tracking down if you do not have it.
+**Keep records.** Well depth, pump horsepower, install date, gauge readings, and the last water test. It shortens every future diagnosis, which means you pay for less diagnostic time. Washington keeps well construction records and rules through the [Department of Ecology](https://ecology.wa.gov/water-shorelines/water-supply/wells), and your well log is worth tracking down if you do not have it.
 
 Some work genuinely needs a rig and a crew: pulling a submersible from a deep well, repairing casing, or anything that involves opening the well itself. That is not a homeowner job and it is not a handyman job, both for safety and because the well is your drinking water supply.
 

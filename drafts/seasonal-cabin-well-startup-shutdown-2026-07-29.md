@@ -73,7 +73,7 @@ A well that sat closed all winter should get tested before anyone drinks from it
 
 A positive test after a long closure doesn't mean the well is ruined. It usually means the water needs the same shock chlorination process used for any coliform hit, and cabins that sit closed for a full season are exactly the situation where a shock treatment before closing up in the fall pays for itself. Doing it going into the closure means you're not starting the season with a boil-water guess and a two-week wait on a retest before your first weekend up there.
 
-The [Washington Department of Health's private well guidance](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) covers testing frequency and what results mean for private well owners, and it's worth bookmarking if you manage a well you only visit part of the year. The [EPA's private well page](https://www.epa.gov/privatewells) has similar guidance if you're comparing recommendations across sources.
+The [Washington Department of Health's private well guidance](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) covers testing frequency and what results mean for private well owners, and it's worth bookmarking if you manage a well you only visit part of the year. The [EPA's private well page](https://www.epa.gov/privatewells) has similar guidance if you're comparing recommendations across sources.
 
 ## When to Call a Professional Instead of Doing It Yourself
 

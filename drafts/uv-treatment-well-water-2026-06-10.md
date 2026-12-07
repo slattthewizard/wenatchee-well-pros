@@ -17,7 +17,7 @@ In this guide, we'll walk through how UV systems actually work, what they kill a
 
 Private wells in Chelan, Douglas, and Grant counties deal with a specific set of problems. Spring snowmelt pushes surface water down through fractured rock. Orchard irrigation keeps soil saturated for months. Older wells, and we have plenty of them, often have cracked caps or shallow casings that let runoff seep in.
 
-The result is predictable. A well that tests clean in February can test positive for total coliform in May. The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) recommends testing private wells for bacteria at least once a year, and after any flooding or work on the well. Most folks don't.
+The result is predictable. A well that tests clean in February can test positive for total coliform in May. The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) recommends testing private wells for bacteria at least once a year, and after any flooding or work on the well. Most folks don't.
 
 Marcy in Cashmere learned this the hard way. She bought a 1970s orchard house in 2024 and the well tested positive for total coliform that first spring. She shock chlorinated it herself, about $40 in supplies and a full weekend of work. The retest came back clean. Then the August test came back positive again. After the second shock treatment failed to hold through fall, she had us install a UV system for $1,450. Every test since has been clean.
 

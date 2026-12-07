@@ -147,7 +147,7 @@ You can handle filters, aerators, and reading gauges. Call a professional when a
 
 A breaker that trips repeatedly means the pump motor is drawing too much current, and resetting it over and over can finish the motor off. Sediment plus low pressure can mean a failing pump stirring up the well or a [sand and sediment problem](/blog/well-water-sediment/) that needs screening or treatment, not just patience.
 
-Water quality matters here too. A system that's been limping along at low pressure, or sat partially drained during repairs, is worth testing afterward. The Washington State Department of Health recommends private well owners [test their water at least annually](https://doh.wa.gov/community-and-environment/drinking-water/private-wells), and pressure work is a natural time to do it.
+Water quality matters here too. A system that's been limping along at low pressure, or sat partially drained during repairs, is worth testing afterward. The Washington State Department of Health recommends private well owners [test their water at least annually](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water), and pressure work is a natural time to do it.
 
 If you're seeing any of the red flags above, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) handles diagnosis and repair across the whole valley, and if your tank is the problem, [pressure tank replacement](/pressure-tank-replacement-wenatchee/) is usually a same-day job. We're licensed and insured in Washington, estimates are free, and we answer the phone 24/7 because no-water emergencies don't keep business hours. Call [(509) 300-5151](tel:+15093005151) and talk to someone who's pulled pumps in your zip code.
 

@@ -73,7 +73,7 @@ You can sometimes hear it: a faint hum near the pressure tank that never stops. 
 
 Sand or sediment in your water often means the pump has dropped near the bottom of the well, the intake screen has failed, or the well itself is degrading. Sand is brutal on a pump. It acts like liquid sandpaper on the impellers, and once erosion starts, output falls fast.
 
-Cloudy water that clears after a minute can also point to air in the system, which loops back to sign number one. Either way, water that suddenly looks different deserves attention, both for your pump's sake and your family's. The [Washington State Department of Health recommends private well owners test their water at least once a year](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) regardless.
+Cloudy water that clears after a minute can also point to air in the system, which loops back to sign number one. Either way, water that suddenly looks different deserves attention, both for your pump's sake and your family's. The [Washington State Department of Health recommends private well owners test their water at least once a year](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) regardless.
 
 ### 6. An electric bill that creeps up for no reason
 

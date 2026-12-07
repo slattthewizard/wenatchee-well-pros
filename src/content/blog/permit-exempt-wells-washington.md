@@ -37,7 +37,7 @@ Two things people miss:
 
 **It's still a water right.** Your exempt well carries a real, legal water right with a priority date, the date you first put the water to beneficial use. It can be regulated in a drought just like any other right, and junior rights yield to senior ones. It can also be relinquished if you stop using it for five or more years without a valid excuse.
 
-**It's exempt from the permit, not from regulation.** You still have to use a licensed driller, follow the state well construction standards in Chapter 173-160 WAC, file a Notice of Intent with Ecology before drilling, and stay inside the use limits below. Ecology's own [permit-exempt well page](https://ecology.wa.gov/water-shorelines/water-supply/water-rights/permit-exempt-wells) is worth ten minutes of your time before you spend a dime.
+**It's exempt from the permit, not from regulation.** You still have to use a licensed driller, follow the state well construction standards in Chapter 173-160 WAC, file a Notice of Intent with Ecology before drilling, and stay inside the use limits below. Ecology's own [permit-exempt well page](https://ecology.wa.gov/water-shorelines/water-supply/water-rights/groundwater-permit-exemption) is worth ten minutes of your time before you spend a dime.
 
 ## The Four Uses the Groundwater Exemption Covers
 
@@ -97,7 +97,7 @@ And if you're buying a place that already has a well, get the whole system evalu
 1. **Confirm water availability for your basin.** County planning plus Ecology. This is the Hirst homework, and the county will require it for your building permit under RCW 19.27.097.
 2. **Hire a licensed well driller.** Required by state law, no exceptions for "my cousin has an excavator."
 3. **File the Notice of Intent.** Your driller files it with Ecology at least 72 hours before drilling, with a $200 fee per well.
-4. **Check setbacks.** Generally 100 feet from septic drainfields, 50 feet from septic tanks, and required distances from property lines and livestock areas. The Department of Health's [private well guidance](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) lays these out.
+4. **Check setbacks.** Generally 100 feet from septic drainfields, 50 feet from septic tanks, and required distances from property lines and livestock areas. The Department of Health's [private well guidance](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) lays these out.
 
 ### After the well is in
 

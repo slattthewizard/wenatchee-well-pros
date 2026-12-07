@@ -92,7 +92,7 @@ Ice storms and heavy snow knock out power across Chelan, Douglas, and Grant coun
 
 ### Test your water while you're at it
 
-Fall is also the right time for an annual water test, since you're already paying attention to the system. The EPA recommends private well owners [test their water at least once a year](https://www.epa.gov/privatewells), and the [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) has good guidance specific to our state's private wells.
+Fall is also the right time for an annual water test, since you're already paying attention to the system. The EPA recommends private well owners [test their water at least once a year](https://www.epa.gov/privatewells), and the [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) has good guidance specific to our state's private wells.
 
 Marta, who runs a small orchard property outside Quincy, called us last fall for a winterization visit and almost canceled because "everything worked fine." Our tech found her pressure tank had lost its air charge and was making the pump cycle 3 to 4 times more than it should. The pump was 14 years old. We replaced the tank for $675, and that pump is still running today. If it had short cycled through one more winter, she'd have been looking at a $2,800 pump replacement instead, probably during a January cold snap with a frozen access road.
 

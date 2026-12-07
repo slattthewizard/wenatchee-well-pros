@@ -83,7 +83,7 @@ Then add storage. More storage buys resilience against cloudy stretches, adds su
 
 A solar pump does not alter what is in your water or what you are allowed to do with it.
 
-Testing still applies. Being off grid does not exempt a well from contamination, and the Washington Department of Health's guidance for [private well owners](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) recommends annual testing regardless of how the pump is powered. Remote wells actually deserve more attention, since they often sit near grazing, septic, or agricultural activity. [Coliform bacteria in well water](/blog/coliform-bacteria-well-water/) covers the most common finding.
+Testing still applies. Being off grid does not exempt a well from contamination, and the Washington Department of Health's guidance for [private well owners](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) recommends annual testing regardless of how the pump is powered. Remote wells actually deserve more attention, since they often sit near grazing, septic, or agricultural activity. [Coliform bacteria in well water](/blog/coliform-bacteria-well-water/) covers the most common finding.
 
 Storage tanks introduce their own considerations. Water sitting in a cistern needs to be kept covered, sealed against insects and rodents, and periodically inspected, and some setups warrant treatment at the point of delivery.
 

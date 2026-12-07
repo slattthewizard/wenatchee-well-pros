@@ -110,7 +110,7 @@ Two patterns jump out of that table. First, the noises people ignore longest (cl
 
 Age matters too. If your pump is past 12 to 15 years old and making noise, putting repair money into it may not pencil out. We'll tell you straight either way. Our [well pump repair](/well-pump-repair-wenatchee/) techs carry the parts to fix most noise problems in one visit, and if replacement really is the smarter move, you'll get real numbers, not a sales pitch. Estimates are free, so [get yours scheduled here](/#contact) or call [(509) 300-5151](tel:+15093005151). We answer 24/7, because no-water emergencies don't keep business hours.
 
-One more thing worth doing while a tech is on site: if your system has been sucking air or pumping sediment, have the water checked. The Washington State Department of Health recommends private well owners [test their water at least once a year](https://doh.wa.gov/community-and-environment/drinking-water/private-wells), and a disturbed well is exactly when contamination sneaks in.
+One more thing worth doing while a tech is on site: if your system has been sucking air or pumping sediment, have the water checked. The Washington State Department of Health recommends private well owners [test their water at least once a year](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water), and a disturbed well is exactly when contamination sneaks in.
 
 ## What You Can Safely Check Yourself
 

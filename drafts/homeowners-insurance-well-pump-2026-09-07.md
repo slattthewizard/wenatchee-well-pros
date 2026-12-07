@@ -15,7 +15,7 @@ So does homeowners insurance cover a well pump? Sometimes. The pump itself is al
 
 An adjuster is not asking whether a well pump is covered equipment. On most policies it is, either as part of the dwelling or as detached structure or personal property, depending on how it is mounted and how the policy is written.
 
-The adjuster is asking a different question: was this sudden and accidental, caused by something on the list of covered perils? A standard homeowners policy pays for damage from fire, lightning, windstorm, explosion, falling objects, vehicle impact, vandalism and a short list of similar events. The Insurance Information Institute keeps a plain-language summary of [what a standard homeowners policy covers](https://www.iii.org/article/what-covered-standard-homeowners-policy) that is worth ten minutes before you call your agent.
+The adjuster is asking a different question: was this sudden and accidental, caused by something on the list of covered perils? A standard homeowners policy pays for damage from fire, lightning, windstorm, explosion, falling objects, vehicle impact, vandalism and a short list of similar events. The Insurance Information Institute keeps a plain-language summary of [what a standard homeowners policy covers](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance) that is worth ten minutes before you call your agent.
 
 What no standard policy covers is equipment that simply wore out. Insurance is not a maintenance plan, and a well pump is a motor with bearings and seals running underwater for a decade or more. Wearing out is what it is designed to eventually do.
 

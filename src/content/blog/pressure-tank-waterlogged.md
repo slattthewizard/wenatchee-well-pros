@@ -135,7 +135,7 @@ Summers in the valley regularly top 95 degrees. A pump house or wellhead shed ca
 
 Add our mineral-heavy groundwater, which scales up bladders and fittings, and the 8-to-15-year lifespan estimate often lands closer to 8 around here than 15.
 
-The fix is simple: check your tank's air charge every spring and fall. Put it on the calendar with your other [well maintenance schedule](/blog/well-maintenance-schedule/) items. The EPA recommends private well owners do an annual system checkup anyway, and their [private well owner resources](https://www.epa.gov/privatewells) are worth bookmarking. The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) also keeps good guidance for the roughly one in five Washington households on a private well.
+The fix is simple: check your tank's air charge every spring and fall. Put it on the calendar with your other [well maintenance schedule](/blog/well-maintenance-schedule/) items. The EPA recommends private well owners do an annual system checkup anyway, and their [private well owner resources](https://www.epa.gov/privatewells) are worth bookmarking. The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) also keeps good guidance for the roughly one in five Washington households on a private well.
 
 One safety line we'll draw clearly. Checking air pressure and adding air is safe homeowner work. Replacing a tank, rewiring a pressure switch, or anything involving the pump's electrical supply beyond flipping the breaker is not. A 240-volt well circuit doesn't give second chances. When in doubt, [get a free estimate from our licensed techs](/#contact) instead of guessing.
 

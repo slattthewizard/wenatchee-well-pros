@@ -76,7 +76,7 @@ Start by looking for freeze damage before you add any water. Check the pump hous
 
 Next, do not just flip the breaker. Fill the system, then start the pump and stand there. Listen for a smooth rise in the gauge. Grinding, screeching or a smell of hot varnish means shut it down.
 
-Third, plan on treating the water. A system that sat idle for months can grow bacteria in the lines and the tank. The Washington State Department of Health has [guidance for private well owners](https://doh.wa.gov/community-and-environment/drinking-water/private-wells) on testing and disinfection, and our piece on [seasonal cabin well startup and shutdown](/blog/seasonal-cabin-well-startup-shutdown/) covers the order of operations.
+Third, plan on treating the water. A system that sat idle for months can grow bacteria in the lines and the tank. The Washington State Department of Health has [guidance for private well owners](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) on testing and disinfection, and our piece on [seasonal cabin well startup and shutdown](/blog/seasonal-cabin-well-startup-shutdown/) covers the order of operations.
 
 A cabin above Leavenworth that got left unheated over Christmas is the clean example. The owner primed it in March, it caught, built to 50 psi, and then a hairline crack in the jet pump casing opened under pressure and emptied the housing across the floor. The pump was not repairable. Replacement landed in the $800 to $2,000 jet pump range, and it would have been avoided by draining the housing in the fall.
 

@@ -101,7 +101,7 @@ You can't control the aquifer, but you can control almost everything else. Here'
 
 **Listen to your system.** A healthy pump cycle is boring. Clicking, rapid cycling, humming, or banging pipes all mean something changed. Catching a $40 pressure switch problem early beats replacing a burned motor.
 
-**Watch your water.** New sediment, air spitting from faucets, or a metallic taste are early signals. The Washington State Department of Health recommends private well owners [test their water at least once a year](https://doh.wa.gov/community-and-environment/drinking-water/private-wells), which doubles as a pump health check since changes in water quality often trace back to the well itself.
+**Watch your water.** New sediment, air spitting from faucets, or a metallic taste are early signals. The Washington State Department of Health recommends private well owners [test their water at least once a year](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water), which doubles as a pump health check since changes in water quality often trace back to the well itself.
 
 **Don't oversize the replacement.** A bigger pump isn't a better pump. An oversized pump short cycles, draws down low-yield wells, and dies young. Proper sizing to your well's yield and your household's real demand is the single best thing you can do at replacement time.
 
