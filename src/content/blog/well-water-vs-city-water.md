@@ -21,7 +21,7 @@ faq:
 ---
 A family on Wenatchee city water pays roughly $700 to $1,000 a year for water and sewer, every year, forever. A family on a private well pays close to zero most years, then eats a $1,500 to $4,500 repair bill the day the pump finally quits. So which one's actually the better deal?
 
-Fair question, and if you're house hunting anywhere between Cashmere and Moses Lake, it matters a lot more than the kitchen countertops. The well water vs city water debate isn't really about which water is "better." It's about cost, control, and how much responsibility you want to carry yourself. We've worked on wells all over Chelan, Douglas, and Grant counties, so here's the honest version. We'll break down what each option really costs, how the water quality compares, and the trade-offs that catch new well owners off guard.
+Fair question, and if you're house hunting anywhere between Cashmere and Moses Lake, it matters a lot more than the kitchen countertops. The well water vs city water debate isn't really about which water is "better." It's about cost, control, and how much responsibility you want to carry yourself. Here's the honest version for Chelan, Douglas, and Grant counties. We'll break down what each option really costs, how the water quality compares, and the trade-offs that catch new well owners off guard.
 
 ## Well Water vs City Water: The Real Cost Breakdown
 
@@ -45,7 +45,7 @@ Here's how a typical 20-year stretch shakes out for a household in our area:
 
 Over the long haul, the well usually wins on raw dollars. The difference is how the costs arrive. City water is a steady drip you barely notice. Well costs show up in lumps, often at the worst possible moment.
 
-Marcy in East Wenatchee learned that the hard way last August. She'd owned her place for six years and never spent a dime on the well. Then on a 102 degree Saturday, the water just stopped. The submersible pump was original to the 1998 well, and it was done. Total bill: $3,200 for a new pump, wire, and drop pipe. She still came out ahead of two decades of city bills, but it didn't feel that way writing the check.
+Here's how that goes. Say you've owned your place for six years and never spent a dime on the well. Then on a 102 degree Saturday, the water just stops. The submersible pump was original to a 1998 well, and it's done. Total bill: $3,200 for a new pump, wire, and drop pipe. You still come out ahead of two decades of city bills, but it doesn't feel that way writing the check.
 
 If you want a clearer picture of what those lump sums look like before they hit, our [well pump cost guide](/well-pump-cost/) breaks down real prices for our area. Or just [call us at (509) 300-5151](tel:+15093005151) and we'll give you a free estimate on whatever your system needs.
 
@@ -63,9 +63,9 @@ The trade is treatment. City water carries chlorine or chloramine, and some folk
 
 Private wells aren't regulated for ongoing water quality in Washington. Once the well is drilled and approved, testing is entirely on the owner. The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water) recommends testing for bacteria and nitrates every year, but most well owners we meet haven't tested in five years or more. Some never have.
 
-That matters here specifically. North Central Washington is orchard country, and decades of agriculture mean nitrates show up in shallower wells around Quincy, Moses Lake, and parts of the Wenatchee Valley. Rob and Tina bought five acres near Quincy in 2023 and tested the well as part of their purchase, mostly because their lender asked. The nitrate result came back at 12 mg/L, above the 10 mg/L federal limit. A reverse osmosis system at the kitchen sink fixed it for about $1,400, but they'd never have known without the test. We covered the local picture in detail in our post on nitrates in well water around Quincy and Moses Lake.
+That matters here specifically. North Central Washington is orchard country, and decades of agriculture mean nitrates show up in shallower wells around Quincy, Moses Lake, and parts of the Wenatchee Valley. Say a couple buys five acres near Quincy and tests the well as part of the purchase, mostly because the lender asks. The nitrate result comes back at 12 mg/L, above the 10 mg/L federal limit. A reverse osmosis system at the kitchen sink could fix it for about $1,400, but they'd never have known without the test. We covered the local picture in detail in our post on nitrates in well water around Quincy and Moses Lake.
 
-The flip side: well water in this valley is often genuinely excellent. Deep wells pulling from clean aquifers produce cold, mineral-rich water that beats anything from a tap in town. Plenty of our customers wouldn't trade it for anything. But "often excellent" isn't "guaranteed," and the only way to know which you've got is a lab test. Our guide to [well water testing in the Wenatchee area](/blog/well-water-testing-wenatchee/) walks through what to test for and what it costs.
+The flip side: well water in this valley is often genuinely excellent. Deep wells pulling from clean aquifers produce cold, mineral-rich water that beats anything from a tap in town. Plenty of owners wouldn't trade it for anything. But "often excellent" isn't "guaranteed," and the only way to know which you've got is a lab test. Our guide to [well water testing in the Wenatchee area](/blog/well-water-testing-wenatchee/) walks through what to test for and what it costs.
 
 ## The Trade-offs Nobody Mentions Until You Own a Well
 
@@ -75,7 +75,7 @@ The cost and quality numbers tell most of the story. These are the parts they le
 
 A city water system keeps pressure during an outage. Your well pump doesn't run without electricity, period. When a windstorm knocks out power in the Cashmere or Leavenworth foothills for two days, city folks still flush their toilets. Well owners are hauling buckets.
 
-Dale up Brender Canyon outside Cashmere got tired of that after the 2024 windstorms left him dry for 31 hours, twice in one winter. He put in a transfer switch and a generator sized for his pump, about $1,900 all in, and hasn't worried since. If outages are common where you live, a generator setup like Dale's is worth pricing out before the next storm season.
+Plenty of owners get tired of that after a windstorm leaves them dry for a day or more. A transfer switch and a generator sized for the pump runs about $1,900 all in. If outages are common where you live, a generator setup is worth pricing out before the next storm season.
 
 ### You're the water department now
 
@@ -93,7 +93,7 @@ Some lenders require a water quality test and a flow test before closing on a we
 
 ## When City Water Wins, and When a Well Is the Better Deal
 
-After enough service calls, you start to see the pattern. Here's our honest take.
+Here's the honest take.
 
 **City water makes sense if** you want zero involvement, you're rarely home, you're on a tight monthly budget that can't absorb a surprise $3,000 repair, or you're in town anyway and connection is cheap. Predictability has real value. Not everyone wants a mechanical system under their lawn.
 
@@ -101,13 +101,13 @@ After enough service calls, you start to see the pattern. Here's our honest take
 
 **The choice is already made for most of us.** Outside city limits in Chelan, Douglas, and Grant counties, there's usually no municipal line to connect to. The real question isn't well vs city. It's whether you'll run your well proactively or reactively.
 
-Proactive looks like this: test the water annually, check pressure tank air charge once a year, listen for changes in pump behavior, and budget about $300 a year toward eventual replacement. Reactive looks like Marcy's August Saturday with no water at 102 degrees.
+Proactive looks like this: test the water annually, check pressure tank air charge once a year, listen for changes in pump behavior, and budget about $300 a year toward eventual replacement. Reactive looks like an August Saturday with no water at 102 degrees.
 
 If your system hasn't been looked at in a few years, [schedule a free well system checkup](/#contact). Twenty minutes of inspection now beats an [emergency well service call](/emergency-well-service-wenatchee/) later, and we'll tell you straight if everything looks fine.
 
 ## Buying a Home on a Well? Do These Three Things First
 
-We get calls every month from new owners who skipped this part. Don't be one of them.
+Plenty of new owners skip this part. Don't be one of them.
 
 **First, get the well inspected, not just the house.** A standard home inspection barely touches the well system. You want pump age, flow rate, pressure tank condition, casing and cap condition, and the wellhead checked for surface contamination paths. We laid out the full checklist in our guide to [well inspections when buying a home](/blog/well-inspection-buying-home/).
 
@@ -117,7 +117,7 @@ We get calls every month from new owners who skipped this part. Don't be one of 
 
 A well isn't a reason to walk away from a property. Some of the best water in Washington comes out of private wells between Leavenworth and Lake Chelan. It's just a system, and like a roof or a furnace, you want to know its age and condition before you own it.
 
-Have questions about a well on a property you're considering, or about the one you've already got? [Reach out for a free estimate](/#contact) or call (509) 300-5151. We're local, we're licensed and insured in Washington, and we'll give you a straight answer either way.
+Have questions about a well on a property you're considering, or about the one you've already got? [Reach out for a free estimate](/#contact) or call (509) 300-5151. We're local, and we'll give you a straight answer either way.
 
 ## Frequently Asked Questions
 

@@ -2,7 +2,7 @@
 title: "Seasonal Cabin Well Startup and Shutdown: Do It Right Every Time"
 navTitle: "Seasonal Cabin Well Startup"
 metaTitle: "Seasonal Cabin Well Startup and Shutdown: A Wenatchee-Area Guide"
-metaDescription: "Closing up a cabin well for winter or opening one in spring? Here's the right order of steps for wells near Leavenworth, Plain, and Lake Chelan, and what skipping them costs."
+metaDescription: "Closing up a cabin well for winter or opening one in spring? The right order of steps for cabin wells near Leavenworth, Plain and Lake Chelan."
 primaryKeyword: "seasonal cabin well startup and shutdown"
 secondaryKeywords: "closing a cabin well for winter, opening a cabin well for summer, seasonal well shutdown, winterizing a seasonal cabin well, seasonal property well maintenance"
 publishedDate: "2026-08-22"

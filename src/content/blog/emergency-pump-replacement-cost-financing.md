@@ -33,7 +33,7 @@ What changes on an emergency call is the premium. Weekend, holiday, and overnigh
 
 A basic service call to diagnose the problem runs $150 to $250 on its own, and that's before you know whether you're looking at a $180 pressure switch or a $3,000 pump. If your tank is also original to the house, which is common on a 15-year-old system, budget another $600 to $1,800 for a pressure tank replaced at the same visit. We break down the full range of what drives that number in our [well pump replacement cost guide](/blog/well-pump-replacement-cost/), which is worth a read once the immediate crisis is handled.
 
-Denise in Quincy had her pump die on a Thursday night in the middle of harvest season, no warning at all. Her well was 220 feet, the pump was 14 years old, and the diagnosis showed a burned-out motor with no fixing it. Between the pump, the emergency call, and a pressure tank that was already tired, her bill came to $3,950. She hadn't planned for a dime of it.
+A common pattern: a pump dies on a Thursday night in the middle of harvest season, no warning at all. The motor is burned out with no fixing it, and a tired pressure tank gets replaced in the same visit. Between the pump, the emergency call, and the tank, the bill lands in the thousands, and none of it was planned for.
 
 ## Does Homeowners Insurance Cover a Well Pump Replacement?
 
@@ -41,7 +41,7 @@ Almost always, no. Homeowners insurance is built to cover sudden, accidental dam
 
 There are real exceptions, though, and they're worth checking before you assume the answer is no. If your pump failed because of a lightning strike, a documented power surge, or physical damage from a covered event like a fallen tree hitting your pump house, that's a different conversation with your insurer.
 
-Sandy, out on the hillside above Lake Chelan, had a bad electrical storm roll through last August that took out her pump's control box and burned the motor windings in the same strike. Her insurer covered the replacement after she provided the electrician's report showing surge damage, and she paid only her deductible. That's the exception, not the rule, and it required documentation most homeowners don't think to gather in the moment.
+Say a bad electrical storm takes out your pump's control box and burns the motor windings in the same strike. If you can give your insurer an electrician's report showing surge damage, the replacement may be covered beyond your deductible. That's the exception, not the rule, and it requires documentation most homeowners don't think to gather in the moment.
 
 If your pump just wore out, keep the failed unit and your invoice anyway. It costs nothing, and if there's any chance a surge or storm was involved, your insurance agent will want to see both before they'll even consider a claim.
 
@@ -51,7 +51,7 @@ Home warranties get sold as the fix for exactly this situation, and sometimes th
 
 Most home warranty contracts either exclude well pumps and well equipment entirely, or cover them only under a separate rider you have to add and pay extra for. Even when a well pump is covered, contracts commonly cap the payout for well equipment at $500 to $1,000, far under the real replacement cost. You'll also owe a service call fee, usually $75 to $125, before the warranty company sends anyone out, and that technician may not be someone familiar with your specific well setup.
 
-Tom, in Leavenworth, had a home warranty he'd renewed every year without reading closely. When his pump failed, the warranty company approved the claim but capped the well equipment payout at $600 and required a $100 service fee up front. His actual replacement, at 180 feet with new wire, came to $3,400. The warranty covered $500 of it, and Tom still needed to finance the remaining $2,900.
+Picture a homeowner who has renewed a home warranty every year without reading it closely. When the pump fails, the warranty company approves the claim but caps the well equipment payout at $600 and requires a $100 service fee up front. The actual replacement, at 180 feet with new wire, comes to $3,400. The warranty covers $500 of it, and the homeowner still needs to finance the remaining $2,900.
 
 That's not a reason to cancel a home warranty if you already have one. It's a reason to call and ask exactly what your policy covers for well equipment before you're standing in a dry kitchen assuming it'll handle the whole bill. Read the well equipment section specifically, not just the general summary, since that's where the caps and exclusions live.
 
@@ -67,7 +67,7 @@ A personal loan from your bank or credit union usually has a lower rate than a c
 
 A HELOC, if you already have one open, is often the cheapest financing route for a homeowner with equity, but opening a new one from scratch takes weeks, which rules it out for an actual emergency.
 
-Denise, the Quincy homeowner from earlier, ended up splitting the difference. She put the $3,950 job on financing through us at the time of service, then paid it off over four months once harvest income came in. No home warranty, no insurance angle available since it was straightforward wear, just a plan that got her water back the same day without emptying her savings.
+Say a homeowner with seasonal harvest income splits the difference. They put a $3,950 job on financing at the time of service, then pay it off over four months once harvest income comes in. No home warranty, no insurance angle available since it was straightforward wear, just a plan that gets water back the same day without emptying savings.
 
 ## Insurance vs Home Warranty vs Financing vs Cash: Side-by-Side
 

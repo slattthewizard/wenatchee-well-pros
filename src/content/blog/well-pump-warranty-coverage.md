@@ -7,7 +7,7 @@ primaryKeyword: "well pump warranty coverage"
 secondaryKeywords: "well pump warranty, what voids a well pump warranty, well pump manufacturer warranty, parts and labor warranty well pump, well pump warranty claim"
 publishedDate: "2026-08-16"
 tag: "Well Care"
-subtitle: "Most well pump manufacturers advertise a 3-year warranty right on the box. Fewer than half the failed pumps we pull out of the ground actually qualify for a free warranty replacement, and it's rarely..."
+subtitle: "Most well pump manufacturers advertise a 3-year warranty right on the box. Many failed pumps still don't qualify for a free warranty replacement, and it's rarely because the pump wasn't..."
 canonical: "https://wenatcheewellpros.com/blog/well-pump-warranty-coverage/"
 faq:
   - question: "Does a well pump warranty cover labor to replace it?"
@@ -19,7 +19,7 @@ faq:
   - question: "Can I install my own well pump and keep the warranty?"
     answer: "Most manufacturers require installation by a licensed contractor to keep the warranty valid, and a self-installed pump that fails gets closer scrutiny during any claim review. If an installation error turns up, wiring, torque, grounding, the claim gets denied regardless of whether the part had a genuine defect. It's one of the fastest ways homeowners lose coverage they already paid for."
 ---
-Most well pump manufacturers advertise a 3-year warranty right on the box. Fewer than half the failed pumps we pull out of the ground actually qualify for a free warranty replacement, and it's rarely because the pump wasn't genuinely defective.
+Most well pump manufacturers advertise a 3-year warranty right on the box. Many failed pumps still don't qualify for a free warranty replacement, and it's rarely because the pump wasn't genuinely defective.
 
 Well pump warranty coverage is a lot narrower than the sticker on the carton suggests. It's built to protect against a manufacturing defect, not against the dozen everyday ways a pump can be pushed past what it was designed to handle. Knowing exactly what that coverage promises, and what quietly cancels it, can save you a couple thousand dollars the day your pump quits.
 
@@ -37,9 +37,9 @@ If your pump just failed and you're not sure whether it's still under warranty, 
 
 ## Parts vs. Labor: Where Well Pump Warranty Coverage Falls Short
 
-Here's the part that surprises people every single time. A manufacturer warranty on a well pump almost never covers labor. It covers the part, sometimes shipped to you free, sometimes credited toward a new unit. Pulling the old pump out of a 200-foot well and setting the new one is on you.
+Here's the part that surprises people. A manufacturer warranty on a well pump almost never covers labor. It covers the part, sometimes shipped to you free, sometimes credited toward a new unit. Pulling the old pump out of a 200-foot well and setting the new one is on you.
 
-Linda, out on the lake side of Chelan, had a 2-year-old submersible fail on a Tuesday. The manufacturer confirmed it was a warranty case and shipped a replacement pump at no charge. She was thrilled right up until the invoice for pulling the old pump, disposing of it, and resetting the new one came to $380. The part was free. The labor to install a free part in a well isn't, and most warranty paperwork says so in the fine print.
+Say a 2-year-old submersible fails. The manufacturer confirms it's a warranty case and ships a replacement pump at no charge. The homeowner is thrilled right up until the invoice for pulling the old pump, disposing of it, and resetting the new one comes to $380. The part was free. The labor to install a free part in a well isn't, and most warranty paperwork says so in the fine print.
 
 | Warranty Element | Typical Manufacturer Term | Usually Covers |
 |---|---|---|
@@ -54,13 +54,13 @@ Budget for the labor side even on a confirmed warranty claim. A typical service 
 
 ## The Four Ways to Void Your Well Pump Warranty
 
-Manufacturers write their warranty language broadly on purpose. Almost every denial we've seen traces back to one of these four causes.
+Manufacturers write their warranty language broadly on purpose. Almost every denial traces back to one of these four causes.
 
 ### Wrong Sizing
 
 A pump run outside its rated performance curve, too small for the demand placed on it, works harder than it was built for and overheats. Manufacturers can usually tell from the failure pattern whether a pump was undersized for the job, and that reads as misapplication, not a defect.
 
-Frank, on five acres outside Cashmere, installed a modest 1/2 HP pump for household use and then tied a drip irrigation zone into the same line the following summer. The pump ran nearly continuous through July and August trying to keep up with both. It burned out in year two of a 3-year warranty. The manufacturer denied the claim, citing operation beyond the pump's rated flow curve, and Frank paid $1,900 out of pocket for a properly sized replacement. Getting the sizing right the first time, using our [well pump sizing guide](/blog/well-pump-sizing/) or a professional load calculation, would have avoided the whole thing.
+Picture a homeowner on five acres who installs a modest 1/2 HP pump for household use and then ties a drip irrigation zone into the same line the following summer. The pump runs nearly continuous through July and August trying to keep up with both. It burns out in year two of a 3-year warranty. The manufacturer denies the claim, citing operation beyond the pump's rated flow curve, and the owner pays $1,900 out of pocket for a properly sized replacement. Getting the sizing right the first time, using our [well pump sizing guide](/blog/well-pump-sizing/) or a professional load calculation, would have avoided the whole thing.
 
 ### Dry Running
 
@@ -78,7 +78,7 @@ This is also where insurance and warranty overlap gets confusing. A lightning st
 
 Most manufacturer warranties require installation by a licensed contractor following the pump's specified procedure, torque settings, wire connections, and grounding included. A self-installed pump that fails gets extra scrutiny, and any installation error found during the claim review voids coverage regardless of whether the part itself was actually defective.
 
-Ron, on a rural lot outside Moses Lake, installed his own replacement pump to skip the labor cost. He wired the control box himself and got two leads crossed at the splice. The pump ran for eight months before the motor failed from the wiring error. When he called the manufacturer, they asked who performed the install; once he said it was DIY, the claim was denied on the spot. He ended up paying the full $2,600 replacement cost, install labor included, for a pump that should have been covered. Our [DIY well pump repair guide](/blog/diy-well-pump-repair/) is honest about what's safe to handle yourself and what isn't, and wiring the pump itself isn't on the safe list.
+Say an owner on a rural lot installs a replacement pump to skip the labor cost. They wire the control box themselves and get two leads crossed at the splice. The pump runs for eight months before the motor fails from the wiring error. When the owner calls the manufacturer, they ask who performed the install; once the answer is DIY, the claim is denied on the spot. The owner ends up paying the full $2,600 replacement cost, install labor included, for a pump that should have been covered. Our [DIY well pump repair guide](/blog/diy-well-pump-repair/) is honest about what's safe to handle yourself and what isn't, and wiring the pump itself isn't on the safe list.
 
 ## How Long Manufacturer Well Pump Warranties Last
 

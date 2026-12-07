@@ -23,7 +23,7 @@ Your well guy just delivered two very different numbers. A few thousand dollars 
 
 Whether you deepen the well or drill a new one is one of the biggest financial decisions a rural homeowner in the Wenatchee Valley will face, and guessing wrong wastes money in both directions. Pay for deepening on a well with bad casing and you throw money at a fix that can't hold. Pay for a brand new well when your existing casing could have carried a deeper bore, and you've spent tens of thousands you didn't need to spend.
 
-We're Wenatchee Well Pros, and we get pulled into this decision constantly across Chelan, Douglas, and Grant counties, usually because a driller already gave a homeowner a scary quote and they want a second opinion before signing anything. This guide walks through how the choice actually gets made, what it costs either way in 2026, and real cases we've worked from Cashmere to Moses Lake.
+This decision comes up across Chelan, Douglas, and Grant counties, usually because a driller already gave a homeowner a scary quote and they want a second opinion before signing anything. This guide walks through how the choice actually gets made, what it costs either way in 2026, and a few hypothetical examples from Cashmere to Moses Lake.
 
 If your well is showing trouble right now and you're not sure which direction to go, [call us at (509) 300-5151](tel:+15093005151) before you sign anything with a drilling company. We test what you've already got first.
 
@@ -66,9 +66,9 @@ Our [full breakdown of 2026 well drilling costs in Washington](/blog/well-drilli
 
 Deepening is the right move most often when a well's yield has dropped gradually rather than failed suddenly, the casing is in good shape, and there's known aquifer left below the current bore depth.
 
-Tom Reyes, whose property sits on the bench above Wenatchee, watched his well's afternoon pressure fade every August for three years running. A camera inspection showed his older steel casing was in solid shape with no significant pitting. His driller deepened the bore another 80 feet into a lower basalt fracture zone for $11,400, and Tom's well hasn't sputtered since, even through last year's dry summer.
+Picture a property on the bench above Wenatchee where the well's afternoon pressure fades every August, year after year. A camera inspection shows the older steel casing is in solid shape with no significant pitting. The driller deepens the bore another 80 feet into a lower basalt fracture zone for $11,400, and the well stops sputtering.
 
-Curt Anderson runs an orchard outside Chelan and was staring down a driller's quote for a brand new 450-foot well at $34,000. Before signing, he called us for a second opinion on his existing pump, and we suggested he get the casing checked first. It passed clean, and his driller deepened the existing 280-foot well to 400 feet for $14,200, tapping into the same fracture zone his neighbor's newer well was already producing from.
+Or say an orchard owner outside Chelan is staring down a driller's quote for a brand new 450-foot well at $34,000. Before signing, they get the casing checked first. It passes clean, and the driller deepens the existing 280-foot well to 400 feet for $14,200, tapping into the same fracture zone a neighbor's newer well already produces from.
 
 Deepening also tends to make sense when your existing wellhead location, easements, and setbacks from septic and property lines already work. Moving to a brand new well location sometimes runs into the same setback problems that made the original site the only option in the first place. If the new depth means your existing pump can't keep up anymore, our [well pump replacement service](/well-pump-replacement-wenatchee/) can size and install a unit built for the new setup, typically $1,800 to $4,500 installed, same week.
 
@@ -78,7 +78,7 @@ Not sure if your well's slowdown is even a depth problem in the first place? A l
 
 Sometimes the casing test settles it fast, and sometimes it's the site itself that rules out deepening.
 
-Denise Whitfield, near Moses Lake, had a well that had been sputtering for two summers. A camera survey found her older casing had corroded through in two spots below 60 feet, with visible daylight where groundwater was seeping in around the outside of the pipe. Deepening through compromised casing like that risks a collapse mid-job, so her driller recommended a new well instead. It ran $27,800 for a 320-foot bore in decent ground, plus $3,800 to properly decommission the old well per state requirements.
+Say a well near Moses Lake has been sputtering for two summers. A camera survey finds the older casing has corroded through in two spots below 60 feet, with groundwater seeping in around the outside of the pipe. Deepening through compromised casing like that risks a collapse mid-job, so the driller recommends a new well instead. It runs $27,800 for a 320-foot bore in decent ground, plus $3,800 to properly decommission the old well per state requirements.
 
 A new well also becomes the only real option when a well has gone completely dry rather than just low-yield, when the aquifer at the current depth is fully tapped out with nothing deeper worth reaching, or when the existing well sits in a location that's since been compromised by a new septic system, a building addition, or a nearby contamination concern.
 
@@ -100,7 +100,7 @@ Before you commit to either path, get three things in hand: a casing inspection,
 
 A yield and drawdown test tells you what your well can sustain today, which matters whether you deepen or start fresh. If your existing casing has never been scoped and it's more than 25 years old, ask for that inspection before any other decision gets made. And if nobody has actually confirmed your pump is healthy, that's worth ruling out before you spend five figures on the well itself.
 
-We see this backwards more often than you'd think: homeowners pricing a new well when a worn pump or a corroded casing coupling near the surface was the real issue all along. A diagnostic visit to test your pump and pressure system typically runs $150 to $250, and our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can rule that piece out in an afternoon. If your casing has surface corrosion but the deeper sections test sound, sometimes a [well casing repair](/blog/well-casing-repair/) solves the whole problem for a fraction of either drilling option.
+It's easy to get this backwards: homeowners pricing a new well when a worn pump or a corroded casing coupling near the surface was the real issue all along. A diagnostic visit to test your pump and pressure system typically runs $150 to $250, and our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can rule that piece out in an afternoon. If your casing has surface corrosion but the deeper sections test sound, sometimes a [well casing repair](/blog/well-casing-repair/) solves the whole problem for a fraction of either drilling option.
 
 If you're staring down a drilling quote and want someone to look at the whole picture first, not just sell you a new hole, [call (509) 300-5151](tel:+15093005151). We'll tell you honestly which way your specific well points.
 

@@ -2,7 +2,7 @@
 title: "Drought Restrictions and Your Well: What Actually Applies in Washington"
 navTitle: "Drought Restrictions and Your"
 metaTitle: "Drought Restrictions and Your Well: What Actually Applies"
-metaDescription: "Drought years bring curtailment notices and watering rules, but do they apply to your private well? What Chelan and Douglas County owners should know. (509) 300-5151."
+metaDescription: "Drought years bring curtailment notices and watering rules, but do they apply to your private well? What Chelan and Douglas County well owners should know."
 primaryKeyword: "drought restrictions well washington"
 secondaryKeywords: "drought and private wells, well water curtailment washington, does drought affect my well, water rights curtailment drought, Chelan Douglas county drought well"
 publishedDate: "2026-08-03"
@@ -21,7 +21,7 @@ faq:
 ---
 Washington declares another drought year, the evening news shows a cracked reservoir bed, and your neighbor on city water starts talking about odd-even watering days. You're on a private well outside Wenatchee. Does any of that apply to you, or does it pass right over your kitchen tap?
 
-Drought restrictions well Washington questions land on our phones every time the Department of Ecology makes a drought announcement, usually from people expecting the worst. The honest answer is more specific than most folks assume. Curtailment orders are aimed at a particular kind of water right, and a permit-exempt domestic well usually isn't it. That doesn't mean a drought year has zero effect on your water. It just means the effect isn't the one making the headlines.
+Drought restrictions well Washington questions come up every time the Department of Ecology makes a drought announcement, usually from people expecting the worst. The honest answer is more specific than most folks assume. Curtailment orders are aimed at a particular kind of water right, and a permit-exempt domestic well usually isn't it. That doesn't mean a drought year has zero effect on your water. It just means the effect isn't the one making the headlines.
 
 This guide walks through what a Washington drought declaration actually triggers, who really gets curtailed and why, where your well fits into that system, and what a dry year does to your water table no matter what any letter from the state says. By the end you'll know the difference between a legal restriction and a physical one, and why you should still care about both.
 
@@ -70,15 +70,15 @@ The symptoms look the same whether or not your basin is under an active curtailm
 
 The stakes get real when a pump actually starts sucking air. Running a submersible pump dry, even briefly, can burn out the motor in hours. That turns a routine service call into a full pump replacement, typically $1,800 to $4,500 depending on depth and horsepower. A dry-run protection device, usually a couple hundred dollars installed alongside other common part repairs, is cheap insurance against that outcome in a drought year.
 
-## Drought Stories from Chelan and Douglas County Wells
+## Three Drought Scenarios for Chelan and Douglas County Wells
 
-**Denise**, who grows cherries with her husband outside Quincy, leases a block irrigated under an old Columbia Basin Project permitted right. In August 2024, the district's watermaster called to say the irrigation right was junior in the rotation and could face a partial curtailment if the reservoir kept falling. Denise assumed that meant the house too, since the domestic well sits fifty feet from the irrigation pump. It didn't. Her exempt domestic well, established when the house was built in the 1990s, was never part of the curtailment conversation. Only the leased irrigation right, tied to the district's contract and priority schedule, was on the table. She'd already priced hauled water at roughly $400 a week before a call to the district cleared things up.
+**The irrigation lease.** Picture a cherry grower outside Quincy who leases a block irrigated under an old Columbia Basin Project permitted right. The district's watermaster calls to say the irrigation right is junior in the rotation and could face a partial curtailment if the reservoir keeps falling. The grower assumes that means the house too, since the domestic well sits fifty feet from the irrigation pump. It doesn't. An exempt domestic well, established when the house was built in the 1990s, isn't part of the curtailment conversation. Only the leased irrigation right, tied to the district's contract and priority schedule, is on the table. Hauled water might have been priced at roughly $400 a week before a call to the district cleared things up.
 
-**Gary**, out toward Waterville in Douglas County, had zero interest in water rights law until his well started sputtering in August 2021, deep into one of the driest stretches North Central Washington has seen. No curtailment notice ever arrived, because nobody was actively regulating his basin that summer. His water table had simply dropped about 14 feet from where it sat in May. We lowered his pump and added dry-run protection for $1,450, a mid-range repair, and he hasn't had a repeat since, even though last year's snowpack ran short again too.
+**The sputtering well.** Say a homeowner out toward Waterville in Douglas County has zero interest in water rights law until the well starts sputtering in August, deep into a dry stretch. No curtailment notice ever arrives, because nobody is actively regulating that basin. The water table has simply dropped about 14 feet from where it sat in May. Lowering the pump and adding dry-run protection might run around $1,450, a mid-range repair.
 
-**Renata**, who keeps a small herd outside Cashmere, worried a drought year would mean rationing for her stock tank. Stock watering is one of the exempt uses under state law and doesn't carry the same 5,000-gallon cap as household use. A service call to check her well's actual output ran $180, right in the normal range, and confirmed the well could keep the tank full even in a dry summer. Her limiting factor was never the law. It was capacity, and now she knows exactly what she has.
+**The stock tank.** Imagine someone with a small herd outside Cashmere who worries a drought year will mean rationing for the stock tank. Stock watering is one of the exempt uses under state law and doesn't carry the same 5,000-gallon cap as household use. A service call to check the well's actual output runs $180 and shows whether the well can keep the tank full in a dry summer. The limiting factor was never the law. It was capacity, and now the owner knows exactly what the well has.
 
-Worried your well is heading toward a Gary-style August? [Request a free estimate](/#contact) and we'll measure your water level before it becomes an emergency.
+Worried your well is heading toward the second scenario? [Request a free estimate](/#contact) and we'll measure your water level before it becomes an emergency.
 
 ## Protecting Your Well Through a Drought Year
 

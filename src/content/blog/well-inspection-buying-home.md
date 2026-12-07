@@ -33,9 +33,9 @@ And the numbers aren't small. A failed submersible pump in a 300-foot well runs 
 
 Here's the thing about wells: they almost always look fine during a showing. The seller runs the tap, water comes out, everyone nods. A showing tells you the well worked for 90 seconds. An inspection tells you whether it'll work for the next 15 years.
 
-Ask Marcus and Jenna, who bought a 1970s farmhouse outside Cashmere in 2024. The home inspector ran the faucets, checked the box, moved on. Six weeks after closing, the pump started short cycling, and a well company found a waterlogged pressure tank, a corroded pressure switch, and a pump drawing nearly double its rated amps. Total repair: $4,800. A $700 well inspection would have caught every bit of it, and they could've negotiated the price down or asked the seller to fix it before closing.
+Picture a buyer who purchases a 1970s farmhouse outside Cashmere. The home inspector runs the faucets, checks the box, moves on. Six weeks after closing, the pump starts short cycling, and a well company finds a waterlogged pressure tank, a corroded pressure switch, and a pump drawing nearly double its rated amps. Total repair: $4,800. A $700 well inspection would have caught every bit of it, and the buyer could have negotiated the price down or asked the seller to fix it before closing.
 
-If you've got an offer in on a well property anywhere in the Wenatchee Valley, [schedule a pre-purchase well inspection with us](/#contact) before your inspection contingency expires. We do them all the time, and we'll give you a straight report, not a sales pitch.
+If you've got an offer in on a well property anywhere in the Wenatchee Valley, [schedule a pre-purchase well inspection with us](/#contact) before your inspection contingency expires. We'll give you a straight report, not a sales pitch.
 
 ## What a Proper Well Inspection Covers
 
@@ -61,7 +61,7 @@ The inspector should check:
 
 ### The Wellhead, Casing, and Site
 
-Above ground, the inspector looks at the well cap (it should be tight, vermin-proof, and 6 to 12 inches above grade), the casing condition, and the seal. They'll also check setbacks: Washington requires wells to be at least 100 feet from septic drainfields and 50 feet from septic tanks. On older rural properties around Quincy and Moses Lake, we find violations of those setbacks more often than you'd think, and a contaminated well next to an old drainfield is a problem money doesn't easily fix.
+Above ground, the inspector looks at the well cap (it should be tight, vermin-proof, and 6 to 12 inches above grade), the casing condition, and the seal. They'll also check setbacks: Washington requires wells to be at least 100 feet from septic drainfields and 50 feet from septic tanks. On older rural properties around Quincy and Moses Lake, violations of those setbacks turn up more often than you'd think, and a contaminated well next to an old drainfield is a problem money doesn't easily fix.
 
 ### The Paper Trail
 
@@ -82,7 +82,7 @@ At minimum, test for:
 - **Arsenic.** Naturally occurring in parts of Washington's geology. You can't taste it, smell it, or see it.
 - **Hardness, iron, and manganese.** Not health threats, but they tell you whether you're also buying a water softener and filtration system, which can add $1,500 to $4,000.
 
-Take Dale, who bought five acres near Quincy in 2023 without a nitrate test. The well water looked and tasted fine. A routine test a year later came back at 12 mg/L, above the 10 mg/L safety standard, and he spent $2,300 on a reverse osmosis system he could have negotiated into the purchase. One $250 lab panel during his contingency period would have shifted that entire cost to the seller.
+Say a buyer purchases five acres near Quincy without a nitrate test. The well water looks and tastes fine. A routine test a year later comes back at 12 mg/L, above the 10 mg/L safety standard, and the buyer spends $2,300 on a reverse osmosis system that could have been negotiated into the purchase. One $250 lab panel during the contingency period would have shifted that entire cost to the seller.
 
 Use a state-certified lab, and make sure the sample is drawn correctly. We walk through the whole process in our guide to [well water testing in the Wenatchee area](/blog/well-water-testing-wenatchee/).
 
@@ -100,7 +100,7 @@ Here's the honest math. The inspection is cheap insurance against five-figure pr
 
 On a $500,000 rural property, a $900 inspection package is 0.18% of the purchase price. It's the cheapest line item in the entire transaction, and it's the only one that tells you whether the house actually has reliable water.
 
-Compare that to what we replace after the fact. A complete pump system replacement is detailed in our [well pump replacement service page](/well-pump-replacement-wenatchee/), and the numbers there make the inspection fee look like pocket change.
+Compare that to the cost of fixing things after the fact. A complete pump system replacement is detailed in our [well pump replacement service page](/well-pump-replacement-wenatchee/), and the numbers there make the inspection fee look like pocket change.
 
 Want a firm quote for your specific property? [Call us at (509) 300-5151](tel:+15093005151) with the address and we'll pull the well log before we even schedule.
 
@@ -131,7 +131,7 @@ Not every finding is a deal killer. Most are negotiating points. Here's how we'd
 - Evidence the well has run dry in past summers (ask the neighbors, they'll tell you)
 - A shared well with no written agreement and an uncooperative co-user
 
-Last spring, a buyer named Teresa called us about a place above Leavenworth. The inspection found 4 GPM in May and a static level 30 feet below the original well log reading. She didn't walk away. She used the report to negotiate $18,000 off the price, enough to cover a storage tank and low-yield pump system, and she closed knowing exactly what she was getting. That's what an inspection is for. It doesn't kill deals. It prices them correctly.
+Say a buyer is looking at a place above Leavenworth. The inspection finds 4 GPM in May and a static level 30 feet below the original well log reading. The buyer doesn't walk away. They use the report to negotiate $18,000 off the price, enough to cover a storage tank and low-yield pump system, and close knowing exactly what they're getting. That's what an inspection is for. It doesn't kill deals. It prices them correctly.
 
 If the well system needs work before or right after closing, we handle everything from [pressure tank replacement](/pressure-tank-replacement-wenatchee/) to full pump swaps, and we'll coordinate with your closing timeline.
 
@@ -146,7 +146,7 @@ Most Washington purchase contracts give you a 10-day inspection contingency. Tha
 
 One more tip: don't let the seller's well company do the inspection. Get an independent contractor whose only client in the deal is you.
 
-We've done pre-purchase inspections from Lake Chelan down to Moses Lake, and we know what the lenders and the local water tables both demand. [Request your free estimate here](/#contact) and we'll work inside your contingency clock.
+We serve buyers from Lake Chelan down to Moses Lake. [Request your free estimate here](/#contact) and we'll work inside your contingency clock.
 
 ## Frequently Asked Questions
 

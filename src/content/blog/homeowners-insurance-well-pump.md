@@ -17,7 +17,7 @@ faq:
   - question: "Should I file a claim for a $900 well pump repair?"
     answer: "Probably not, if your deductible is $1,000 or more. Even below the deductible line, a claim on your record can affect renewal pricing, so many homeowners pay small repairs directly. Get the diagnosis first, because the difference between a $250 switch and a $3,000 pump changes the answer completely."
   - question: "Does insurance cover water damage caused by a failed pressure tank?"
-    answer: "Often yes, even when the tank itself is not covered. Most policies separate the failed part, which is excluded as wear, from the sudden water damage it caused, which is frequently covered. That is exactly how the Leavenworth cabin above was settled, so it is worth asking your carrier about the damage even when the equipment is denied."
+    answer: "Often yes, even when the tank itself is not covered. Most policies separate the failed part, which is excluded as wear, from the sudden water damage it caused, which is frequently covered. That is the split in the Leavenworth cabin example above, so it is worth asking your carrier about the damage even when the equipment is denied."
 ---
 A July storm rolls up the Columbia, a transformer somewhere above your road takes a hit, and the next morning there is no water. You open the pump house and the control box is scorched. The quote to put water back in the house is $3,100. Your first thought, reasonably, is that this is exactly what you pay insurance for.
 
@@ -31,7 +31,7 @@ The adjuster is asking a different question: was this sudden and accidental, cau
 
 What no standard policy covers is equipment that simply wore out. Insurance is not a maintenance plan, and a well pump is a motor with bearings and seals running underwater for a decade or more. Wearing out is what it is designed to eventually do.
 
-That distinction explains nearly every approval and nearly every denial we see. Lightning is a peril. Fifteen years of sand is a maintenance issue.
+That distinction explains nearly every approval and nearly every denial. Lightning is a peril. Fifteen years of sand is a maintenance issue.
 
 If you are standing at a dead pump right now and need to know what you are looking at before you call the insurance company, [call (509) 300-5151](tel:+15093005151). Diagnosis runs $150 to $250 and gets applied toward the repair if you hire us. We answer 24/7 for no-water calls, and estimates are free.
 
@@ -58,7 +58,7 @@ The second is your deductible. Deductibles on rural Washington homes commonly ru
 
 ## Why Wear and Tear Sinks Most Well Pump Insurance Claims
 
-We pull a lot of pumps. The honest breakdown of why they come out is roughly this: age and hours, sand and grit, and electrical damage caused by something else in the system failing first.
+The honest breakdown of why pumps come out is roughly this: age and hours, sand and grit, and electrical damage caused by something else in the system failing first.
 
 Only that last category ever gets interesting to an insurer, and even then the trail usually leads somewhere excluded. A waterlogged pressure tank makes the pump start and stop dozens of times an hour. Every start is a heat spike in the motor windings. Six months of that and the motor burns out.
 
@@ -68,27 +68,27 @@ This is also why a service record helps you more than an argument does. If you c
 
 Worth knowing separately: the manufacturer's warranty on a newer pump is a different door entirely, and it sometimes pays when insurance will not. We covered that in detail in our post on [well pump warranty coverage](/blog/well-pump-warranty-coverage/).
 
-## Three Failures From Around the Valley and How the Coverage Landed
+## Three Hypothetical Failures and How the Coverage Might Land
 
-Names and addresses stay out of these on purpose. The numbers are real.
+These are made-up examples to show how coverage tends to play out. The numbers are illustrations, not records of real jobs.
 
-### A 1990s manufactured home on a 220-foot well outside East Wenatchee
+### Picture a 1990s manufactured home on a 220-foot well outside East Wenatchee
 
-Summer storm, a confirmed outage on the utility's own log, and a control box with burn marks inside it. The submersible motor was shorted to ground when we tested it. This was as clean a lightning claim as they come.
+A summer storm hits, the utility's own log confirms an outage, and the control box has burn marks inside it. The submersible motor tests shorted to ground. This is as clean a lightning claim as they come.
 
-Our invoice was $3,100: $2,750 to replace the submersible pump and $350 for a new control box, both inside our normal ranges. The carrier paid on the claim and the homeowner covered their $1,000 deductible, so roughly $2,100 came back. The outage record from the utility did more work in that file than anything we wrote.
+Say the repair bill is $3,100: $2,750 to replace the submersible pump and $350 for a new control box, both inside typical ranges. The carrier pays on the claim and the homeowner covers a $1,000 deductible, so roughly $2,100 comes back. The outage record from the utility does more work in that file than anything a contractor writes.
 
-### An orchard house above Cashmere on a submersible and a 44-gallon bladder tank
+### Say an orchard house above Cashmere runs a submersible and a 44-gallon bladder tank
 
-The pump was fourteen years old. The bladder tank had failed months earlier and nobody noticed, so the pump had been short cycling through a whole irrigation season. The motor finally quit in August with fruit on the trees.
+The pump is fourteen years old. The bladder tank failed months earlier and nobody noticed, so the pump has been short cycling through a whole irrigation season. The motor finally quits in August with fruit on the trees.
 
-Claim denied, and honestly it was the correct call under the policy. The repair came to $4,300: $3,200 for the pump and $1,100 for a new pressure tank, paid out of pocket. Had the tank been replaced when it first went waterlogged, the bill would have been the tank alone.
+The claim is denied, and honestly that is the correct call under the policy. The repair comes to $4,300: $3,200 for the pump and $1,100 for a new pressure tank, paid out of pocket. Had the tank been replaced when it first went waterlogged, the bill would have been the tank alone.
 
-### A cabin near Leavenworth left unheated over Christmas
+### Imagine a cabin near Leavenworth left unheated over Christmas
 
-The power went out during a cold snap, the pump house dropped below freezing and the pressure tank split. Water ran until someone arrived in January.
+The power goes out during a cold snap, the pump house drops below freezing and the pressure tank splits. Water runs until someone arrives in January.
 
-The carrier paid for the water damage to the structure but excluded the well equipment, because the policy required either maintained heat or a drained system in an unoccupied dwelling. Our part came to $1,570: $1,350 for the pressure tank and $220 for the pressure switch. If you close a place up for the winter, our guide to [winterizing a well pump](/blog/winterize-well-pump/) is the cheapest insurance available.
+The carrier pays for the water damage to the structure but excludes the well equipment, because the policy required either maintained heat or a drained system in an unoccupied dwelling. The equipment side comes to $1,570: $1,350 for the pressure tank and $220 for the pressure switch. If you close a place up for the winter, our guide to [winterizing a well pump](/blog/winterize-well-pump/) is the cheapest insurance available.
 
 ## Freezing and Flooding: The Two Exclusions That Catch People Here
 
@@ -137,4 +137,4 @@ Probably not, if your deductible is $1,000 or more. Even below the deductible li
 
 ### Does insurance cover water damage caused by a failed pressure tank?
 
-Often yes, even when the tank itself is not covered. Most policies separate the failed part, which is excluded as wear, from the sudden water damage it caused, which is frequently covered. That is exactly how the Leavenworth cabin above was settled, so it is worth asking your carrier about the damage even when the equipment is denied.
+Often yes, even when the tank itself is not covered. Most policies separate the failed part, which is excluded as wear, from the sudden water damage it caused, which is frequently covered. That is the split in the Leavenworth cabin example above, so it is worth asking your carrier about the damage even when the equipment is denied.
