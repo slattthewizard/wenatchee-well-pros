@@ -5,13 +5,30 @@ import Layout from '../../layouts/Layout.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
+  // Related posts: each post links to its 2 previous and 2 next siblings in the same tag
+  // (circular, by publish date), so every post gets inbound links from at least 2 others.
+  const byDate = (x, y) => (x.data.publishedDate + x.slug).localeCompare(y.data.publishedDate + y.slug);
+  const all = [...posts].sort(byDate);
+  const groups = {};
+  for (const p of all) (groups[p.data.tag ?? 'Other'] ??= []).push(p);
+  const related = (post) => {
+    let pool = groups[post.data.tag ?? 'Other'];
+    if (pool.length < 5) pool = all;
+    const i = pool.indexOf(post), n = pool.length;
+    const picks = [];
+    for (const d of [1, -1, 2, -2]) {
+      const p = pool[(i + d + n) % n];
+      if (p !== post && !picks.includes(p)) picks.push(p);
+    }
+    return picks.map(p => ({ slug: p.slug, title: p.data.navTitle ?? p.data.title }));
+  };
   return posts.map(post => ({
     params: { slug: post.slug },
-    props: { post },
+    props: { post, related: related(post) },
   }));
 }
 
-const { post } = Astro.props;
+const { post, related } = Astro.props;
 const { Content } = await post.render();
 
 const canonical = post.data.canonical ?? `https://wenatcheewellpros.com/blog/${post.slug}/`;
@@ -73,6 +90,7 @@ const faqSchema = faq.length > 0 ? JSON.stringify({
   ogTitle={title}
   ogDescription={post.data.metaDescription}
   ogImage={ogImage}
+  ogType="article"
 >
 
 <Fragment slot="head">
@@ -165,6 +183,14 @@ const faqSchema = faq.length > 0 ? JSON.stringify({
 
       <div class="article-content">
         <Content />
+        <nav aria-label="Related articles" style="margin-top:48px;padding-top:28px;border-top:1px solid #e3ded4;">
+          <h2 style="font-family:'Zilla Slab',Georgia,serif;font-size:22px;color:#0E4D6E;margin:0 0 14px;">Related Articles</h2>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:10px;">
+            {related.map(r => (
+              <li><a href={`/blog/${r.slug}/`} style="color:#B96A2C;font-weight:600;text-decoration:none;">&#8594; {r.title}</a></li>
+            ))}
+          </ul>
+        </nav>
       </div>
 
       <aside>
@@ -190,12 +216,12 @@ const faqSchema = faq.length > 0 ? JSON.stringify({
           <h3 style="font-family:'Zilla Slab',Georgia,serif;font-weight:700;font-size:18px;color:#0E4D6E;margin-bottom:12px;">Service Areas</h3>
           <p style="font-size:14px;line-height:1.7;color:#555;">Well pump service throughout North Central Washington:</p>
           <ul style="padding-left:18px;margin-top:8px;">
-            <li style="font-size:14px;color:#555;margin-bottom:4px;">Wenatchee, WA</li>
-            <li style="font-size:14px;color:#555;margin-bottom:4px;">East Wenatchee, WA</li>
-            <li style="font-size:14px;color:#555;margin-bottom:4px;">Cashmere, WA</li>
-            <li style="font-size:14px;color:#555;margin-bottom:4px;">Leavenworth, WA</li>
-            <li style="font-size:14px;color:#555;margin-bottom:4px;">Lake Chelan, WA</li>
-            <li style="font-size:14px;color:#555;margin-bottom:4px;">Quincy &amp; Moses Lake, WA</li>
+            <li style="font-size:14px;color:#555;margin-bottom:4px;"><a href="/well-pump-repair-wenatchee/" style="color:#B96A2C;text-decoration:none;">Wenatchee, WA</a></li>
+            <li style="font-size:14px;color:#555;margin-bottom:4px;"><a href="/well-service-east-wenatchee/" style="color:#B96A2C;text-decoration:none;">East Wenatchee, WA</a></li>
+            <li style="font-size:14px;color:#555;margin-bottom:4px;"><a href="/well-service-cashmere/" style="color:#B96A2C;text-decoration:none;">Cashmere, WA</a></li>
+            <li style="font-size:14px;color:#555;margin-bottom:4px;"><a href="/well-service-leavenworth/" style="color:#B96A2C;text-decoration:none;">Leavenworth, WA</a></li>
+            <li style="font-size:14px;color:#555;margin-bottom:4px;"><a href="/well-service-chelan/" style="color:#B96A2C;text-decoration:none;">Lake Chelan, WA</a></li>
+            <li style="font-size:14px;color:#555;margin-bottom:4px;"><a href="/well-service-quincy/" style="color:#B96A2C;text-decoration:none;">Quincy</a> &amp; <a href="/well-service-moses-lake/" style="color:#B96A2C;text-decoration:none;">Moses Lake</a>, WA</li>
           </ul>
         </div>
       </aside>
