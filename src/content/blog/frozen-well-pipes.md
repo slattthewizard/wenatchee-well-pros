@@ -21,9 +21,9 @@ faq:
 ---
 Your faucets quit on the coldest morning of the year. Around here, that timing is almost never a coincidence.
 
-When an arctic blast settles into the Columbia River valley and overnight temps drop into the single digits, frozen well pipes become the number one call we get. It's stressful, especially on a rural property where there's no city crew coming to help. The good news? Most freeze-ups can be thawed safely in a few hours, and almost all of them can be prevented for less than a couple hundred bucks.
+When an arctic blast settles into the Columbia River valley and overnight temps drop into the single digits, frozen well pipes become one of the most common emergencies. It's stressful, especially on a rural property where there's no city crew coming to help. The good news? Most freeze-ups can be thawed safely in a few hours, and almost all of them can be prevented for less than a couple hundred bucks.
 
-This guide walks you through how to confirm the freeze, where to look first, how to thaw the line without burning down your pump house or burning up your pump, and how to make sure it never happens again. We'll also cover what freeze damage actually costs in Chelan, Douglas, and Grant counties, with real numbers from real jobs.
+This guide walks you through how to confirm the freeze, where to look first, how to thaw the line without burning down your pump house or burning up your pump, and how to make sure it never happens again. We'll also cover what freeze damage actually costs in Chelan, Douglas, and Grant counties.
 
 If you've got no water right now and the thermometer reads 10 degrees, you can skip the reading and [call us at (509) 300-5151](tel:+15093005151). We run 24/7 emergency well service across the Wenatchee Valley, and frozen lines don't wait for business hours.
 
@@ -46,7 +46,7 @@ One more warning sign worth knowing: a pump that runs and runs without building 
 
 In North Central Washington, the frost line runs roughly 24 inches deep, and properly buried supply lines sit below it. So the line itself, out in the yard, almost never freezes. The trouble shows up at the weak points where pipe gets close to cold air.
 
-**The pump house.** Half the rural properties from Cashmere to Quincy have a small wellhead shed with a pressure tank inside. If the heat lamp bulb burned out in November and nobody noticed, the first hard cold snap freezes everything in that shed. This is far and away our most common freeze call.
+**The pump house.** Half the rural properties from Cashmere to Quincy have a small wellhead shed with a pressure tank inside. If the heat lamp bulb burned out in November and nobody noticed, the first hard cold snap freezes everything in that shed. This is far and away the most common place for a freeze.
 
 **The wellhead and pitless adapter.** Older wells, especially pre-1980s setups, sometimes have shallow connections or above-grade plumbing at the casing. Wind chill on an exposed wellhead does real damage.
 
@@ -54,7 +54,7 @@ In North Central Washington, the frost line runs roughly 24 inches deep, and pro
 
 **Frost-free hydrants that aren't draining.** A yard hydrant with a hose left attached can't drain back, and it'll freeze and split underground where you can't see it until spring.
 
-Marlene runs a vacation rental outside Leavenworth. During the January 2025 cold snap, lows hit minus 8 for four straight nights. Her guests left, the house sat at 50 degrees, and the supply line froze in the crawl space where insulation had fallen off a 4-foot run of pipe. The pump kept trying to push against the blockage and short-cycled itself for two days before anyone noticed. Total bill: $2,640 for a new pump and a thaw-out, all traceable to one missing piece of $12 foam insulation.
+Picture a vacation rental outside Leavenworth during a deep cold snap. The guests leave, the house sits at 50 degrees, and the supply line freezes in the crawl space where insulation has fallen off a 4-foot run of pipe. The pump keeps trying to push against the blockage and short-cycles for days before anyone notices. The result can be a new pump and a thaw-out, all traceable to one missing piece of $12 foam insulation.
 
 ## How to Thaw Frozen Well Pipes Safely
 
@@ -79,7 +79,7 @@ Safe heat sources, in order of usefulness:
 
 What's never safe: **open flame**. No propane torches, no heat guns on high held in one spot, no charcoal anything. Every winter somebody in the valley melts a PVC fitting or starts a pump house fire trying to rush it. Plastic pipe fails around 140 degrees. A torch hits that in seconds.
 
-Dale in Cashmere learned this one the hard way two winters back. His pump house line froze at 5 a.m., he was late for work, and the propane torch was right there on the shelf. He melted a 1-inch PVC elbow, flooded the pump house when the line thawed, and shorted his pressure switch. The freeze itself would've been a $200 fix. The torch turned it into $1,400.
+Say your pump house line freezes at 5 a.m., you're late for work, and the propane torch is right there on the shelf. Melt a 1-inch PVC elbow and the pump house floods when the line thaws, shorting the pressure switch. A simple freeze becomes a much bigger repair.
 
 ### Step 4: Be patient, then restore power
 
@@ -89,7 +89,7 @@ If two or three hours of heat gets you nowhere, the freeze is probably undergrou
 
 ## What Freeze Damage Costs in North Central Washington
 
-Here's what we actually see on invoices across Chelan, Douglas, and Grant counties. Prevention is the cheapest line on this table by a mile.
+Here's what freeze damage typically runs across Chelan, Douglas, and Grant counties. Prevention is the cheapest line on this table by a mile.
 
 | Item | Typical cost (Wenatchee area) |
 |---|---|
@@ -101,23 +101,23 @@ Here's what we actually see on invoices across Chelan, Douglas, and Grant counti
 | Submersible pump replacement after dry-run damage | $1,800 to $4,500 |
 | Pump house repair after flood or fire | $500 to $3,000+ |
 
-The pattern is obvious. A $40 roll of heat tape protects you from a four-figure February. And freeze events tend to stack damage: the pipe splits, which floods the pump house, which soaks the pressure switch, which strands the pump. If your system took a hard freeze this past winter, even if it seems fine now, it's worth having the pressure tank and fittings checked. Our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) sees spring leaks from winter freezes every single year.
+The pattern is obvious. A $40 roll of heat tape protects you from a four-figure February. And freeze events tend to stack damage: the pipe splits, which floods the pump house, which soaks the pressure switch, which strands the pump. If your system took a hard freeze this past winter, even if it seems fine now, it's worth having the pressure tank and fittings checked. Our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can check for the spring leaks winter freezes tend to leave behind.
 
 ## How to Prevent Frozen Well Pipes Next Winter
 
-Every freeze call we run was preventable. Here's the checklist we give our own neighbors, roughly in order of bang for the buck.
+Nearly every freeze is preventable. Here's a checklist, roughly in order of bang for the buck.
 
 **Insulate and heat the pump house.** Foam board on the walls, weatherstripping on the door, and a thermostat-controlled heater or heat lamp set to kick on at 38 degrees. A thermo cube outlet costs about $15 and turns any lamp into a freeze guard. We wrote a full walkthrough on [insulating a pump house properly](/blog/pump-house-insulation/) if you want the details.
 
 **Wrap exposed pipe with heat tape.** Anywhere supply line sees air, in the crawl space, at the wellhead, behind skirting, wrap it with UL-listed heat tape and cover it with foam pipe insulation. Follow the manufacturer's instructions, and don't overlap heat tape on itself.
 
-**Put a remote thermometer in the pump house.** A $25 wireless sensor on your phone tells you the heat lamp died before the pipes do. Rick in Quincy installed one after a close call in 2024. Last December it pinged him at 11 p.m. when his pump house dropped to 34 degrees. Burned-out bulb, five-minute fix, zero damage. That sensor has already paid for itself a hundred times over.
+**Put a remote thermometer in the pump house.** A $25 wireless sensor on your phone tells you the heat lamp died before the pipes do. If it pings you at 11 p.m. because the pump house dropped to 34 degrees, it's a burned-out bulb and a five-minute fix instead of a flooded shed.
 
 **Disconnect hoses and check hydrants.** Pull every garden hose by Halloween so frost-free hydrants and spigots can drain.
 
 **Seal crawl space vents for winter.** Close foundation vents and patch skirting gaps before the first hard freeze, then open them back up in spring.
 
-**Winterize vacant properties for real.** Cabins around Lake Chelan and rentals in Leavenworth need either maintained heat or a full winterization with the lines drained. Half measures are how Marlene got her $2,640 bill. Our [step-by-step well winterization guide](/blog/winterize-well-pump/) covers the whole process.
+**Winterize vacant properties for real.** Cabins around Lake Chelan and rentals in Leavenworth need either maintained heat or a full winterization with the lines drained. Half measures are how a missing piece of insulation turns into a pump replacement. Our [step-by-step well winterization guide](/blog/winterize-well-pump/) covers the whole process.
 
 The EPA's [private well owner resources](https://www.epa.gov/privatewells) are worth bookmarking too, since you're the water utility on your own property. The [Washington State Department of Health drinking water program](https://doh.wa.gov/community-and-environment/drinking-water) also publishes good guidance for well owners statewide, including post-emergency steps.
 
@@ -133,7 +133,7 @@ DIY thawing makes sense for accessible pipe in a pump house or crawl space. Stop
 - The pump ran dry against the blockage for more than a few minutes. It may have thermal damage even if it seems to work now.
 - Anything electrical got wet. Pressure switches, control boxes, and standing water don't mix, and 240 volts doesn't give second chances.
 
-We've thawed lines at 2 a.m. in Cashmere and swapped freeze-split tanks on Christmas Eve in East Wenatchee. It's part of living in a valley where summer hits 100 and winter hits zero. If you're staring at dry faucets right now, our [emergency well service](/emergency-well-service-wenatchee/) runs around the clock, and the estimate is free. Call [(509) 300-5151](tel:+15093005151) and we'll get your water back.
+Living in a valley where summer hits 100 and winter hits zero means freezes happen at all hours. If you're staring at dry faucets right now, our [emergency well service](/emergency-well-service-wenatchee/) runs around the clock, and the estimate is free. Call [(509) 300-5151](tel:+15093005151) and we'll get your water back.
 
 ## Frequently Asked Questions
 

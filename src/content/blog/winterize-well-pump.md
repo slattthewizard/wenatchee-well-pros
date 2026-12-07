@@ -7,7 +7,7 @@ primaryKeyword: "winterize well pump"
 secondaryKeywords: "winterize well system, well pump winterization, protect well pump from freezing, winterize pressure tank, frozen well pump"
 publishedDate: "2026-07-15"
 tag: "Maintenance"
-subtitle: "Last December, the temperature in Wenatchee dropped from 38 degrees to 4 degrees in less than 36 hours. Our phones didn't stop ringing for five days straight."
+subtitle: "A cold snap can drop the temperature from 38 degrees to 4 degrees in less than 36 hours. Well systems that aren't ready pay for it."
 canonical: "https://wenatcheewellpros.com/blog/winterize-well-pump/"
 faq:
   - question: "Do I need to winterize a submersible well pump?"
@@ -19,9 +19,9 @@ faq:
   - question: "What does professional well winterization cost?"
     answer: "In our service area, a standard winterization visit runs $150 to $250 depending on the size of the system and how much insulation or heat tape it needs. That typically covers a full inspection, pipe insulation, pressure tank and switch protection, and an air charge check on the tank. Compare that to $1,000 to $5,000 for a typical freeze-damage repair and it's the cheapest insurance you'll buy all year."
 ---
-Last December, the temperature in Wenatchee dropped from 38 degrees to 4 degrees in less than 36 hours. Our phones didn't stop ringing for five days straight.
+A cold snap can drop the temperature from 38 degrees to 4 degrees in less than 36 hours. Well systems that aren't ready pay for it.
 
-Almost every one of those calls had the same story. No water, a frozen pipe somewhere between the well and the house, and a homeowner who'd been meaning to get to winterization "next weekend." Here's the good news: if you winterize your well pump and the lines around it before the first hard freeze, you can skip almost all of that misery. Most of the work takes one Saturday afternoon and costs less than a tank of gas.
+The story is almost always the same. No water, a frozen pipe somewhere between the well and the house, and a homeowner who'd been meaning to get to winterization "next weekend." Here's the good news: if you winterize your well pump and the lines around it before the first hard freeze, you can skip almost all of that misery. Most of the work takes one Saturday afternoon and costs less than a tank of gas.
 
 In this guide, we'll walk through why North Central Washington freezes are so rough on well systems, the exact steps to winterize your well pump and pressure tank, what it costs to prep versus what it costs to fix, and what to do if a cold snap is rolling in tonight and you're not ready.
 
@@ -46,7 +46,7 @@ If you'd rather have a pro look the whole system over before the cold hits, [sch
 
 ## How to Winterize Your Well Pump: A 7-Step Checklist
 
-Here's the same checklist our techs run for customers every October. Do these in order and you'll have covered the failures that cause 90 percent of our winter emergency calls.
+Here's a checklist to run every October. Do these in order and you'll have covered the most common winter failures.
 
 ### 1. Inspect the well cap and casing
 
@@ -66,7 +66,7 @@ Your pressure tank holds 5 to 25 gallons of water at all times, and the pressure
 
 ### 5. Upgrade the pump house itself
 
-A pump house should hold above freezing on a 0 degree night. That usually means insulated walls, a sealed door, no gaps at the pipe penetrations, and a thermostatically controlled heater or a simple heat lamp rated for the space. A 250-watt heat lamp on a thermo cube (it switches on at 35 degrees) costs about $35 total and has saved more well systems in Chelan and Douglas counties than we can count. We wrote a full guide on [pump house insulation](/blog/pump-house-insulation/) if yours needs more than a quick fix.
+A pump house should hold above freezing on a 0 degree night. That usually means insulated walls, a sealed door, no gaps at the pipe penetrations, and a thermostatically controlled heater or a simple heat lamp rated for the space. A 250-watt heat lamp on a thermo cube (it switches on at 35 degrees) costs about $35 total. We wrote a full guide on [pump house insulation](/blog/pump-house-insulation/) if yours needs more than a quick fix.
 
 ### 6. Drain anything you won't use all winter
 
@@ -76,7 +76,7 @@ Irrigation lines, frost-free yard hydrants that aren't actually frost-free anymo
 
 Know where your pressure tank shutoff valve is. Know where the well pump breaker is. Tape our number, (509) 300-5151, inside the pump house door. When something freezes at 11 pm on a Friday, you don't want to be figuring this out from scratch.
 
-Gary up in Leavenworth learned step 3 the expensive way two winters ago. His pipe run from the wellhead crossed about 18 feet of unheated crawl space with nothing but 30-year-old fiberglass batts sagging above it. The pipe froze on December 19th, split in two places, and dumped roughly 400 gallons under his house before he noticed the pressure drop. Between the pipe repair, the emergency call, and the crawl space cleanup, he was out about $2,300. The heat tape that would've prevented it: $55.
+Here's what skipping step 3 can look like. Say the pipe run from the wellhead crosses about 18 feet of unheated crawl space with nothing but 30-year-old fiberglass batts sagging above it. The pipe freezes, splits in two places, and dumps roughly 400 gallons under the house before anyone notices the pressure drop. Between the pipe repair, the emergency call, and the crawl space cleanup, the bill could reach about $2,300. The heat tape that would've prevented it: $55.
 
 ## Don't Forget the Pressure Tank, Pump House, and Power
 
@@ -94,13 +94,13 @@ Ice storms and heavy snow knock out power across Chelan, Douglas, and Grant coun
 
 Fall is also the right time for an annual water test, since you're already paying attention to the system. The EPA recommends private well owners [test their water at least once a year](https://www.epa.gov/privatewells), and the [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) has good guidance specific to our state's private wells.
 
-Marta, who runs a small orchard property outside Quincy, called us last fall for a winterization visit and almost canceled because "everything worked fine." Our tech found her pressure tank had lost its air charge and was making the pump cycle 3 to 4 times more than it should. The pump was 14 years old. We replaced the tank for $675, and that pump is still running today. If it had short cycled through one more winter, she'd have been looking at a $2,800 pump replacement instead, probably during a January cold snap with a frozen access road.
+Say you book a winterization visit and almost cancel because "everything works fine." The check finds the pressure tank has lost its air charge and is making a 14-year-old pump cycle 3 to 4 times more than it should. Replacing the tank for $675 can keep that pump running. If it short cycled through one more winter, you could be looking at a $2,800 pump replacement instead, probably during a January cold snap with a frozen access road.
 
 If your tank is older or acting up, our [pressure tank replacement service in Wenatchee](/pressure-tank-replacement-wenatchee/) can usually swap it in a single visit.
 
 ## What Winterizing Costs vs. What a Freeze Costs
 
-Here's the math that convinces most people. These are typical numbers from jobs in our service area, not national averages.
+Here's the math that convinces most people. These are typical numbers for our service area, not national averages.
 
 | Item | Winterize Now | Fix After a Freeze |
 |---|---|---|
@@ -141,7 +141,7 @@ Call a pro when:
 - Anything electrical beyond flipping a breaker is involved
 - You bought the place recently and have never actually seen the whole system
 
-The Hendersons in East Wenatchee fit that last one. They bought a 1978 rancher in August, had no idea the pressure tank sat in an uninsulated lean-to behind the garage, and found out during the first November freeze when the switch tube iced up. The fix that night was $385. The winterization visit that would've caught it: $175. They booked one for this fall before our truck left the driveway.
+That last one is easy to picture. Say you buy a 1978 rancher in August, have no idea the pressure tank sits in an uninsulated lean-to behind the garage, and find out during the first November freeze when the switch tube ices up. The fix that night could be $385. The winterization visit that would've caught it: $175.
 
 A fall winterization visit also doubles as a general health check on your pump, tank, and controls, which matters because most well pumps around here last 10 to 15 years and the failures cluster in winter. A planned replacement on a sunny day beats an emergency one in a blizzard.
 

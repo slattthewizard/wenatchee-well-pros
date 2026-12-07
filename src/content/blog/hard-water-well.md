@@ -17,11 +17,11 @@ faq:
   - question: "Will a water softener hurt my well pump or use too much water?"
     answer: "No, a correctly installed softener has no effect on your pump because it sits downstream of the pressure tank. Regeneration uses roughly 35 to 65 gallons per cycle, typically once or twice a week, which is a rounding error for most wells. If your well is very low yield, tell your installer so they can set regeneration timing and salt efficiency accordingly."
   - question: "How much does a water softener cost for a well?"
-    answer: "Plan on $1,200 to $3,000 installed for a quality salt-based unit sized for typical local hardness, and $2,500 to $5,500 if you also need iron treatment ahead of it. Ongoing cost is mostly salt, usually $10 to $25 a month. Cheap undersized units cost less upfront and fail early on very hard well water, so size to your tested numbers. --- Hard well water won't flood your basement or leave you without water on a Saturday night. It just sits there, quietly taxing every appliance and fixture you own. Test your water, know your number, and treat it once, correctly. Wenatchee Well Pros serves Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Free estimates, licensed and insured in Washington. Call (509) 300-5151 or email info@wenatcheewellpros.com."
+    answer: "Plan on $1,200 to $3,000 installed for a quality salt-based unit sized for typical local hardness, and $2,500 to $5,500 if you also need iron treatment ahead of it. Ongoing cost is mostly salt, usually $10 to $25 a month. Cheap undersized units cost less upfront and fail early on very hard well water, so size to your tested numbers."
 ---
 That white crust on your faucets isn't soap scum. It's rock, dissolved out of the ground and redeposited inside your home, one gallon at a time.
 
-If you're on a private well anywhere from Cashmere to Moses Lake, you've probably noticed it. Hard well water is one of the most common issues we see in North Central Washington, and most homeowners shrug it off as a cosmetic annoyance. It's not. Hard water shortens the life of your water heater, scales up your pressure tank, clogs fixtures, and can even strain your well pump.
+If you're on a private well anywhere from Cashmere to Moses Lake, you've probably noticed it. Hard well water is one of the most common issues in North Central Washington, and most homeowners shrug it off as a cosmetic annoyance. It's not. Hard water shortens the life of your water heater, scales up your pressure tank, clogs fixtures, and can even strain your well pump.
 
 The good news is that hardness is one of the easiest well water problems to diagnose and fix. In this guide we'll cover why wells around Wenatchee run hard, the warning signs to watch for, what the damage actually costs, and which softener options make sense for a rural well system. Real numbers, no scare tactics.
 
@@ -82,15 +82,15 @@ Here's where homeowners get surprised. Hardness doesn't break things overnight. 
 
 ### Your water heater takes the worst of it
 
-Marlene in East Wenatchee called us in February with no hot water. Her electric water heater was six years old, and when we pulled the lower element, it came out wearing an inch of scale, like a fossil. The tank bottom held a couple inches of mineral sludge. The unit should've lasted 12 years. It got six, and the replacement ran her $1,450 installed. Her well tested at 17 grains. A softener would've cost less than the years she lost off that heater.
+Say your electric water heater quits with no hot water at six years old. Pull the lower element and it can come out wearing an inch of scale, like a fossil, with a couple inches of mineral sludge in the tank bottom. A unit that should have lasted 12 years got six, and a replacement runs around $1,450 installed. On a well testing 17 grains, a softener costs less than the years lost off that heater.
 
 The U.S. Department of Energy and water industry studies have found that scale buildup can cut water heater efficiency significantly, because the element has to heat through a rock layer before it heats water. You pay for that on every electric bill, then again at replacement time.
 
 ### Your pressure tank and pump system feel it too
 
-Scale doesn't stop at the water heater. It builds up on the pressure switch nipple, inside tank tees, and at check valves. We see plugged pressure switch tubes cause erratic cycling all the time on very hard wells.
+Scale doesn't stop at the water heater. It builds up on the pressure switch nipple, inside tank tees, and at check valves. Plugged pressure switch tubes can cause erratic cycling on very hard wells.
 
-Rick out in Quincy replaced his pressure switch twice in one year trying to chase a [short cycling problem](/blog/well-pump-short-cycling/). The real culprit was a scaled-up switch nipple and a waterlogged tank. Short cycling makes a submersible pump start and stop far more than it's designed to, and starts are what wear pumps out. His fix was a [new pressure tank](/pressure-tank-replacement-wenatchee/) with a clean tank tee, about $750, plus a softener to keep it from happening again. Cheaper than the $2,800 pump replacement he was headed toward.
+A common pattern: someone replaces a pressure switch twice in one year trying to chase a [short cycling problem](/blog/well-pump-short-cycling/), when the real culprit is a scaled-up switch nipple and a waterlogged tank. Short cycling makes a submersible pump start and stop far more than it's designed to, and starts are what wear pumps out. The fix is a [new pressure tank](/pressure-tank-replacement-wenatchee/) with a clean tank tee, about $750, plus a softener to keep it from happening again. Cheaper than the $2,800 pump replacement that scenario was heading toward.
 
 ### The slow stuff: pipes, fixtures, and appliances
 
@@ -126,11 +126,11 @@ Once you know your numbers, here's the honest rundown of what's on the market an
 
 For most wells in the Wenatchee valley testing over 7 grains, a properly sized salt-based softener is the answer. It's the only option that actually removes calcium and magnesium rather than just trying to manage them. A quality unit sized for your family and your water lasts 15 to 20 years.
 
-Salt-free conditioners have a place on moderately hard water where you only care about scale. At 15 or 20 grains with iron in the mix, they disappoint people. We've pulled out more than a few.
+Salt-free conditioners have a place on moderately hard water where you only care about scale. At 15 or 20 grains with iron in the mix, they disappoint people.
 
-The Garza family near Cashmere is a good example of doing it right. Their orchard-country well tested at 22 grains with 1.5 ppm iron. They'd been quoted a bargain big-box softener at $900, sized for city water. Instead they installed an iron filter ahead of a 64,000-grain softener, about $4,200 total. Two years later their water heater anode looked nearly new at inspection, and Mrs. Garza will tell anyone who listens about not scrubbing toilet rings anymore.
+Here's what doing it right looks like. Say a well tests at 22 grains with 1.5 ppm iron. A bargain big-box softener at $900, sized for city water, will struggle. An iron filter ahead of a 64,000-grain softener, about $4,200 total, is sized for the actual water, and the payoff is a water heater anode that stays in good shape and no more scrubbing toilet rings.
 
-One placement note for rural properties: the softener goes after the pressure tank, never before it. And if your pump house freezes in winter, the softener needs to live somewhere heated. We see cracked softener valves every January from units installed in unheated outbuildings.
+One placement note for rural properties: the softener goes after the pressure tank, never before it. And if your pump house freezes in winter, the softener needs to live somewhere heated. Cracked softener valves are a common January failure for units installed in unheated outbuildings.
 
 Want a recommendation matched to your actual water instead of a sales pitch? [Schedule a free estimate](/#contact) and we'll test, size, and quote it in one visit.
 
@@ -168,4 +168,4 @@ Plan on $1,200 to $3,000 installed for a quality salt-based unit sized for typic
 
 Hard well water won't flood your basement or leave you without water on a Saturday night. It just sits there, quietly taxing every appliance and fixture you own. Test your water, know your number, and treat it once, correctly.
 
-Wenatchee Well Pros serves Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Free estimates, licensed and insured in Washington. Call [(509) 300-5151](tel:+15093005151) or email info@wenatcheewellpros.com.
+Wenatchee Well Pros serves Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Free estimates. Call [(509) 300-5151](tel:+15093005151).

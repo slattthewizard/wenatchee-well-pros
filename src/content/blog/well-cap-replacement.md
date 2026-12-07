@@ -31,17 +31,17 @@ Your well casing is a steel or PVC pipe that runs from the surface down to the a
 
 A proper cap does four things. It blocks insects, rodents, and snakes from falling into the well. It keeps surface water, dust, and orchard spray drift from running down the casing. It protects the electrical wiring that feeds your pump. And it vents the well through a screened opening so the water level can rise and fall without pulling a vacuum.
 
-When the seal fails, your well becomes an open invitation. The [EPA's guidance on private wells](https://www.epa.gov/privatewells) lists a damaged or missing cap as one of the most common contamination pathways, and we see it constantly out here. Mice love the warmth around well wiring in October. Earwigs and spiders nest under loose caps all summer. One dead mouse in a well can push coliform and E. coli counts through the roof.
+When the seal fails, your well becomes an open invitation. The [EPA's guidance on private wells](https://www.epa.gov/privatewells) lists a damaged or missing cap as one of the most common contamination pathways, and it's common out here. Mice love the warmth around well wiring in October. Earwigs and spiders nest under loose caps all summer. One dead mouse in a well can push coliform and E. coli counts through the roof.
 
 Here's the part that surprises people: in our service area, the cap takes real abuse. Wenatchee summers bake plastic caps at 100 degrees until they get brittle. Winters drop below zero and crack them. Orchard mowers clip them. Sprinklers hammer them with hard water deposits. A cap that would last 30 years in a mild climate might give out in 15 here.
 
 If you haven't looked at your well cap in the last year, go look at it today. And if something seems off, [request a free well checkup](/#contact) and we'll take a look, no charge and no pressure.
 
-### A Quick Story From Cashmere
+### How a Small Cap Problem Grows
 
-Marv, an orchardist outside Cashmere, called us last spring because his water "tasted a little earthy." Nothing dramatic. We pulled his cap, a 1990s slip-on style, and found the gasket completely rotted and a mouse nest tucked against the wiring. His water test came back positive for total coliform.
+Say your water "tastes a little earthy." Nothing dramatic. You pull the cap, an old slip-on style, and find the gasket completely rotted and a mouse nest tucked against the wiring. A water test comes back positive for total coliform.
 
-The fix: a $95 sanitary cap and a [shock chlorination treatment](/blog/well-chlorination-shock/) to disinfect the well. Total bill around $450. If he'd caught the cap five years earlier, it would've been a $200 service call. If he'd waited another year, he might've been looking at a contaminated pump and pressure tank too.
+The fix is a sanitary cap plus a [shock chlorination treatment](/blog/well-chlorination-shock/) to disinfect the well, which costs more than catching the cap years earlier would have. Wait another year, and you might be looking at a contaminated pump and pressure tank too.
 
 ## 6 Signs You Need Well Cap Replacement
 
@@ -53,11 +53,11 @@ UV exposure and freeze-thaw cycles destroy plastic caps over time. Look for spid
 
 ### 2. The cap wiggles or lifts by hand
 
-Grab the cap and give it a gentle twist. A sanitary cap should be bolted down tight. If it spins, rocks, or lifts off with no effort, it's not sealing, period. We've found caps in Quincy and Moses Lake sitting on the casing held down by nothing but a rock.
+Grab the cap and give it a gentle twist. A sanitary cap should be bolted down tight. If it spins, rocks, or lifts off with no effort, it's not sealing, period. Some caps end up sitting on the casing held down by nothing but a rock.
 
 ### 3. Missing or torn vent screen
 
-The vent must be screened with fine mesh, pointed downward. If the screen is torn or missing, insects walk right in. This is the single most common defect we find on otherwise decent caps.
+The vent must be screened with fine mesh, pointed downward. If the screen is torn or missing, insects walk right in. This is among the most common defects on otherwise decent caps.
 
 ### 4. Bugs, webs, or rodent droppings under the lid
 
@@ -98,11 +98,11 @@ Here's the honest math. The part is cheap. You're mostly paying for the trip, th
 
 Compare that to the downstream costs of ignoring it. A contaminated well needs disinfection, retesting, sometimes weeks of bottled water. A mouse that chews pump wiring can kill a pump motor, and a full [well pump replacement runs $1,800 to $4,500](/blog/well-pump-replacement-cost/) around here. The cap is the cheapest insurance in your whole water system.
 
-### Linda in Quincy Learned This One the Hard Way
+### Why Waiting on a Cracked Cap Gets Expensive
 
-Linda runs a small place outside Quincy, surrounded by row crops. Her well cap got clipped by a brush mower in July and cracked along one side. She figured she'd deal with it after harvest. Then the fall irrigation runoff came, three months of dust and spray drift settled around the wellhead, and her annual nitrate test jumped from 2 ppm to 7 ppm.
+Picture a small place surrounded by row crops. A brush mower clips the well cap and cracks it along one side, and you figure you'll deal with it after harvest. Then fall irrigation runoff comes, months of dust and spray drift settle around the wellhead, and your annual nitrate test climbs.
 
-Nitrates in farm country are a real concern, and a compromised cap gives surface contamination a direct path. She ended up spending about $1,400 on a new cap, a casing extension to get the wellhead higher above grade, and follow-up testing. The cap alone, fixed in July, would've been $250.
+Nitrates in farm country are a real concern, and a compromised cap gives surface contamination a direct path. You can end up paying for a new cap, a casing extension to get the wellhead higher above grade, and follow-up testing. The cap alone, fixed right away, would have been far cheaper.
 
 If you're in farm country, this matters double for you. Pair any cap work with regular [well water testing](/blog/well-water-testing-wenatchee/) so you actually know what's in your glass.
 
@@ -114,12 +114,12 @@ If your well has a simple cap with no wiring passing through it, and you're just
 
 But stop and call a pro if any of these apply:
 
-- **Pump wiring runs through the cap.** Most submersible setups route the pump wires through a conduit fitting in the cap. That means working inches from 240-volt conductors over an open well. Kill the breaker, sure, but if the wiring is brittle, spliced, or undersized, this is not the place to learn. Wiring damage is one of the top reasons we get called out for [well pump repair](/well-pump-repair-wenatchee/).
+- **Pump wiring runs through the cap.** Most submersible setups route the pump wires through a conduit fitting in the cap. That means working inches from 240-volt conductors over an open well. Kill the breaker, sure, but if the wiring is brittle, spliced, or undersized, this is not the place to learn. Wiring damage is one of the common reasons for [well pump repair](/well-pump-repair-wenatchee/).
 - **Anything could fall down the well.** A dropped bolt, tool, or chunk of old cap can wedge against your pump or drop line. Retrieving objects from 200 feet down costs far more than a service call.
 - **The casing is corroded, dented, or out of round.** A new cap won't seal on a damaged casing, and forcing it can crack the casing lip.
 - **You find evidence of contamination.** Droppings, dead insects, or a sour smell means the well likely needs disinfection, not just a lid.
 
-Our cap-only service calls in the Wenatchee, East Wenatchee, and Cashmere area usually run $175 to $300 all-in, and we inspect the wiring, the vent, and the top of the drop pipe while we're in there. That ten-minute look has caught failing pumps early more times than we can count. [Book a free estimate here](/#contact) and we'll give you a firm number before any work starts.
+Cap-only service calls in the Wenatchee, East Wenatchee, and Cashmere area usually run $175 to $300 all-in, and it's worth having the wiring, the vent, and the top of the drop pipe inspected while the cap is off. That ten-minute look can catch a failing pump early. [Book a free estimate here](/#contact) and we'll give you a firm number before any work starts.
 
 ## How to Make Your New Cap Last 25 Years
 
@@ -129,9 +129,9 @@ Walk the wellhead each spring and fall. Check that the cap is tight, the vent sc
 
 Flag the wellhead before mowing season. A $5 driveway marker has saved a lot of caps from a lot of brush hogs. In winter, don't let the snowblower throw ice chunks at it, and if your wellhead sits inside a pump house, good pump house insulation protects the cap, the wiring, and the pipes all at once.
 
-And put the cap on your annual checklist next to your water test. Around half the wellhead problems we find were visible for at least a year before anyone called. A glance in April and a glance in October is all it takes.
+And put the cap on your annual checklist next to your water test. Many wellhead problems are visible for a year or more before anyone acts. A glance in April and a glance in October is all it takes.
 
-One more local note: Greg, up the Entiat side of Lake Chelan, had us out in January for a no-water emergency. The well was fine. His vent screen had corroded out years earlier, and ice had formed inside the cap around the wiring, eventually shorting the pump circuit. New cap, repaired connections, water back the same afternoon. Two minutes of inspection any previous fall would've caught it. If you ever do wake up to nothing at the tap, our [emergency well service](/emergency-well-service-wenatchee/) runs 24/7, because no water in January isn't a wait-until-Monday problem.
+One more local scenario: a no-water emergency in January where the well itself is fine. The vent screen corroded out years earlier, and ice formed inside the cap around the wiring, eventually shorting the pump circuit. Two minutes of inspection any previous fall would have caught it. If you ever do wake up to nothing at the tap, our [emergency well service](/emergency-well-service-wenatchee/) runs 24/7, because no water in January isn't a wait-until-Monday problem.
 
 ## Frequently Asked Questions
 

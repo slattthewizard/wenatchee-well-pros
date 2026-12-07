@@ -15,7 +15,7 @@ faq:
   - question: "Will my well refill after running dry?"
     answer: "Usually, yes. Most wells around Wenatchee recover when winter snowpack recharges the aquifer, and many recover partially overnight even in summer. The exception is a well in an aquifer with long-term decline, where each year's low is lower than the last. That's why tracking your level year over year matters."
   - question: "How much does it cost to fix a well that's running dry?"
-    answer: "It ranges widely. Lowering the pump runs $800 to $2,500, storage systems $2,500 to $7,000, hydrofracking $5,000 to $10,000, and a new well $25,000 or more. Over half the \"dry well\" calls we get turn out to be pump or tank problems that cost far less, so test before you spend."
+    answer: "It ranges widely. Lowering the pump runs $800 to $2,500, storage systems $2,500 to $7,000, hydrofracking $5,000 to $10,000, and a new well $25,000 or more. Many \"dry well\" scares turn out to be pump or tank problems that cost far less, so test before you spend."
   - question: "Can I keep using water if I think my well is going dry?"
     answer: "Use it lightly and watch closely. The real danger is the pump running dry, which can destroy the motor in hours. If you hear the pump running with no water coming out, shut it off at the breaker and call a pro at (509) 300-5151. Don't open the well or touch wiring beyond the breaker yourself."
 ---
@@ -29,7 +29,7 @@ In this guide we'll walk through why wells run dry in North Central Washington, 
 
 Our valley is beautiful and bone dry. Wenatchee gets around 9 inches of rain a year. The water under your property comes from snowpack in the Cascades and the Columbia River system slowly recharging the aquifers, and that recharge isn't guaranteed.
 
-When snowpack runs thin, the water table drops. Add irrigation season, when orchards and alfalfa fields from Cashmere to Quincy are pulling hard from the same aquifers, and late summer becomes the danger zone. We see the most low-water calls between July and early October, almost every year.
+When snowpack runs thin, the water table drops. Add irrigation season, when orchards and alfalfa fields from Cashmere to Quincy are pulling hard from the same aquifers, and late summer becomes the danger zone. Low-water trouble shows up most between July and early October.
 
 Your well doesn't have to be empty to "run dry." It just has to drop below your pump. Most submersible pumps around here sit 20 to 50 feet above the bottom of the well. If the static water level falls below the pump intake, you get air, sputtering, and sediment, even though there's still water further down the column.
 
@@ -45,7 +45,7 @@ If your water is already acting up and you'd rather not guess, [schedule a free 
 
 ## 7 Warning Signs Your Well Is Running Dry
 
-These are the symptoms we hear on the phone, roughly in the order they show up.
+These are the common symptoms, roughly in the order they show up.
 
 ### 1. Sputtering faucets and air in the lines
 
@@ -75,25 +75,25 @@ If three houses on your road in Cashmere or Malaga all start sputtering the same
 
 If your well report shows a low yield, like 3 gallons per minute or less, or the well went dry in a past drought year, treat every symptom seriously.
 
-Here's what ignoring the signs looks like. Dale in Cashmere noticed his water sputtering in late July and figured the heat would pass. Two weeks later his pump was running nonstop, and by the time he called us the motor had cooked itself dry. The water level had dropped 18 feet below his pump intake. He ended up paying $2,800 to replace the burned-out pump, plus $900 to lower the new one 40 feet. Catching it at the sputtering stage would've saved him the pump entirely.
+Here's what ignoring the signs looks like. Say you notice water sputtering in late July and figure the heat will pass. Two weeks later the pump is running nonstop, and by the time you call for help the motor has cooked itself dry. The water level has dropped 18 feet below the pump intake. You end up paying $2,800 to replace the burned-out pump, plus $900 to lower the new one 40 feet. Catching it at the sputtering stage would've saved the pump entirely.
 
 If your pump is running and no water is coming out, shut it off at the breaker right now and [call us at (509) 300-5151](tel:+15093005151). We run 24/7 emergency service across the valley, and shutting the pump off is the single best thing you can do to protect it.
 
 ## Is It Really a Dry Well? Look-Alike Problems
 
-Here's the part most articles skip. In our experience, more than half of "my well is dry" calls aren't a dry well at all. Before you start pricing a new well, rule these out.
+Here's the part most articles skip. Many "my well is dry" scares aren't a dry well at all. Before you start pricing a new well, rule these out.
 
 **Failing pump.** A worn pump loses capacity slowly, which mimics a dropping water table. Pumps around here last 10 to 15 years on average. If yours is past that, suspect the pump first. Our guide to the [signs your well pump is failing](/blog/signs-well-pump-failing/) walks through the tells.
 
-**Waterlogged pressure tank.** When the air charge in your pressure tank fails, you get rapid pressure swings and a pump that short cycles. Feels like a water problem, it's a $600 to $1,200 tank problem. We handle [pressure tank replacement in Wenatchee](/pressure-tank-replacement-wenatchee/) all the time, usually same week.
+**Waterlogged pressure tank.** When the air charge in your pressure tank fails, you get rapid pressure swings and a pump that short cycles. Feels like a water problem, it's a $600 to $1,200 tank problem. We handle [pressure tank replacement in Wenatchee](/pressure-tank-replacement-wenatchee/).
 
 **Pressure switch or electrical issues.** A corroded pressure switch or a tripping breaker can cut water off completely. Sudden total loss of water actually points away from a dry well, since aquifers fade gradually. If your water stopped all at once, check the breaker before anything else.
 
-**Leaks.** A cracked drop pipe in the well or a leaking buried line between the well and house can mimic low yield perfectly. We once chased a "dry well" in Leavenworth that turned out to be a pinhole leak dumping 4 gallons a minute into a hillside.
+**Leaks.** A cracked drop pipe in the well or a leaking buried line between the well and house can mimic low yield perfectly. A "dry well" can even turn out to be a pinhole leak dumping 4 gallons a minute into a hillside.
 
 The way to know for sure is a water level measurement and a flow test. We drop a sounder down the well, measure the static level, then pump and measure drawdown. An hour of testing tells you whether the problem is in the aquifer or the equipment. If it's equipment, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can usually fix it the same day.
 
-Marlene, who runs a small orchard property outside Quincy, called us last September convinced her 30-year-old well had finally died. The flow test told a different story. Her static level was fine at 95 feet, but her 14-year-old pump was producing half its rated flow. A new pump fixed her for $2,400, instead of the $25,000 new well she'd been bracing for. She about hugged the technician.
+Picture an owner convinced a 30-year-old well has finally died. The flow test tells a different story. The static level is fine at 95 feet, but a 14-year-old pump is producing half its rated flow. A new pump fixes it for $2,400, instead of the $25,000 new well the owner had been bracing for.
 
 ## Your Options When the Well Really Is Running Dry
 
@@ -117,7 +117,7 @@ A few notes on each.
 
 **Deepening or drilling new** is the big swing. New wells in our area commonly run 200 to 600 feet, and any new well or deepening requires a notice of intent filed with the state. The [Washington Department of Ecology's well construction program](https://ecology.wa.gov/water-shorelines/water-supply/wells) covers the rules, and we handle the paperwork for our customers. Get firm quotes on the cheaper options before you commit to this one.
 
-One more from the field. Rick near Lake Chelan had a 120-foot well making barely 1.5 GPM by August 2024. Drillers quoted him $38,000 for a new 500-foot well. Instead we lowered his pump 25 feet, added a 1,500-gallon buried cistern and a constant-pressure booster system for a total of $9,200. Two summers later his family of five hasn't run short once.
+One more scenario. Say a 120-foot well is making barely 1.5 GPM by August, and drillers quote $38,000 for a new 500-foot well. Instead, lowering the pump 25 feet and adding a 1,500-gallon buried cistern and a constant-pressure booster system could total $9,200, and a family of five may not run short again.
 
 Not sure which path fits your well and budget? [Request a free estimate](/#contact) and we'll test your well, lay out the numbers, and tell you straight if the cheap fix will hold.
 
@@ -145,7 +145,7 @@ Usually, yes. Most wells around Wenatchee recover when winter snowpack recharges
 
 ### How much does it cost to fix a well that's running dry?
 
-It ranges widely. Lowering the pump runs $800 to $2,500, storage systems $2,500 to $7,000, hydrofracking $5,000 to $10,000, and a new well $25,000 or more. Over half the "dry well" calls we get turn out to be pump or tank problems that cost far less, so test before you spend.
+It ranges widely. Lowering the pump runs $800 to $2,500, storage systems $2,500 to $7,000, hydrofracking $5,000 to $10,000, and a new well $25,000 or more. Many "dry well" scares turn out to be pump or tank problems that cost far less, so test before you spend.
 
 ### Can I keep using water if I think my well is going dry?
 

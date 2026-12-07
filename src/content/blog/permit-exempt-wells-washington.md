@@ -17,15 +17,15 @@ faq:
   - question: "Does an old exempt well lose its status under the new rules?"
     answer: "No. Wells that were already drilled and in use kept the rules that applied when they were established, and the 2018 law didn't take anything away from existing users. The bigger risk to an old well is nonuse. If the water hasn't been put to beneficial use for five or more years, the right can be relinquished, so document your usage if a property has sat vacant."
   - question: "Can two or more homes share one permit-exempt well?"
-    answer: "Yes, group domestic use is allowed under the same 5,000 gallon daily limit, and shared exempt wells are common across North Central Washington. You'll want a recorded well-sharing agreement covering costs, access, and maintenance, and at a certain number of connections the system can become a regulated Group B public water system. Get the agreement in writing before money changes hands. --- Wenatchee Well Pros services well pumps, pressure tanks, and water systems on permit-exempt wells throughout Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Licensed and insured in Washington. Free estimates, straight answers, and 24/7 emergency well service when the water stops."
+    answer: "Yes, group domestic use is allowed under the same 5,000 gallon daily limit, and shared exempt wells are common across North Central Washington. You'll want a recorded well-sharing agreement covering costs, access, and maintenance, and at a certain number of connections the system can become a regulated Group B public water system. Get the agreement in writing before money changes hands."
 ---
 You can drill a well on your own land in Washington and pump up to 5,000 gallons a day without ever applying for a water right. No hearing, no years-long wait, no permit from the state for the water itself. That one sentence has put running water in thousands of homes across Chelan, Douglas, and Grant counties.
 
-It's also one of the most misunderstood laws in rural real estate. We've met folks in Cashmere who thought "exempt" meant "no rules at all" and folks in Quincy who thought they needed a full water right just to water a garden. Both were wrong, and both nearly made expensive mistakes.
+It's also one of the most misunderstood laws in rural real estate. Some people think "exempt" means "no rules at all," and others think they need a full water right just to water a garden. Both are wrong, and both can lead to expensive mistakes.
 
 Here's the deal. A permit exempt well in Washington is exempt from one specific thing: the water right permit. Everything else, the drilling rules, the construction standards, the county building requirements, the daily gallon limits, still applies. This article walks through exactly what the exemption covers, what changed after the Hirst decision, what's different in our basins around Wenatchee, and the steps you still have to take before a drill rig shows up.
 
-We're Wenatchee Well Pros. We don't drill new wells, but we service the pumps, pressure tanks, and water systems on exempt wells all over North Central Washington, and we get these questions weekly. If you've got a well question that can't wait, [call us at (509) 300-5151](tel:+15093005151) and we'll give you a straight answer for free.
+We're Wenatchee Well Pros. We don't drill new wells, but we service the pumps, pressure tanks, and water systems on exempt wells all over North Central Washington. If you've got a well question that can't wait, [call us at (509) 300-5151](tel:+15093005151) and we'll give you a straight answer for free.
 
 ## What a Permit-Exempt Well in Washington Actually Is
 
@@ -50,7 +50,7 @@ The exemption isn't a blank check for 5,000 gallons of anything. It covers four 
 | Stock watering | No gallon cap | Livestock drinking water, a big deal in orchard and ranch country |
 | Industrial purposes | 5,000 gallons/day | Includes commercial uses, even small ones like a farm stand or shop |
 
-A few practical notes from the field:
+A few practical notes:
 
 **The half acre matters more than the gallons for most homes.** A typical family uses 200 to 400 gallons a day indoors. You'll never touch 5,000 gallons from household use. Where people get in trouble is irrigation. A half acre of lawn in our July heat can drink 1,000 to 1,500 gallons a day, and that's allowed, but a full acre of irrigated grass is not, no matter how few gallons you claim.
 
@@ -84,7 +84,7 @@ Our service area spans several watersheds, and the rules shift as you cross basi
 
 **Grant County (Quincy, Moses Lake).** Groundwater here is tangled up with the Columbia Basin Project and declining aquifer levels in spots. Exempt domestic wells are still drilled regularly, but smart buyers verify water availability in writing before closing.
 
-The honest advice: never rely on a seller's word, a neighbor's well, or a blog post (including this one) as your final answer on a specific parcel. Spend an hour with the county planning department and Ecology's maps first. It's free, and it has saved our customers from six-figure mistakes.
+The honest advice: never rely on a seller's word, a neighbor's well, or a blog post (including this one) as your final answer on a specific parcel. Spend an hour with the county planning department and Ecology's maps first. It's free, and it can save you from a six-figure mistake.
 
 And if you're buying a place that already has a well, get the whole system evaluated before closing. We do pre-purchase well system checks all over the valley. [Request a free estimate here](/#contact) and we'll look at the pump, pressure tank, and flow before you're locked in.
 
@@ -106,13 +106,13 @@ And if you're buying a place that already has a well, get the whole system evalu
 3. **Size and install the pump system properly.** Pump, drop pipe, pressure tank, pressure switch, control box. This is where we come in. A well that produces beautifully can still deliver lousy water pressure if the [pump and tank are sized wrong from day one](/well-pump-replacement-wenatchee/).
 4. **Keep using the water.** Remember relinquishment. Five-plus years of total nonuse can cost you the right.
 
-## Real Stories: How the Exemption Plays Out on the Ground
+## How the Exemption Plays Out on the Ground
 
-**Rita in Quincy** bought 10 acres in 2024 planning a house and a 2-acre irrigated pasture for three horses. The exempt well covered her house and unlimited stock water, no problem. The 2 acres of pasture irrigation did not, because irrigation beyond a half acre of lawn and garden isn't an exempt use. She found out from the county two weeks before drilling, not after. She downsized to a half acre of irrigated paddock plus dryland grazing and saved herself from a well she couldn't legally use as planned.
+**Irrigation is where plans break.** Say you buy 10 acres planning a house and a 2-acre irrigated pasture for three horses. The exempt well covers the house and unlimited stock water, no problem. The 2 acres of pasture irrigation does not, because irrigation beyond a half acre of lawn and garden isn't an exempt use. Better to learn that from the county before drilling than after. Downsizing to a half acre of irrigated paddock plus dryland grazing avoids a well you can't legally use as planned.
 
-**The Hendersons in Cashmere** went the other way. They almost walked away from a great parcel up Brender Canyon because a neighbor told them "you can't get water rights up here anymore." True for a new permit, irrelevant for their single home. Their parcel sat inside the domestic reserve, the exempt well was legal, and the well came in at 180 feet. The whole drilling and pump package ran about $21,000. They'd budgeted $40,000 based on bad fence-line advice.
+**Don't walk away on hearsay.** A neighbor might tell you "you can't get water rights up here anymore" about a great parcel up a canyon. That can be true for a new permit and still be irrelevant for a single home on an exempt well. Check the basin rules and the county's requirements before you decide, and budget from real quotes rather than fence-line advice.
 
-**Marcus near Leavenworth** learned the maintenance side the hard way. His 1990s exempt well was grandfathered and golden, but the original pump finally quit on a Friday in February at 12 degrees outside. No water, no heat tape on the pitless, pipes starting to freeze. We had a new submersible in by Saturday afternoon, $3,400 all in. The law had nothing to do with it. Thirty-year-old pumps fail, and they pick bad weather to do it. If yours is that age, read up on [how long well pumps actually last](/blog/how-long-do-well-pumps-last/) before winter forces the issue.
+**Maintenance is a separate problem from the law.** A 1990s exempt well can be grandfathered and golden, and the original pump can still quit on a Friday in February at 12 degrees outside, with no heat tape on the pitless and pipes starting to freeze. The law has nothing to do with it. Thirty-year-old pumps fail, and they pick bad weather to do it. If yours is that age, read up on [how long well pumps actually last](/blog/how-long-do-well-pumps-last/) before winter forces the issue.
 
 No water right paperwork in the world helps when the pump itself dies. If your exempt well stops delivering, day or night, [call (509) 300-5151](tel:+15093005151). We run 24/7 emergency no-water service across Chelan, Douglas, and Grant counties.
 
@@ -136,4 +136,4 @@ Yes, group domestic use is allowed under the same 5,000 gallon daily limit, and 
 
 ---
 
-*Wenatchee Well Pros services well pumps, pressure tanks, and water systems on permit-exempt wells throughout Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Licensed and insured in Washington. Free estimates, straight answers, and [24/7 emergency well service](/emergency-well-service-wenatchee/) when the water stops.*
+*Wenatchee Well Pros services well pumps, pressure tanks, and water systems on permit-exempt wells throughout Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Free estimates, straight answers, and [24/7 emergency well service](/emergency-well-service-wenatchee/) when the water stops.*

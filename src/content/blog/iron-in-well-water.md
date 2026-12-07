@@ -53,7 +53,7 @@ This iron has already oxidized before it reaches your tap. Water comes out tinte
 
 These are living organisms that feed on iron and leave behind a reddish-brown slime. Lift the lid on your toilet tank. If you see fuzzy rust-colored gunk clinging to the walls or floating like an oil sheen, that's iron bacteria. They aren't a health threat by themselves, but they're the hardest form to deal with, and they'll foul pumps, screens, and pressure tanks if you let them go.
 
-Dale in Cashmere learned that the expensive way. He noticed slime in his toilet tanks in the spring and figured it was cosmetic. By August his water pressure had dropped to a trickle, and when we pulled his pump, the intake screen was packed solid with bacterial sludge. The pump motor had been straining against it for months and the windings were cooked. A $250 shock chlorination in May would've handled it. Instead he paid $2,800 for a new submersible pump. If your pressure has been sliding and you suspect the pump is suffering, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can pull it and tell you exactly what's going on.
+Here's how that plays out. Say you notice slime in your toilet tanks in the spring and figure it's cosmetic. By August water pressure has dropped to a trickle, and when the pump is pulled, the intake screen is packed solid with bacterial sludge. The pump motor has been straining against it for months and the windings are cooked. A shock chlorination in spring might have handled it. Instead you're buying a new submersible pump. If your pressure has been sliding and you suspect the pump is suffering, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can pull it and tell you exactly what's going on.
 
 ## What Iron Does to Your Fixtures, Laundry, and Your Wallet
 
@@ -67,13 +67,13 @@ But "not dangerous" doesn't mean "not expensive." Here's the running tab iron qu
 - **Shortened appliance life.** Water heaters, dishwashers, and washing machines in heavy-iron homes often die 3 to 5 years early.
 - **Pump and pressure tank damage.** Iron scale and bacterial slime clog pump intakes and foul the air bladder system. If your tank is already misbehaving, our [pressure tank replacement service](/pressure-tank-replacement-wenatchee/) can sort out whether iron played a role.
 
-There's also the taste. Above about 0.5 ppm, water picks up a metallic flavor that ruins coffee, tea, and anything you cook in it. Marcy in Quincy put up with it for two years because her water "tested safe." It did test safe. It also tested at 4.2 ppm iron, fourteen times the staining threshold. After we installed an air-injection iron filter, she told us her first pot of coffee tasted like a different brand. Got a metallic taste you've been living with? [Call us at (509) 300-5151](tel:+15093005151) and we'll get a sample tested.
+There's also the taste. Above about 0.5 ppm, water picks up a metallic flavor that ruins coffee, tea, and anything you cook in it. Plenty of people put up with it for years because their water "tested safe." It can test safe and still carry iron at several times the staining threshold. Got a metallic taste you've been living with? [Call us at (509) 300-5151](tel:+15093005151) and we'll get a sample tested.
 
 ## Test Before You Treat
 
 Every iron treatment system on the market is sized and selected based on numbers. Iron concentration, the form it's in, pH, hardness, and whether manganese or sulfur is tagging along. Skip the test and you're guessing with your money.
 
-Rob in East Wenatchee guessed twice. He bought a $400 big-box "whole house iron filter" based on a drugstore test strip. It did nothing, because his iron was dissolved ferrous iron and the cartridge was built for particles. Then he bought a $300 birm filter online, which also underperformed because his pH was 6.4, too low for the media to work. A $150 lab test would have shown both problems on day one. Instead he spent $700 to learn what the lab would've told him in a week.
+A common pattern is guessing twice. Say you buy a $400 big-box "whole house iron filter" based on a drugstore test strip. It does nothing, because the iron is dissolved ferrous iron and the cartridge is built for particles. Then you buy a $300 birm filter online, which also underperforms because the pH is 6.4, too low for the media to work. A $150 lab test would have shown both problems on day one.
 
 A proper lab test should cover iron, manganese, hardness, pH, and total dissolved solids at minimum. If you've never had a full panel done, do it once. The Washington Department of Health recommends private well owners test regularly, and their [drinking water program](https://doh.wa.gov/community-and-environment/drinking-water) has good guidance on what to test for. We covered the local details, including which labs serve our area, in our guide to [well water testing in Wenatchee](/blog/well-water-testing-wenatchee/).
 
@@ -92,7 +92,7 @@ Here's the honest rundown of what works, what it costs installed in our area, an
 | Chlorination plus filtration | Iron bacteria, very high iron | 10+ ppm or bacteria | $3,000 to $5,500 | $150 to $300 |
 | Shock chlorination | Iron bacteria knockdown | Any | $200 to $400 per treatment | Repeat 1 to 2 times per year |
 
-A few notes from the field:
+A few notes on choosing:
 
 **Don't lean on a softener alone.** Softeners can technically remove a little dissolved iron, but iron fouls the resin bed over time. If you have real iron, over 1 ppm or so, put a dedicated iron filter ahead of the softener. If hardness is your bigger battle, start with our post on [hard water from wells](/blog/hard-water-well/).
 

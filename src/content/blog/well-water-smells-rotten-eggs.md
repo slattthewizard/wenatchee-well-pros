@@ -21,7 +21,7 @@ faq:
 ---
 You turn on the shower and the bathroom smells like somebody cracked a dozen bad eggs. Your first thought is the drain, but no, it's the water itself.
 
-If your well water smells like rotten eggs, you're dealing with hydrogen sulfide gas, and you're not alone. We get calls about sulfur smell every single week here in the Wenatchee Valley, especially in late summer when wells are working hard and water tables drop. The good news is this problem is almost always fixable, and in many cases it's cheaper to fix than people expect.
+If your well water smells like rotten eggs, you're dealing with hydrogen sulfide gas, and you're not alone. Sulfur smell is a common complaint here in the Wenatchee Valley, especially in late summer when wells are working hard and water tables drop. The good news is this problem is almost always fixable, and in many cases it's cheaper to fix than people expect.
 
 In this guide we'll walk through what actually causes that rotten egg smell, how to figure out which of the four common sources you've got, what each fix costs in North Central Washington, and when the smell is a warning sign of something bigger going on in your well. By the end you'll know exactly what to do next, even if that's just one simple test you can run tonight at your kitchen sink.
 
@@ -35,7 +35,7 @@ Here in Chelan, Douglas, and Grant counties, hydrogen sulfide shows up for four 
 
 ### 1. Sulfur-reducing bacteria in the well
 
-This is the most common cause we see. These bacteria live in oxygen-poor environments, like the bottom of a well, and they feed on naturally occurring sulfur in the groundwater. As they digest it, they release hydrogen sulfide gas. They're harmless to your health, but they make your water smell terrible and they often travel with iron bacteria, which leaves orange slime in toilet tanks. If you've got both the smell and the slime, read our guide on [iron in well water](/blog/iron-in-well-water/) because you're probably fighting two problems at once.
+This is the most common cause. These bacteria live in oxygen-poor environments, like the bottom of a well, and they feed on naturally occurring sulfur in the groundwater. As they digest it, they release hydrogen sulfide gas. They're harmless to your health, but they make your water smell terrible and they often travel with iron bacteria, which leaves orange slime in toilet tanks. If you've got both the smell and the slime, read our guide on [iron in well water](/blog/iron-in-well-water/) because you're probably fighting two problems at once.
 
 ### 2. A spent anode rod in your water heater
 
@@ -51,7 +51,7 @@ This is the rare one, but it matters. A cracked casing, a damaged well cap, or s
 
 ## How to Narrow Down the Source in 10 Minutes
 
-You can rule causes in or out with a simple sniff test, and it costs you nothing. Here's how we walk customers through it over the phone.
+You can rule causes in or out with a simple sniff test, and it costs you nothing. Here's how to do it.
 
 **Step 1: Run the cold tap only.** Fill a glass from a cold faucet that hasn't run in a few hours. Smell it immediately. If cold water smells like rotten eggs, the problem is in your well or plumbing, not the water heater.
 
@@ -61,7 +61,7 @@ You can rule causes in or out with a simple sniff test, and it costs you nothing
 
 **Step 4: Smell water at an outside spigot closest to the well.** If water straight from the wellhead area smells strong and constant, you've likely got natural hydrogen sulfide in the aquifer itself, and that means treatment equipment.
 
-Karen up in Leavenworth ran this exact test last October. Her hot water had smelled like sulfur for three months, and a treatment company had quoted her $4,800 for a whole-house filtration system. Her cold water smelled fine. We replaced the anode rod in her 8-year-old water heater for $240, and the smell was gone in two days. She didn't need $4,800 of equipment. She needed a $40 part and an hour of labor.
+Here's why the test is worth running. Say your hot water has smelled like sulfur for three months, and a treatment company quotes $4,800 for a whole-house filtration system. But the cold water smells fine. Replacing the anode rod in an 8-year-old water heater runs about $240, and the smell can be gone in two days. You didn't need $4,800 of equipment. You needed a $40 part and an hour of labor.
 
 If your test results are confusing, or the smell comes and goes, [request a free water assessment](/#contact) and we'll sort it out with proper testing instead of guesswork.
 
@@ -91,11 +91,11 @@ For a deeper comparison of these and other options, our rundown of [well water f
 
 If testing shows surface contamination, the cure is structural: a new well cap, casing repair, or sealing work around the wellhead. No filter fixes a broken well.
 
-Marv, who farms 12 acres outside Quincy, fought sulfur smell for two years with grocery store filters on every faucet. He was spending about $30 a month on cartridges that did almost nothing, because carbon alone barely touches hydrogen sulfide gas. We tested his water at 3.2 ppm sulfide with heavy iron, installed an air injection system with an oxidizing filter for $2,600, and his water has been odor-free for 14 months and counting. His cartridge habit would have cost him $720 over that same stretch with nothing to show for it.
+A common mistake is fighting sulfur smell for years with grocery store filters on every faucet. At about $30 a month on cartridges, that spend adds up to $720 over two years, and carbon alone barely touches hydrogen sulfide gas. Matching the equipment to the test, such as an air injection system with an oxidizing filter for around $2,600 on water with heavy sulfide and iron, treats the actual problem.
 
 ## What Sulfur Treatment Costs in North Central Washington
 
-Here's what we actually see on invoices around Wenatchee, East Wenatchee, Cashmere, and the surrounding valleys. Your numbers will vary with sulfide levels, water hardness, and how hard your equipment is to access.
+Here's what typical costs look like around Wenatchee, East Wenatchee, Cashmere, and the surrounding valleys. Your numbers will vary with sulfide levels, water hardness, and how hard your equipment is to access.
 
 | Fix | Typical installed cost | Best for | Ongoing cost |
 |---|---|---|---|
@@ -106,8 +106,7 @@ Here's what we actually see on invoices around Wenatchee, East Wenatchee, Cashme
 | Chlorine injection + carbon | $2,500 - $4,500 | Heavy sulfide, stubborn bacteria | Chlorine refills, carbon swaps |
 | Well cap or casing repair | $400 - $3,000+ | Contamination entering the well | None once fixed |
 
-Two notes on these numbers. First, get your water tested before you buy anything. A $150 lab test that measures hydrogen sulfide, iron, manganese, and pH tells you exactly which system fits, and it keeps you from buying a $4,000 fix for a $300 problem. Our article on [well water testing in Wenatchee](/blog/well-water-testing-wenatchee/) explains what to test for and where to send samples. Second, beware of one-size-fits-all softener salesmen. A water softener does not remove hydrogen sulfide. We've replaced more than one softener that was sold as a sulfur cure.
-
+Two notes on these numbers. First, get your water tested before you buy anything. A $150 lab test that measures hydrogen sulfide, iron, manganese, and pH tells you exactly which system fits, and it keeps you from buying a $4,000 fix for a $300 problem. Our article on [well water testing in Wenatchee](/blog/well-water-testing-wenatchee/) explains what to test for and where to send samples. Second, beware of one-size-fits-all softener salesmen. A water softener does not remove hydrogen sulfide.
 ## When the Rotten Egg Smell Means a Bigger Problem
 
 Most sulfur smells are a nuisance, not a danger. The Washington State Department of Health notes that hydrogen sulfide at the levels found in most private wells is an aesthetic issue rather than a health hazard. You can read their private well guidance at [doh.wa.gov](https://doh.wa.gov/community-and-environment/drinking-water). But there are situations where the smell is your well waving a red flag.
@@ -120,11 +119,11 @@ Most sulfur smells are a nuisance, not a danger. The Washington State Department
 
 **Anyone in the house has gotten sick.** Sulfur bacteria themselves are harmless, but the conditions that let them thrive can also harbor coliform bacteria. Test for coliform any time water quality changes.
 
-Rita in Moses Lake called us last spring because her water suddenly smelled like sulfur and looked cloudy at the same time. The smell wasn't the real problem. Her well cap had cracked over winter and field runoff was getting into the casing. Her coliform test came back positive. We disinfected the well, replaced the cap, and retested clean two weeks later, all for under $900. If she'd just bought a filter for the smell, her family would've kept drinking contaminated water.
+Picture water that suddenly smells like sulfur and looks cloudy at the same time. The smell isn't the real problem. A well cap has cracked over winter and field runoff is getting into the casing, and the coliform test comes back positive. Disinfecting the well, replacing the cap, and retesting clean two weeks later can come in under $900. Buy a filter for the smell instead, and the family keeps drinking contaminated water.
 
-If your situation looks anything like Rita's, don't wait on it. Our [emergency well service](/emergency-well-service-wenatchee/) line answers 24/7, and sudden water changes qualify. For everything else, [send us a note](/#contact) and we'll schedule a visit, or call (509) 300-5151 during business hours. Estimates are always free.
+If your situation looks anything like that, don't wait on it. Our [emergency well service](/emergency-well-service-wenatchee/) line answers 24/7, and sudden water changes qualify. For everything else, [send us a note](/#contact) and we'll schedule a visit, or call (509) 300-5151 during business hours. Estimates are always free.
 
-One more thing worth knowing. Sulfur water is hard on well equipment over time. Hydrogen sulfide corrodes steel, copper, and the components inside your pump and pressure switch. If you've lived with sulfur water for years and your pump is acting up, the two might be related. Our [well pump repair](/well-pump-repair-wenatchee/) team sees corrosion-shortened pump life regularly in the sulfur pockets around Quincy and Moses Lake, so treating the water often pays for itself in equipment lifespan alone.
+One more thing worth knowing. Sulfur water is hard on well equipment over time. Hydrogen sulfide corrodes steel, copper, and the components inside your pump and pressure switch. If you've lived with sulfur water for years and your pump is acting up, the two might be related. Corrosion can shorten pump life in the sulfur pockets around Quincy and Moses Lake, and a [well pump repair](/well-pump-repair-wenatchee/) call may be the first sign, so treating the water often pays for itself in equipment lifespan alone.
 
 ## Frequently Asked Questions
 

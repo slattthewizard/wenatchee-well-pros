@@ -19,7 +19,7 @@ faq:
   - question: "How much does it cost to fix water hammer in a well system?"
     answer: "A single arrestor installed on one fixture typically runs $150 to $250 as a service call. A check valve replacement at the pump runs $150 to $450. Full diagnosis plus repairs across a whole system usually lands between $600 and $1,200, well below the cost of repairing water damage from a cracked fitting."
 ---
-That loud thud that rattles your walls the second you shut off the kitchen faucet isn't your imagination, and it isn't a ghost in the pipes either. It's water hammer, and if it's happening in a well system, it can crack fittings, blow gaskets, and shorten the life of your pump faster than almost anything else we see.
+That loud thud that rattles your walls the second you shut off the kitchen faucet isn't your imagination, and it isn't a ghost in the pipes either. It's water hammer, and if it's happening in a well system, it can crack fittings, blow gaskets, and shorten the life of your pump faster than almost anything else.
 
 Water hammer well system problems are common across Wenatchee, East Wenatchee, and the rest of North Central Washington, especially on older farmhouses and properties with irrigation lines tied into the domestic system. The bang is annoying. The pressure spike behind that bang is the real problem, and it's usually fixable in an afternoon.
 
@@ -39,11 +39,11 @@ If you're hearing banging every time the pump kicks off, don't wait for a fittin
 
 ## What Causes Water Hammer in a Well System
 
-There isn't just one culprit. In our experience working wells from Cashmere to Moses Lake, it's usually one of these five.
+There isn't just one culprit. It's usually one of these five.
 
 ### A worn or wrong-size check valve
 
-Check valves are supposed to close smoothly as flow slows down. An old spring-loaded valve, or one sized wrong for your pipe diameter, slaps shut instead. This is the single most common source of water hammer we find on well systems, and it often shows up as a bang from the pump house or wellhead area specifically, not from inside the house.
+Check valves are supposed to close smoothly as flow slows down. An old spring-loaded valve, or one sized wrong for your pipe diameter, slaps shut instead. This is the single most common source of water hammer on well systems, and it often shows up as a bang from the pump house or wellhead area specifically, not from inside the house.
 
 ### Quick-closing fixtures and appliances
 
@@ -61,7 +61,7 @@ Pipes that aren't anchored well move when pressure surges hit them. Sometimes th
 
 A pump sized too large for the plumbing, or a system running static pressure above 80 PSI, moves water fast enough that any sudden stop creates a bigger shockwave. This shows up more on properties with irrigation demand layered onto the domestic line, which is common in orchard country.
 
-Dale, out on a five-acre place near Cashmere, had a bang so loud every time his washing machine finished filling that his dog started hiding during laundry day. Turned out to be a single quick-closing solenoid valve on the washer supply line. We installed a $65 water hammer arrestor on that line and the noise stopped completely. Total visit cost him $185.
+Say you get a bang so loud every time the washing machine finishes filling that the dog hides on laundry day. It turns out to be a single quick-closing solenoid valve on the washer supply line. A $65 water hammer arrestor on that line can stop the noise, and the whole visit might run $185.
 
 ## Why Water Hammer Is More Than an Annoying Noise
 
@@ -71,7 +71,7 @@ Every hammer event is a pressure spike well above your system's rated working pr
 
 It's also hard on your well pump's check valve and the pump's own internals. A check valve that's already slamming shut wears out faster, and once it fails, you can get backspin damage to the pump motor itself, which is a repair that runs $600 to $1,800 instead of a $150 valve swap.
 
-Marlene up the Chumstick Highway near Leavenworth ignored a banging pipe under her kitchen sink for almost two years, figuring it was just an old house noise. A copper elbow fitting behind her wall finally split at a solder joint during a cold snap, and she came home to water running down through her cabinet and subfloor. The plumbing fix was $340. The drywall, cabinet, and flooring repair from the water damage ran another $2,100. A $30 arrestor would've prevented the whole thing.
+Here's how ignoring it plays out. Say you shrug off a banging pipe under the kitchen sink for almost two years, figuring it's just an old house noise. A copper elbow fitting behind the wall finally splits at a solder joint during a cold snap, and you come home to water running down through the cabinet and subfloor. The plumbing fix is $340. The drywall, cabinet, and flooring repair from the water damage runs another $2,100. A $30 arrestor could have prevented the whole thing.
 
 Not sure if what you're hearing is water hammer or something else in your well system? [Request a free estimate](/#contact) and we'll listen to it in person before you guess wrong and pay for it later.
 
@@ -104,7 +104,7 @@ Pricing depends entirely on the source and how many fixtures or points need work
 
 A single arrestor job is often a $150-$250 service call. A full diagnosis with check valve and tank work can land in the $600-$1,200 range, still far cheaper than a cracked fitting behind a finished wall.
 
-Tom, who runs an orchard operation outside Quincy, had hammer bad enough that a brass tee fitting near his pump house cracked during irrigation season, right when he couldn't afford downtime. The fitting repair was $475, but the real fix was replacing an undersized, aging check valve for $310 more. His system's been quiet since, and he hasn't lost a fitting in the two years since. If your setup blends domestic and irrigation demand, our guide to [irrigation well pumps](/blog/irrigation-well-pumps/) is worth a read too, since sizing mistakes there feed water hammer problems directly.
+A typical pattern on an orchard property: hammer gets bad enough that a brass tee fitting near the pump house cracks during irrigation season, right when downtime hurts most. The fitting repair is $475, but the real fix is replacing an undersized, aging check valve for $310 more. If your setup blends domestic and irrigation demand, our guide to [irrigation well pumps](/blog/irrigation-well-pumps/) is worth a read too, since sizing mistakes there feed water hammer problems directly.
 
 If a full replacement is on the table for a struggling pressure tank, our [pressure tank replacement service in Wenatchee](/pressure-tank-replacement-wenatchee/) handles the swap and the sizing so you're not back here again in two years. And if the hammer already cracked a fitting or damaged your pump's check valve, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can diagnose and fix both in one visit.
 
@@ -126,7 +126,7 @@ Installing a water hammer arrestor on a washing machine hose or tightening a loo
 
 Where you should stop and call a professional: anything involving the check valve at the pump or wellhead, anything requiring you to open the pressure tank system, and any work near the well's electrical connections. A 240-volt well pump circuit doesn't forgive mistakes, and a check valve installed backward or at the wrong depth can cause bigger problems than the hammer you started with.
 
-If you've traced the noise to the pump house or you're just not sure where it's coming from, that's exactly the kind of diagnosis worth a professional visit. [Get a free estimate from our licensed techs](/#contact) and we'll find the source instead of you guessing at parts.
+If you've traced the noise to the pump house or you're just not sure where it's coming from, that's exactly the kind of diagnosis worth a professional visit. [Get a free estimate from our techs](/#contact) and we'll find the source instead of you guessing at parts.
 
 ## Frequently Asked Questions
 

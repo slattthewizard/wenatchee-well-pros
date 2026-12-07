@@ -73,7 +73,7 @@ Here's what different pumps typically use for normal household duty, assuming a 
 
 Notice the jump on that last line. Irrigation pumps run for hours at a stretch, not minutes. If you're watering a few acres of pasture or orchard outside Quincy or Moses Lake, your pump can easily pull more power in July than your whole house does in January.
 
-Take the Hendersons in Quincy. They run a 5 HP irrigation pump on three acres of alfalfa, about 7 hours a day through the hot months. That's roughly 1,000 kWh a month from the pump alone. On Grant PUD's low rates it pencils out, but when their pump started losing prime and running 10 hours to move the same water, their summer bill jumped almost $30 a month before they caught it. A worn impeller was the culprit. If you run a big irrigation setup, our post on [irrigation well pumps](/blog/irrigation-well-pumps/) covers sizing and efficiency in more detail.
+Picture a 5 HP irrigation pump on three acres of alfalfa, running about 7 hours a day through the hot months. That's roughly 1,000 kWh a month from the pump alone. On Grant PUD's low rates it pencils out, but when the pump starts losing prime and runs 10 hours to move the same water, the summer bill can jump almost $30 a month before anyone catches it. A worn impeller is a common culprit. If you run a big irrigation setup, our post on [irrigation well pumps](/blog/irrigation-well-pumps/) covers sizing and efficiency in more detail.
 
 ## Why North Central Washington Rates Change Everything
 
@@ -93,9 +93,9 @@ A failing well system doesn't usually announce itself. It just runs longer and s
 
 ### 1. The pump kicks on every minute or two
 
-This is short cycling, and it's the most common power waster we see. Usually the cause is a waterlogged pressure tank that's lost its air charge. Instead of the tank storing a few gallons between cycles, the pump starts every time you crack a faucet.
+This is short cycling, and it's one of the most common power wasters. Usually the cause is a waterlogged pressure tank that's lost its air charge. Instead of the tank storing a few gallons between cycles, the pump starts every time you crack a faucet.
 
-Dale in Cashmere learned this one the expensive way. He noticed a clicking sound from his pump house in March and ignored it for two weeks. That click was his pressure switch firing every 90 seconds, all day. His pump was starting more than 400 times a day instead of about 20. His next PUD bill was up $38, and worse, all those starts cooked his pump motor two years early. A new pressure tank ran him $850 installed. The pump replacement he needed eighteen months later ran a lot more. If your tank is suspect, read up on [waterlogged pressure tank symptoms](/blog/pressure-tank-waterlogged/) or check out our [pressure tank replacement service](/pressure-tank-replacement-wenatchee/).
+Here's how the expensive version goes. Say you notice a clicking sound from the pump house and ignore it for two weeks. That click is the pressure switch firing every 90 seconds, all day. The pump starts more than 400 times a day instead of about 20. The next PUD bill is up $38, and worse, all those starts can cook the pump motor years early. A new pressure tank runs $850 installed, and the pump replacement that follows costs a lot more. If your tank is suspect, read up on [waterlogged pressure tank symptoms](/blog/pressure-tank-waterlogged/) or check out our [pressure tank replacement service](/pressure-tank-replacement-wenatchee/).
 
 ### 2. The pump never shuts off
 
@@ -111,7 +111,7 @@ A pump that trips its breaker is pulling more amps than it should. That could be
 
 ### 5. Your bill jumped and nothing else changed
 
-Rob in East Wenatchee called us last fall because his bill was up $55 with no new appliances and no change in habits. We found a split in his drop pipe 180 feet down. His pump was lifting water that mostly fell right back into the well, running close to nine hours a day to keep up with a job that should take 40 minutes. New drop pipe and fittings, and his next bill was back to normal.
+Say your bill is up $55 with no new appliances and no change in habits. One possible cause is a split in the drop pipe 180 feet down. The pump lifts water that mostly falls right back into the well, running close to nine hours a day to keep up with a job that should take 40 minutes. New drop pipe and fittings, and the next bill is back to normal.
 
 If any of these sound familiar, don't wait for the pump to finish dying in August when everyone's irrigating. [Schedule a free estimate](/#contact) and we'll test the system, measure the actual amp draw, and give you straight numbers before anything gets replaced.
 
@@ -131,7 +131,7 @@ Even at low rates, there's no reason to waste power or pump life. A few moves th
 
 And know when the pump itself is the problem. A pump that's 15-plus years old, drawing high amps, and limping through summer isn't worth babying. Sometimes [well pump repair](/well-pump-repair-wenatchee/) gets you years more service for a few hundred bucks. Sometimes replacement is the honest answer. We'll tell you which, with numbers, not pressure.
 
-The bottom line: a healthy well pump is one of the cheapest appliances you own, especially on North Central Washington power rates. A sick one wastes money twice, once on your power bill and again when it dies early. If something about your system seems off, [call (509) 300-5151](tel:+15093005151) any time, day or night. We answer 24/7, estimates are free, and we're licensed and insured in Washington.
+The bottom line: a healthy well pump is one of the cheapest appliances you own, especially on North Central Washington power rates. A sick one wastes money twice, once on your power bill and again when it dies early. If something about your system seems off, [call (509) 300-5151](tel:+15093005151) any time, day or night. We answer 24/7 and estimates are free.
 
 ## Frequently Asked Questions
 

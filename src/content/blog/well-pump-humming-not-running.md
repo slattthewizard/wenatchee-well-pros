@@ -21,7 +21,7 @@ faq:
 ---
 Your well pump is humming. Not running, not building pressure, just a steady electrical drone from the pump house or the wellhead that won't stop. That sound means power is reaching the motor, but the motor isn't spinning.
 
-Well pump humming not running is one of the more specific problems we diagnose across the Wenatchee Valley, and unlike a lot of well trouble, it usually narrows down fast to one of three things: a failed start capacitor, a jammed impeller, or a motor that's seizing for good. The good news is that two of those three are cheap, quick fixes. The bad news is that a humming pump left running can turn a cheap fix into an expensive one within hours, because the motor is drawing full current with nowhere for that energy to go except heat.
+Well pump humming not running is one of the more specific problems a well can have, and unlike a lot of well trouble, it usually narrows down fast to one of three things: a failed start capacitor, a jammed impeller, or a motor that's seizing for good. The good news is that two of those three are cheap, quick fixes. The bad news is that a humming pump left running can turn a cheap fix into an expensive one within hours, because the motor is drawing full current with nowhere for that energy to go except heat.
 
 This guide walks through what causes the hum, how to tell the three causes apart, what each repair runs in North Central Washington, and when to shut the breaker off and stop guessing. If you're hearing that hum right now, the single most useful thing you can do before reading further is flip the breaker off. That one move protects your pump while you figure out the rest.
 
@@ -37,7 +37,7 @@ It's also different from the general category of pump noise. Clicking, grinding,
 
 ## The 3 Real Causes of a Well Pump Humming, Not Running
 
-Every humming-but-not-running call we run traces back to one of three things, roughly in order of how often we see them and how much they cost to fix.
+A humming-but-not-running pump almost always traces back to one of three things, roughly in order of how common they are and how much they cost to fix.
 
 1. **A failed start capacitor.** The cheapest and most common cause. The motor can't get the electrical kick it needs to start turning.
 2. **A stuck or jammed impeller.** Sand, scale, or debris physically blocks the impeller from spinning, even though the motor itself is fine.
@@ -53,17 +53,17 @@ Capacitors fail from age, heat, and power surges. Ours take a beating from summe
 
 This is genuinely good news as far as well pump failures go. A capacitor swap is one of the cheapest, fastest repairs in the well system, often done in under an hour because the part lives in the control box above ground, not down the well.
 
-Janet in Cashmere had this exact call last spring. Her pump hummed for about ten seconds every time a faucet opened, then went silent, then hummed again a minute later. She shut the breaker off and called us before lunch. Our tech found a blown start capacitor in the control box, a $22 part, and had her water back on within the hour for $265 total. Because she caught it fast and killed power right away, the motor itself never got hot enough to suffer any damage.
+A typical version: your pump hums for about ten seconds every time a faucet opens, then goes silent, then hums again a minute later. You shut the breaker off right away. The culprit is a blown start capacitor in the control box, a $22 part, and the repair runs $265 total. Because you killed power right away, the motor never got hot enough to suffer any damage.
 
-[Request a free estimate here](/#contact) if your pump is doing the same start-and-hum pattern. It's often the fastest, cheapest call we make all week.
+[Request a free estimate here](/#contact) if your pump is doing the same start-and-hum pattern. It's often the fastest, cheapest fix on the list.
 
 ## Cause 2: A Stuck or Jammed Impeller
 
 The impeller is the small spinning wheel inside the pump that actually pushes water up the pipe. If something physically blocks it, sand, a mineral scale chunk, a bit of casing debris, or even a small rock that worked its way in, the motor spins up and hums against the resistance but the impeller won't turn.
 
-This cause shows up most in wells with sediment problems, and we see it a lot in the sandier ground around Quincy and Moses Lake, along with older wells where scale has built up over the years. If your water has been gritty, cloudy, or leaving sand in the bottom of a glass before the pump quit, a jammed impeller should be near the top of your suspect list.
+This cause shows up most in wells with sediment problems, and it's common in the sandier ground around Quincy and Moses Lake, along with older wells where scale has built up over the years. If your water has been gritty, cloudy, or leaving sand in the bottom of a glass before the pump quit, a jammed impeller should be near the top of your suspect list.
 
-Ray farms an orchard block outside Quincy on a 240-foot irrigation well. Mid-July, right at peak watering, his pump started humming instead of running. He'd noticed a little sand in the drip lines about a week before but hadn't thought much of it. When we pulled the pump, the impeller was packed solid with fine sand and had partially fused to the housing from mineral buildup. Freeing and cleaning it, plus a new screen at the intake, ran $950 and saved him a full pump replacement mid-harvest. Left running against that jam another week or two, the motor windings likely would have cooked, and that bill jumps past $2,500.
+Picture an orchard block on a 240-foot irrigation well. Mid-July, right at peak watering, the pump starts humming instead of running. A little sand showed up in the drip lines about a week before, but it didn't seem like much. When the pump comes out, the impeller is packed solid with fine sand and partially fused to the housing from mineral buildup. Freeing and cleaning it, plus a new screen at the intake, runs $950 and avoids a full pump replacement mid-harvest. Left running against that jam another week or two, the motor windings would likely cook, and the bill jumps past $2,500.
 
 A jammed impeller isn't something you can safely clear yourself. It means pulling the pump out of the well, which takes a winch, proper pipe handling, and two trained people, not a rope and a truck bumper.
 
@@ -75,7 +75,7 @@ This is the outcome nobody wants, because at this point you're typically shoppin
 
 Here's the part that matters most. A pump doesn't usually seize out of nowhere. It gives warning signs for weeks or months first: intermittent humming, a faint growl before full failure, pressure that's been slowly weakening. Our guide to the [signs a well pump is failing](/blog/signs-well-pump-failing/) covers those warning signs in more detail, and catching them early is the difference between a repair bill and a replacement bill.
 
-Curt, who has a rural property up toward Chelan, ignored an intermittent hum for close to three weeks because his water was still coming through, just weaker than normal. When the pump finally seized completely on a Sunday morning, there was no repairing it. A full submersible pump replacement at his well's 260-foot depth ran $3,100, done over two days including new drop pipe and wiring.
+Say you ignore an intermittent hum for close to three weeks because the water is still coming through, just weaker than normal. When the pump finally seizes completely on a Sunday morning, there's no repairing it. A full submersible pump replacement at a 260-foot depth runs $3,100, done over two days including new drop pipe and wiring.
 
 ## What Well Pump Humming Repairs Cost in the Wenatchee Valley
 
@@ -89,7 +89,7 @@ Here's what these three causes typically run across Chelan, Douglas, and Grant c
 | Fully seized motor | Full submersible pump replacement | $1,800 to $4,500 | 1 to 2 days |
 | Emergency after-hours call | Add-on to any of the above | +$150 to $300 | Same day |
 
-The pattern in that table is the same one we see every week. The cheapest cause, the capacitor, is also by far the most common one when a pump is caught humming quickly. The most expensive cause is what happens when a hum gets ignored. Depth also matters a lot here. A pump replacement at 400 feet costs meaningfully more in wire, pipe, and labor than the same job at 100 feet, so your exact number will depend on your well.
+The pattern in that table is a familiar one. The cheapest cause, the capacitor, is also by far the most common one when a pump is caught humming quickly. The most expensive cause is what happens when a hum gets ignored. Depth also matters a lot here. A pump replacement at 400 feet costs meaningfully more in wire, pipe, and labor than the same job at 100 feet, so your exact number will depend on your well.
 
 If you're not sure which category you're in, that's exactly what a diagnostic visit sorts out. Our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can usually tell the difference between a capacitor, an impeller, and a seized motor within the first few minutes on site, often before the pump even comes out of the well. And if it does turn out to need a new pump, our [well pump replacement service](/well-pump-replacement-wenatchee/) gives you a firm, written number before any work starts, not a surprise invoice after.
 

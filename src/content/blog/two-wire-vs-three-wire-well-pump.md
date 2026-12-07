@@ -65,7 +65,7 @@ Two-wire pumps win on simplicity. Fewer components above ground means fewer thin
 
 Three-wire pumps win on serviceability, and the deeper your well, the more that matters. If the start components are going to fail eventually, and they are, you want them somewhere a technician can reach without a rig. Three-wire motors also come in a broader range of horsepower ratings, so above about 1.5 hp your options narrow toward three-wire whether you like it or not. They also tolerate certain protection accessories more readily, because the control box gives you a natural place to integrate them.
 
-Here is the rule of thumb we use in the field. On wells shallower than roughly two hundred feet with a pump at or under 1 hp, either design is defensible and two-wire keeps things simple. Deeper than that, or above 1 hp, three-wire is usually the better long-term decision, because the day you need to replace a $60 capacitor you will be very glad it is on the wall instead of down the hole.
+Here is a useful rule of thumb. On wells shallower than roughly two hundred feet with a pump at or under 1 hp, either design is defensible and two-wire keeps things simple. Deeper than that, or above 1 hp, three-wire is usually the better long-term decision, because the day you need to replace a $60 capacitor you will be very glad it is on the wall instead of down the hole.
 
 Around here that rule points toward three-wire more often than not. Wells in Chelan and Douglas counties frequently run deep, and our piece on [how deep wells go around Wenatchee](/blog/how-deep-are-wells-wenatchee/) explains why the geology drives that.
 
@@ -83,7 +83,7 @@ One thing to be careful about: cable that has been in a well for twenty years al
 
 Two contractors can quote the same well at very different numbers, and the wiring type is sometimes why.
 
-If someone quotes a full pump replacement on a three-wire system without telling you they tested the control box, ask. It is the single most common unnecessary pump replacement we see, and the test takes minutes.
+If someone quotes a full pump replacement on a three-wire system without telling you they tested the control box, ask. It is a common cause of unnecessary pump replacement, and the test takes minutes.
 
 If you have a two-wire pump and it is confirmed dead, there is no shortcut. The pump is coming out. What you can control at that point is what goes back in, and whether the cable, the drop pipe, the [check valve](/blog/well-pump-check-valve-types/), and the wellhead components get addressed while the well is open, since labor is the expensive part and it is already spent.
 

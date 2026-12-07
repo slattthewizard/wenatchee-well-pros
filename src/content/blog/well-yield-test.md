@@ -64,7 +64,7 @@ For new wells, irrigation planning, or wells with a history of running dry, a lo
 
 The number on the meter is only half the test. We're also listening and looking. Air spitting from the hose near the end of a test means the water level reached the pump intake. Sand or cloudy water under heavy pumping can point to a failing screen or [sediment problems in the well](/blog/well-water-sediment/). A pump that cycles oddly during the test sometimes reveals a pressure switch or tank issue nobody knew about.
 
-Here's a real example. Last August, Karen in Leavenworth was three weeks from closing on a cabin off Chumstick Highway. The listing said "good well." Our test said 2.5 GPM with 70 feet of drawdown and slow recovery. Not a dealbreaker, but she negotiated $9,000 off the price to cover a storage tank and booster system. The test cost her $350 and saved her a five-figure surprise.
+Here's how that can pay off. Say you're three weeks from closing on a cabin and the listing says "good well." The test says 2.5 GPM with 70 feet of drawdown and slow recovery. Not a dealbreaker, but you can negotiate $9,000 off the price to cover a storage tank and booster system. A $350 test saved a five-figure surprise.
 
 ## What's a Normal GPM for Wells in North Central Washington?
 
@@ -74,14 +74,14 @@ Most lenders and health departments consider **3 to 5 GPM sustained** the minimu
 
 A typical family of four uses 200 to 400 gallons a day. Spread over 24 hours, that's well under 1 GPM. The problem is nobody uses water evenly. Two showers, a dishwasher, and a sprinkler zone running at 6 p.m. can demand 12 to 15 GPM all at once. That's where yield, storage, and [proper pump sizing](/blog/well-pump-sizing/) all have to work together.
 
-Around our service area, here's what we commonly see:
+Around our service area, here are the typical ranges:
 
 - **Columbia River valley floor (Wenatchee, East Wenatchee, Malaga):** 10 to 40+ GPM from sand-and-gravel wells. Some irrigation wells produce far more.
 - **Foothill and canyon wells (Cashmere, Leavenworth, Plain, Entiat):** 2 to 15 GPM from fractured granite and basalt. This is where low-yield wells cluster.
 - **Chelan and Manson benches:** highly variable, 3 to 25 GPM depending on whether the well hit a good fracture zone.
 - **Quincy and Moses Lake basin:** basalt aquifer wells often run 15 to 50+ GPM, though some zones in the Columbia Basin have declining water levels, a trend the USGS has documented in regional groundwater studies ([usgs.gov](https://www.usgs.gov/special-topics/water-science-school/science/aquifers-and-groundwater)).
 
-Depth doesn't equal yield, by the way. We've tested 500-foot wells making 2 GPM and 120-foot wells making 30. If you're curious how depth plays into it locally, see [how deep wells go around Wenatchee](/blog/how-deep-are-wells-wenatchee/).
+Depth doesn't equal yield, by the way. A 500-foot well can make 2 GPM while a 120-foot well makes 30. If you're curious how depth plays into it locally, see [how deep wells go around Wenatchee](/blog/how-deep-are-wells-wenatchee/).
 
 ### Quick reference: what your GPM number means
 
@@ -109,7 +109,7 @@ Good news first. Yield testing is one of the cheapest things you'll ever do for 
 
 Compare that to the cost of getting it wrong. A storage tank and booster system runs $3,000 to $7,000. Hydrofracturing a tight well runs $3,000 to $6,000. Drilling a new well in this region can pass $30,000, and we break that down in our guide to [well drilling costs in Washington](/blog/well-drilling-cost-washington/). A $350 test that informs a $30,000 decision is the best money in the well business.
 
-Dale in Quincy learned this the cheap way. He was about to spend $4,800 replacing his 15-year-old submersible because the house kept losing pressure on summer evenings. We ran a yield test first. The well made a steady 18 GPM and the pump was fine. The actual culprit was a waterlogged pressure tank, a $1,400 fix. The $300 test saved him $3,400 and a pump he didn't need. If your pressure drops at peak times, a flow test plus a look at the [pressure tank](/pressure-tank-replacement-wenatchee/) should come before any pump replacement.
+Here's the cheap way to learn this. Say you're about to spend $4,800 replacing a 15-year-old submersible because the house keeps losing pressure on summer evenings. A yield test first shows the well makes a steady 18 GPM and the pump is fine. The actual culprit is a waterlogged pressure tank, a $1,400 fix. The $300 test saved $3,400 and a pump you didn't need. If your pressure drops at peak times, a flow test plus a look at the [pressure tank](/pressure-tank-replacement-wenatchee/) should come before any pump replacement.
 
 Want to know what your well is really making? [Call (509) 300-5151](tel:+15093005151) and we'll schedule a test, usually within a few days, same week in most of Chelan and Douglas counties.
 
@@ -137,7 +137,7 @@ High-pressure water injected into a rock well can open up fractures and boost yi
 
 The last resort, but sometimes the right one, especially if the old well also has casing or contamination problems.
 
-Marcus in East Wenatchee went the storage route two summers ago. His foothill well tested at 2 GPM with slow recovery, and his family of five was running out of water every Saturday. A 2,500-gallon tank and booster system cost him $5,600. He hasn't run dry since, and his shower pressure is better than it ever was on the bare well. If your well is showing signs of decline, our post on [wells running dry](/blog/well-running-dry/) covers the early warnings to watch for.
+Here's what the storage route can look like. A foothill well tests at 2 GPM with slow recovery, and a family of five is running out of water every Saturday. A 2,500-gallon tank and booster system runs $5,600. The household stops running dry, and shower pressure can end up better than it ever was on the bare well. If your well is showing signs of decline, our post on [wells running dry](/blog/well-running-dry/) covers the early warnings to watch for.
 
 ## When to Get Your Well Yield Tested
 
@@ -146,13 +146,13 @@ You don't need a test every year. You do need one at these moments:
 - **Buying or selling a rural property.** Non-negotiable. Most lenders require it, and every buyer should. Pair it with a full [well inspection before buying a home](/blog/well-inspection-buying-home/).
 - **Pressure or supply drops in summer.** If July and August bring sputtering faucets, test before you blame the pump.
 - **Before adding demand.** New irrigation zones, an ADU, a shop with a bathroom, or livestock all change the math.
-- **Before replacing a pump.** Yield determines correct pump size. An oversized pump on a low well will pump it dry and burn itself out, a mistake we see constantly on [well pump replacement](/well-pump-replacement-wenatchee/) calls.
+- **Before replacing a pump.** Yield determines correct pump size. An oversized pump on a low well will pump it dry and burn itself out, a common mistake on [well pump replacement](/well-pump-replacement-wenatchee/) jobs.
 - **Every 5 years or so as a baseline.** Aquifer levels shift. A baseline number turns a future "is it worse?" into a measurable answer instead of a guess.
 - **After a neighbor drills.** New wells nearby can affect drawdown in fractured rock. A fresh test documents your well's performance with a date on it.
 
 Testing in late summer gives you the most conservative number, since aquifers around here are at their seasonal low after irrigation season. If your well can make its numbers in August, it can make them in April.
 
-Ready to put a real number on your well? [Schedule your flow test here](/#contact) or call us at (509) 300-5151. Free estimates, licensed and insured in Washington, and we'll explain every number on the report in plain English.
+Ready to put a real number on your well? [Schedule your flow test here](/#contact) or call us at (509) 300-5151. Free estimates, and we'll explain every number on the report in plain English.
 
 ## Frequently Asked Questions
 

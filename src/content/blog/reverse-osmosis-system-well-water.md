@@ -2,7 +2,7 @@
 title: "Reverse Osmosis Systems for Well Water: Is RO the Right Call?"
 navTitle: "Reverse Osmosis Systems for"
 metaTitle: "Reverse Osmosis for Well Water: What It Fixes and What It Doesn't"
-metaDescription: "Is a reverse osmosis system the right call on a private well? A Wenatchee well pro explains what RO removes, the wastewater ratio, and why iron or sediment wells need pre-treatment first."
+metaDescription: "Is reverse osmosis right for a private well? What RO removes, the wastewater ratio, and why iron or sediment wells need pre-treatment first."
 primaryKeyword: "reverse osmosis system for well water"
 secondaryKeywords: "reverse osmosis well water, RO system well water, wastewater ratio reverse osmosis, whole house reverse osmosis well water, pre-treatment for reverse osmosis"
 publishedDate: "2026-08-21"
@@ -21,7 +21,7 @@ faq:
 ---
 A reverse osmosis system will strip nitrates, arsenic, and lead out of your drinking water down to almost nothing. It will also send two to four gallons down the drain for every single gallon it hands you at the tap. Nobody mentions that second part when RO gets pitched as the fix for whatever's wrong with a well.
 
-We install and troubleshoot reverse osmosis systems all over Chelan, Douglas, and Grant counties, and a good chunk of our calls start with a homeowner who bought a unit online, hooked it up under the sink themselves, and watched it clog or underperform within months. Almost every time, the problem traces back to skipping a step, buying the wrong system, or expecting RO to solve something it was never built to touch.
+Reverse osmosis systems on wells across Chelan, Douglas, and Grant counties often go wrong the same way: a homeowner buys a unit online, hooks it up under the sink themselves, and watches it clog or underperform within months. Usually the problem traces back to skipping a step, buying the wrong system, or expecting RO to solve something it was never built to touch.
 
 This guide covers what a reverse osmosis system for well water actually removes, what it leaves behind, the wastewater trade-off you're accepting, and why a well with heavy iron or sediment needs pre-treatment before RO ever gets involved. We'll also cover where RO fits next to whole-house filtration, since the two get confused constantly.
 
@@ -61,7 +61,7 @@ That waste ratio exists because the membrane needs a constant flow across its su
 
 On a private well, that wastewater matters more than it does on a city hookup, for two reasons. First, if your well is already a low producer, especially by late summer, adding steady extra draw for a whole-house system multiplies fast. Second, most rural properties around here run on septic, and RO reject water typically drains straight to the septic system, adding to its daily load.
 
-The Hendersons out past Leavenworth ran into exactly this. Their well struggles by August, some years barely holding 4 gallons a minute. They'd been considering a whole-house RO system to deal with iron staining across the whole property. When we ran the numbers, a whole-house unit rejecting three gallons for every gallon delivered would have added meaningful draw to a well that already runs thin in dry months. They went with a $2,400 whole-house iron filter instead and kept RO limited to a single $550 unit at the kitchen sink, protecting the well's limited output rather than taxing it further.
+Picture a well that struggles by August, some years barely holding 4 gallons a minute. The owner is considering a whole-house RO system to deal with iron staining across the whole property. Run the numbers, and a whole-house unit rejecting three gallons for every gallon delivered adds meaningful draw to a well that already runs thin in dry months. A $2,400 whole-house iron filter is the better fit for the staining, with RO limited to a single $550 unit at the kitchen sink, protecting the well's limited output rather than taxing it further.
 
 If you're not sure how much daily flow your well can actually support before adding a treatment system, our [well pump repair team](/well-pump-repair-wenatchee/) can check your well's yield as part of a visit, or [call us at (509) 300-5151](tel:+15093005151) and we'll talk through it first.
 
@@ -77,7 +77,7 @@ Our groundwater runs through iron-bearing basalt and glacial deposits across Che
 
 **Hardness above roughly 10 grains per gallon benefits from a softener stage too.** It's not always mandatory, but it extends membrane life considerably on very hard water, which describes a lot of wells between here and Cashmere.
 
-Todd out in Cashmere found this out the expensive way. He installed an under-sink RO unit himself last spring and skipped the sediment pre-filter because his water ran clear straight out of the tap. Four months later, output had dropped to a slow trickle and the membrane had fouled solid with fine sediment his eyes never caught. A $220 early membrane replacement taught him what a $45 sediment cartridge would have prevented for the next two or three years.
+Here's how people find this out the expensive way. Say you install an under-sink RO unit yourself and skip the sediment pre-filter because the water runs clear straight out of the tap. Four months later, output has dropped to a slow trickle and the membrane has fouled solid with fine sediment your eyes never caught. A $220 early membrane replacement teaches what a $45 sediment cartridge would have prevented for the next two or three years.
 
 Pre-treatment isn't an upsell. It's what makes the RO membrane last five to seven years instead of five to seven months.
 
@@ -91,7 +91,7 @@ RO treats water at the point you actually drink and cook with it, almost always 
 
 Trying to make RO do a whole-house job multiplies every downside we've covered. The wastewater ratio scales with every gallon treated. The membrane sees far more raw water and fouls faster without serious pre-treatment. And the cost climbs into commercial territory for very little practical benefit, since nobody needs nitrate-free water to flush a toilet or water the lawn.
 
-Denise in Moses Lake ran into this decision last year. Her well tested at 14 mg/L for nitrates, well over the EPA's 10 mg/L limit, right after her son and newborn granddaughter moved back in with her. A whole-house nitrate treatment system would have run her $5,000 or more to install and maintain. Instead we put in a $580 under-sink RO unit at her kitchen tap, and her retest came back under 1 mg/L within the week. Right-sized fix, a fraction of the cost, and the water that actually mattered got treated.
+Consider a well that tests at 14 mg/L for nitrates, well over the EPA's 10 mg/L limit, in a home where a newborn has just moved in. A whole-house nitrate treatment system could run $5,000 or more to install and maintain. A $580 under-sink RO unit at the kitchen tap treats the water that matters instead. Right-sized fix, a fraction of the cost.
 
 ## What a Reverse Osmosis System Costs Around Wenatchee
 
@@ -112,7 +112,7 @@ The [EPA's guidance on private wells](https://www.epa.gov/privatewells) is a sol
 
 Before you buy any RO system, get a lab test. That's the whole starting point, and it tells you whether nitrates, arsenic, or lead are actually present, and at what level. Buying RO on a hunch or a stained fixture usually means buying the wrong equipment for the wrong problem.
 
-Once you know your numbers, check your iron and sediment levels specifically. Those two determine whether you need pre-treatment before the membrane ever sees your water. Skipping this step is the single most common reason we get called out to replace a membrane that's only a few months old.
+Once you know your numbers, check your iron and sediment levels specifically. Those two determine whether you need pre-treatment before the membrane ever sees your water. Skipping this step is the single most common reason a membrane needs replacing when it's only a few months old.
 
 Then think honestly about scope. If the goal is safe drinking and cooking water, an under-sink unit handles it at a fraction of the cost and water waste of a whole-house system. If your well already runs thin by late summer, that wastewater ratio deserves real thought before you commit to anything treating your whole house.
 

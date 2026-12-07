@@ -21,7 +21,7 @@ faq:
 ---
 Fill a glass from your kitchen tap right now. If it looks like skim milk for a few seconds, then clears from the bottom up, that's one problem. If it stays hazy, or has a gray tint that never quite clears, that's a different problem entirely, and one of them is a lot more serious than the other.
 
-Cloudy well water is one of the most common calls we get in the Wenatchee Valley, and it's also one of the most misdiagnosed. Homeowners assume the worst (contamination) or assume nothing (it'll clear on its own), and both guesses are wrong more often than not. The real cause is almost always one of three things: trapped air, fine particulates, or dissolved gas. Each one has a different fix and a very different price tag.
+Cloudy well water is one of the most common complaints in the Wenatchee Valley, and it's also one of the most misdiagnosed. Homeowners assume the worst (contamination) or assume nothing (it'll clear on its own), and both guesses are wrong more often than not. The real cause is almost always one of three things: trapped air, fine particulates, or dissolved gas. Each one has a different fix and a very different price tag.
 
 In this guide we'll walk through how to tell the three apart with a simple glass test, what each one costs to fix in North Central Washington, and when cloudy water means you should stop drinking it and get it tested today. If you'd rather skip straight to an answer, [call us at (509) 300-5151](tel:+15093005151) and describe what your water is doing. We can usually narrow it down over the phone.
 
@@ -61,13 +61,13 @@ You don't need equipment for the first pass. You need a clean, clear glass and a
 
 **Step 5:** Check the pattern. Cloudy only on cold taps and only right after the house sat unused points to air in the lines. Cloudy on every tap, all the time, points to something upstream in the well itself.
 
-Maria in East Wenatchee ran this exact test after her water turned hazy following a plumbing repair. It cleared bottom-up in under a minute every time, so she skipped the expensive service call and saved herself worry (and money). Two weeks later it was still doing the same thing, harmless as ever, and she stopped noticing it.
+Say your water turns hazy right after a plumbing repair. If the glass clears from the bottom up in under a minute every time, that is trapped air, not a well problem, and it usually fades on its own as the lines settle.
 
-## When Cloudy Water Means Fine Particulates: A Real Case
+## When Cloudy Water Means Fine Particulates: A Common Pattern
 
-Tom owns an orchard property outside Quincy, and last August his water stopped clearing no matter how long he let the glass sit. It had a faint gray cast that never fully settled. He called us, and we pulled the well log first. His well was drilled in 1978 with a steel casing, and casings from that era corrode from the inside out after 40-plus years.
+Say you own an orchard property and your water stops clearing no matter how long you let the glass sit. It has a faint gray cast that never fully settles. The first step is pulling the well log. If the well was drilled in the 1970s with a steel casing, that casing can corrode from the inside out after 40-plus years.
 
-We ran a camera down the casing and found pitting and small perforations about 60 feet down, right where his water table now sits during irrigation season. Fine silt was seeping through the corroded sections every time the pump drew down. The options were casing repair, a full re-drill, or filtration. Given his casing's age, filtration made more financial sense than a $20,000-plus casing liner project. We installed a whole-house sediment and turbidity filtration system for $2,100. His water has run clear since, and he checks the filter gauge monthly instead of worrying about his casing failing outright down the road.
+A camera run down the casing can then show pitting and small perforations about 60 feet down, right where the water table sits during irrigation season. Fine silt seeps through the corroded sections every time the pump draws down. The options are casing repair, a full re-drill, or filtration. Given the casing's age, filtration can make more financial sense than a $20,000-plus casing liner project. A whole-house sediment and turbidity filtration system runs around $2,100, and the owner checks the filter gauge monthly instead of worrying about the casing failing outright down the road.
 
 Not every case is that involved. Sometimes it's as simple as a pump sitting too low after a dry summer pulled the water table down, similar to what we cover in our [well running dry](/blog/well-running-dry/) article. Either way, the fix depends entirely on the source, which is why guessing costs more than testing.
 
@@ -75,9 +75,9 @@ Not every case is that involved. Sometimes it's as simple as a pump sitting too 
 
 Dissolved gas cases are less common around Wenatchee than air or particulates, but they're not unheard of, especially on properties near old agricultural land or low-lying spots along the Columbia River valley where organic sediment has built up over centuries.
 
-Janet, who lives on a rural property near Chelan, noticed her water had gone milky with a faint sulfur smell, and she could hear a soft hiss for a second or two when she first opened the kitchen faucet each morning. That combination, smell plus audible gas release, is exactly the pattern that should stop DIY guessing. We recommended a water test before anything else.
+Say your water goes milky with a faint sulfur smell, and you hear a soft hiss for a second or two when you first open the kitchen faucet each morning. That combination, smell plus audible gas release, is exactly the pattern that should stop DIY guessing. Get a water test before anything else.
 
-Testing came back positive for dissolved methane at a moderate level, not an emergency concentration, but enough to warrant venting. We installed a vented well cap and added ventilation to her pump house to prevent gas buildup in enclosed spaces, along with a point-of-entry aeration treatment to strip the gas before it reached her plumbing. Total cost ran $2,650 for the venting work and treatment system combined. Her water cleared up within days, and more importantly, the fire risk in her pump house went away.
+If the test comes back positive for dissolved methane at a moderate level, not an emergency concentration but enough to warrant venting, the usual response is a vented well cap and added ventilation in the pump house to prevent gas buildup in enclosed spaces, along with a point-of-entry aeration treatment to strip the gas before it reaches your plumbing. Total cost can run $2,650 for the venting work and treatment system combined. Water clears up within days, and more importantly, the fire risk in the pump house goes away.
 
 If you ever smell gas, hear hissing, or suspect methane, don't run appliances or pilot lights near the affected area until it's checked out. This is not a wait-and-see situation. The Washington State Department of Health has guidance on private well water testing at [doh.wa.gov](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water), and a certified lab test typically runs in our $150 to $400 range depending on what you're screening for.
 

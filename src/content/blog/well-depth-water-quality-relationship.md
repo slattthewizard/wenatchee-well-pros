@@ -7,7 +7,7 @@ primaryKeyword: "does a deeper well mean cleaner water"
 secondaryKeywords: "well depth and water quality, deep well vs shallow well water quality, does well depth affect water quality, arsenic and well depth, shallow well contamination risk"
 publishedDate: "2026-08-13"
 tag: "Wells 101"
-subtitle: "A homeowner near Chelan once told us she wasn't worried about her new 400-foot well, because deeper obviously means cleaner."
+subtitle: "It's easy to assume a new 400-foot well is clean, because deeper obviously means cleaner."
 canonical: "https://wenatcheewellpros.com/blog/well-depth-water-quality-relationship/"
 faq:
   - question: "Does a deeper well mean cleaner water?"
@@ -19,11 +19,11 @@ faq:
   - question: "How often should I test my well if it's already deep?"
     answer: "Test at least once no matter what, since arsenic and fluoride have no taste or smell. If your first result comes back clean, retesting every 3 to 5 years is reasonable for a deep well, since geology-driven contaminants shift slowly. Retest sooner if you notice new staining, a change in taste, or if a household member's dentist flags tooth mottling in a young child."
 ---
-A homeowner near Chelan once told us she wasn't worried about her new 400-foot well, because deeper obviously means cleaner. Her lab results came back with arsenic at 14 parts per billion, above the [EPA's health benchmark](https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations), and higher than the reading her old 90-foot well had ever shown.
+It's easy to assume a new 400-foot well is clean, because deeper obviously means cleaner. Then the lab results come back with arsenic at 14 parts per billion, above the [EPA's health benchmark](https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations), and higher than an old 90-foot well ever showed.
 
 So does a deeper well mean cleaner water? Not automatically, and that surprises a lot of people moving onto a well for the first time. Depth changes what's in your water. It doesn't guarantee the change is for the better.
 
-We're Wenatchee Well Pros, and we test and service wells across Chelan, Douglas, and Grant counties every week, from 60-foot valley wells to 600-foot basalt wells out past Quincy. The honest answer on depth and water quality has two halves: one that's genuinely good news, and one that trips people up constantly. This guide walks through both, with real numbers from wells we've tested.
+Wells across Chelan, Douglas, and Grant counties range from 60-foot valley wells to 600-foot basalt wells out past Quincy. The honest answer on depth and water quality has two halves: one that's genuinely good news, and one that trips people up constantly. This guide walks through both, with example scenarios.
 
 If you're staring at a lab report right now and trying to make sense of it, [call us at (509) 300-5151](tel:+15093005151). We'll help you read it in plain English, free of charge.
 
@@ -55,27 +55,27 @@ The longer water sits in contact with rock, the more it dissolves out of that ro
 
 **Hardness.** Calcium and magnesium build up the same way. Deep wells in Chelan, Douglas, and Grant counties routinely test 8 to 20 grains per gallon, and residence time in rock is part of why. Our guide to [hard well water](/blog/hard-water-well/) covers the damage that does to water heaters and pipes over time.
 
-**Arsenic.** Arsenic occurs naturally in the volcanic and sedimentary rock under North Central Washington. Older, slower-moving groundwater in deeper aquifers has had more time in contact with that rock, and [USGS research on arsenic in groundwater](https://www.usgs.gov/mission-areas/water-resources/science/arsenic-and-drinking-water) backs up what we see locally: deeper wells often run higher than shallow water nearby. We go deep on testing and treatment in our guide to [arsenic in well water](/blog/arsenic-in-well-water-washington/).
+**Arsenic.** Arsenic occurs naturally in the volcanic and sedimentary rock under North Central Washington. Older, slower-moving groundwater in deeper aquifers has had more time in contact with that rock, and [USGS research on arsenic in groundwater](https://www.usgs.gov/mission-areas/water-resources/science/arsenic-and-drinking-water) backs up the pattern: deeper wells often run higher than shallow water nearby. We go deep on testing and treatment in our guide to [arsenic in well water](/blog/arsenic-in-well-water-washington/).
 
 **Fluoride.** Fluoride leaches out of the Columbia River Basalt formations that underlie much of our service area, and wells drilled deeper into that basalt tend to show more of it than shallow wells pulling from sand and gravel. It's a different mineral with a similar pattern: rock contact time drives the number up. Our post on [fluoride in well water](/blog/fluoride-in-well-water/) walks through safe levels and treatment.
 
 None of this is universal. Plenty of deep wells test clean on both fronts, and plenty of shallow wells run into arsenic or fluoride too if the local geology is right for it. Depth shifts the odds. It doesn't decide the outcome on its own, and that's exactly why a lab test matters more than a number on a well log.
 
-## Two Local Wells, Two Different Depth Stories
+## Three Wells, Three Different Depth Stories
 
-Real cases from our service area tell this better than a rule of thumb does.
+Example scenarios tell this better than a rule of thumb does.
 
-The Alvarez family bought a place outside Cashmere with a shallow 85-foot well close to an old septic system and a neighboring pasture. Their first test came back with coliform bacteria and nitrates at 8 mg/L, high enough to worry about with a toddler in the house. They deepened the well to 240 feet into a lower gravel layer with a proper seal, at a cost of about $12,600 including casing and a new pump drop. Retested water came back clean on both counts. Depth solved exactly the problem it's good at solving.
+Say you buy a place with a shallow 85-foot well close to an old septic system and a neighboring pasture. The first test comes back with coliform bacteria and nitrates at 8 mg/L, high enough to worry about with a toddler in the house. Deepening the well to 240 feet into a lower gravel layer with a proper seal might cost about $12,600 including casing and a new pump drop. Retested water comes back clean on both counts. Depth solved exactly the problem it's good at solving.
 
-The Dietrich family in Leavenworth had the opposite experience. They bought a property with an existing 380-foot well drilled into granite bedrock and figured a well that deep had to be fine. They skipped testing for two years, until a routine dental visit flagged their son's teeth. A full panel came back with fluoride at 2.1 mg/L and arsenic at 12 ppb, both above levels worth treating for. They installed an under-sink reverse osmosis system for $1,150 and now test the treated water yearly. Their well's depth had nothing to do with keeping them safe. Only the test did.
+Now picture the opposite. You buy a property with an existing 380-foot well drilled into granite bedrock and figure a well that deep has to be fine. You skip testing for two years, until a routine dental visit flags your child's teeth. A full panel comes back with fluoride at 2.1 mg/L and arsenic at 12 ppb, both above levels worth treating for. An under-sink reverse osmosis system for $1,150 handles it, with yearly testing of the treated water. The well's depth had nothing to do with keeping the household safe. Only the test did.
 
-Out past Quincy, Roy Pemberton's 520-foot basalt well had been staining his fixtures for years before he called us. His water tested at 19 grains of hardness with iron alongside it, no surprise for a well that deep in that geology. He wasn't worried about bacteria at all, and he shouldn't have been. A whole-house softener and iron filter ran him $3,400, and his water heater has looked brand new at every inspection since. Deep kept the bacteria out. It didn't keep the minerals out.
+Third, picture a 520-foot basalt well that has been staining fixtures for years. The water tests at 19 grains of hardness with iron alongside it, no surprise for a well that deep in that geology. Bacteria isn't the worry, and it shouldn't be. A whole-house softener and iron filter might run $3,400. Deep kept the bacteria out. It didn't keep the minerals out.
 
 If your test results have you weighing softener, filtration, or treatment options and you're not sure where to start, [request a free estimate](/#contact) and we'll walk through what your specific numbers mean.
 
 ## Shallow vs. Deep Well Water Quality in the Wenatchee Valley
 
-Here's how the tradeoff generally plays out across our service area, based on what we see when we test wells at each depth range.
+Here's how the tradeoff generally plays out across our service area, based on general patterns at each depth range.
 
 | Depth range | Typical contamination risk | Typical mineral risk | What we usually test for first |
 |---|---|---|---|
@@ -99,7 +99,7 @@ One more thing depth doesn't change: casing and wellhead work is not a DIY proje
 
 And if you're dealing with no water at all rather than a water quality question, that's a different kind of emergency. Our [24/7 emergency well service](/emergency-well-service-wenatchee/) handles those calls day or night, with an emergency premium of $150 to $300 on top of a standard service call.
 
-Whatever your well's depth, [call (509) 300-5151](tel:+15093005151) or [request a free estimate](/#contact) if you want a straight answer instead of a guess. We're licensed and insured across Chelan, Douglas, and Grant counties, and we'll tell you honestly what your numbers mean.
+Whatever your well's depth, [call (509) 300-5151](tel:+15093005151) or [request a free estimate](/#contact) if you want a straight answer instead of a guess. We'll tell you honestly what your numbers mean.
 
 ## Frequently Asked Questions
 

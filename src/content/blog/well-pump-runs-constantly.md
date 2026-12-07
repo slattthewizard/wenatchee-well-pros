@@ -15,7 +15,7 @@ faq:
   - question: "Is it safe to just turn off the breaker to my well pump?"
     answer: "Yes. Flipping the dedicated breaker for the pump is a normal, safe homeowner step, and it's exactly what we recommend while you wait for service. Your pressure tank will still supply some water afterward. What you shouldn't do is open the pressure switch cover or touch any wiring, since the switch carries live 240-volt power."
   - question: "How much does it cost to fix a well pump that runs constantly?"
-    answer: "In the Wenatchee area, the most common fixes range from about $150 for a pressure switch up to $4,500 if the pump itself needs replacing. Most calls we run for this problem land between $200 and $1,400, because switches, tanks, and check valves cause the majority of cases. An honest diagnosis comes first, and estimates are free."
+    answer: "In the Wenatchee area, the most common fixes range from about $150 for a pressure switch up to $4,500 if the pump itself needs replacing. Most repairs for this problem land between $200 and $1,400, because switches, tanks, and check valves cause the majority of cases. An honest diagnosis comes first, and estimates are free."
   - question: "Why does my well pump run constantly only in summer?"
     answer: "Two usual suspects. Heavy summer irrigation can simply outpace what your pump or well can deliver, so the pump never catches up while sprinklers run. Or your well's water level drops in late summer as the aquifer draws down, which is common in Chelan, Douglas, and Grant counties. A flow test will tell you which one you're dealing with, and lowering the pump often solves the second."
 ---
@@ -41,7 +41,7 @@ If your pump has been running constantly for more than a day, don't gamble with 
 
 ## The 6 Reasons a Well Pump Won't Shut Off
 
-These are listed from cheapest to most expensive, which is also roughly the order we check them in.
+These are listed from cheapest to most expensive, which is also roughly the order worth checking them in.
 
 ### 1. A stuck or failed pressure switch
 
@@ -59,7 +59,7 @@ Your pressure tank holds a cushion of compressed air that pushes water into the 
 
 Quick test: push the pin on the air valve at the top of the tank. If water comes out instead of air, the bladder's shot and the tank needs replacing. A new tank installed typically runs $600 to $1,400 around here depending on size. You can read more about diagnosing a [waterlogged pressure tank](/blog/pressure-tank-waterlogged/) before you call.
 
-Rita in East Wenatchee had this one. Her pump had been running almost constantly for three weeks, and she figured it was just irrigation season. Her electric bill jumped $74 before she called us. The bladder in her 20-year-old tank had ruptured, and the pump was straining nonstop against a tank full of water. We swapped in a new 32-gallon tank for $1,050 and her pump went back to running 90 seconds at a time. The pump survived, barely. The motor was already running hot to the touch.
+Say your pump has been running almost constantly for three weeks and you figured it was just irrigation season. Then the electric bill jumps $74. The bladder in a 20-year-old tank can rupture, leaving the pump straining nonstop against a tank full of water. Swapping in a new 32-gallon tank at $1,050 gets the pump back to running 90 seconds at a time, but if the motor is already running hot to the touch, the pump may not survive much longer.
 
 ### 3. A leak between the well and your house
 
@@ -67,7 +67,7 @@ If water is escaping somewhere, the system may never build enough pressure to hi
 
 Out here, frost heave and rocky orchard ground are hard on buried lines. So are 40-year-old galvanized drop pipes that rust through at the threads. Look for a soggy patch in the yard that never dries out, unusually green grass in a strip between the wellhead and the house, or sand and air sputtering at your faucets.
 
-Marv, on an orchard property outside Cashmere, heard his pump kick on at 6 a.m. one March morning and noticed it still running at noon. He also had a muddy soft spot in his gravel driveway that hadn't been there a week earlier. The buried line had split at a 35-year-old fitting. The repair was $1,800 including excavation. If he'd let the pump grind away another few weeks, he'd likely have added a $3,500 pump replacement on top of it.
+A common pattern: the pump kicks on at 6 a.m. and is still running at noon, and a muddy soft spot has appeared in the gravel driveway that wasn't there a week earlier. The buried line has split at a 35-year-old fitting. A repair like that can run $1,800 including excavation. Let the pump grind away another few weeks and you could add a $3,500 pump replacement on top of it.
 
 ### 4. A bad check valve or foot valve
 
@@ -85,13 +85,13 @@ This one shows up gradually. Pressure that's been slowly getting worse for month
 
 Sometimes the pump is fine and the well itself is the problem. If the water level drops below the pump's effective reach, or close to it, the pump can't deliver enough flow to build pressure. It runs constantly, often pulling air, which makes everything worse.
 
-This is a real issue in our region. Hot, dry summers plus heavy irrigation draw down aquifers across Chelan, Douglas, and Grant counties, and the [Washington Department of Ecology tracks well levels](https://ecology.wa.gov/water-shorelines/water-supply/wells) for exactly this reason. Late July through September brings the most calls about it.
+This is a real issue in our region. Hot, dry summers plus heavy irrigation draw down aquifers across Chelan, Douglas, and Grant counties, and the [Washington Department of Ecology tracks well levels](https://ecology.wa.gov/water-shorelines/water-supply/wells) for exactly this reason. Late July through September is when it shows up most.
 
-Carla, on five acres near Quincy, started losing pressure every August like clockwork. By the third summer her pump was running nearly 24/7 during irrigation season. Her static water level had dropped about 30 feet over a decade. We lowered her pump 40 feet deeper in the well for $850, and the problem disappeared. If your situation is worse, you may be looking at hydrofracking or deepening the well, which is a bigger conversation. Our article on [what happens when a well runs dry](/blog/well-running-dry/) walks through the options.
+Say pressure starts dropping every August like clockwork. By the third summer the pump is running nearly 24/7 during irrigation season, and the static water level has dropped about 30 feet over a decade. Lowering the pump 40 feet deeper in the well, around $850, can make the problem disappear. If your situation is worse, you may be looking at hydrofracking or deepening the well, which is a bigger conversation. Our article on [what happens when a well runs dry](/blog/well-running-dry/) walks through the options.
 
 ## What Each Fix Costs in the Wenatchee Valley
 
-Here's what we actually see on invoices across Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Your number depends on well depth, access, and parts.
+Here are typical costs across Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Your number depends on well depth, access, and parts.
 
 | Cause | Typical Repair | Local Cost Range |
 |---|---|---|
@@ -143,7 +143,7 @@ Yes. Flipping the dedicated breaker for the pump is a normal, safe homeowner ste
 
 ### How much does it cost to fix a well pump that runs constantly?
 
-In the Wenatchee area, the most common fixes range from about $150 for a pressure switch up to $4,500 if the pump itself needs replacing. Most calls we run for this problem land between $200 and $1,400, because switches, tanks, and check valves cause the majority of cases. An honest diagnosis comes first, and estimates are free.
+In the Wenatchee area, the most common fixes range from about $150 for a pressure switch up to $4,500 if the pump itself needs replacing. Most repairs for this problem land between $200 and $1,400, because switches, tanks, and check valves cause the majority of cases. An honest diagnosis comes first, and estimates are free.
 
 ### Why does my well pump run constantly only in summer?
 

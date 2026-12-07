@@ -21,7 +21,7 @@ faq:
 ---
 Lift the lid on your toilet tank and find rust-brown, stringy slime clinging to the walls, maybe with an oily rainbow sheen floating on the water. That's not ordinary iron staining. That's iron bacteria in well water, a living colony, and it needs a completely different fix than the iron problem your neighbor down the road is dealing with.
 
-We get calls constantly from homeowners who bought an iron filter, installed it themselves, and watched the slime keep coming back weeks later. Wrong tool for the job. Iron bacteria isn't dissolved metal you can strain out of the water. It's alive, and it colonizes your casing, pump, and pressure tank the way algae takes over a fish tank if nobody cleans it.
+A common mistake is buying an iron filter, installing it, and watching the slime keep coming back weeks later. Wrong tool for the job. Iron bacteria isn't dissolved metal you can strain out of the water. It's alive, and it colonizes your casing, pump, and pressure tank the way algae takes over a fish tank if nobody cleans it.
 
 This guide covers how to tell iron bacteria apart from plain iron in well water, why it shows up so often on wells around Wenatchee, what it does to your pump and tank if you leave it, and how it gets cleared, from a weekend shock treatment to the heavier fixes chronic cases need.
 
@@ -57,13 +57,13 @@ Iron bacteria needs two things to thrive: iron to feed on and organic matter to 
 
 Our local groundwater runs through iron-bearing basalt across Chelan, Douglas, and Grant counties, the same geology that makes plain iron in well water so common here. That iron is exactly what the bacteria feeds on. Warm summer temperatures speed up bacterial growth in shallower wells and in water sitting in a pressure tank, and any time a well gets opened, a new pump, a dropped screen, a cap left off overnight, there's a chance for bacteria to get introduced.
 
-Seasonal cabins around Lake Chelan are especially prone to it. A well that sits unused for months gives bacteria time to establish without the flushing action of regular use. Renee, who owns a small cabin outside Leavenworth, closed the place up for winter without shocking the well first. When she reopened it in May, the toilet tank was coated in slime and her sprinklers were spitting rust-colored water. A shock chlorination and a follow-up treatment ran her about $340, far less than the $2,100 mechanical cleaning a full season of unchecked growth would likely have required.
+Seasonal cabins around Lake Chelan are especially prone to it. A well that sits unused for months gives bacteria time to establish without the flushing action of regular use. Say you close a small cabin up for winter without shocking the well first. When you reopen it in spring, the toilet tank is coated in slime and the sprinklers spit rust-colored water. A shock chlorination and a follow-up treatment might run about $340, far less than the $2,100 mechanical cleaning a full season of unchecked growth could require.
 
 ## The Real Cost of Ignoring Iron Bacteria in Your Well
 
 Iron bacteria isn't a health hazard by itself. It's not on the EPA's list of dangerous contaminants, and swallowing a little won't make you sick. But "not dangerous" doesn't mean "not expensive." Left alone, it fouls the exact equipment that keeps your water running.
 
-Gary in Quincy noticed his irrigation heads sputtering for a few weeks one summer and figured it was just mineral buildup. By the time his pressure dropped to a trickle at the house, it was too late to catch it cheap. When we pulled his submersible pump, the intake screen was packed solid with bacterial slime, and the motor had been straining against it for months. Instead of a $250 shock treatment in June, Gary paid $3,100 for a new pump in September.
+Say your irrigation heads sputter for a few weeks one summer and you figure it's just mineral buildup. By the time pressure drops to a trickle at the house, it's too late to catch it cheap. When the submersible pump is pulled, the intake screen is packed solid with bacterial slime, and the motor has been straining against it for months. Instead of a $250 shock treatment in June, you're paying $3,100 for a new pump in September.
 
 That pattern is worth watching for on purpose. If your pressure has been sliding along with a musty smell or slime in the toilet tank, don't wait for the pump to fail outright. Our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can pull the pump and tell you honestly whether you need a cleaning or a replacement, and our guide to [signs a well pump is failing](/blog/signs-well-pump-failing/) covers the warning signs to check first.
 
@@ -75,7 +75,7 @@ The starting point for almost every iron bacteria case is the same disinfection 
 
 The difference with iron bacteria is that a routine coliform-strength shock often isn't enough. Biofilm protects bacteria colonies from chlorine the way plaque protects bacteria on teeth, so a light dose can knock back the visible slime without killing the colony underneath. Heavier infestations need a stronger concentration and sometimes a repeat treatment two to three weeks later to catch what the first round missed.
 
-Chronic colonies sometimes need more than chlorine in a bucket. Here's the honest range of what we see, from a light case to a well colonized for years.
+Chronic colonies sometimes need more than chlorine in a bucket. Here's the honest range, from a light case to a well colonized for years.
 
 | Treatment | Best For | Installed Cost | Notes |
 |---|---|---|---|
@@ -92,7 +92,7 @@ Not sure which row fits your situation? That's exactly what a free estimate is f
 
 Shock chlorination kills what's colonizing the well today. It doesn't change the conditions that let bacteria move in, so a few habits go a long way toward keeping it from returning.
 
-The Foster family near Cashmere dealt with repeat infestations for two summers, shocking their well three times with the slime creeping back within a couple months each time. After the third round, they had a continuous chlorination injection system installed for about $1,800. It feeds a small, steady dose of chlorine into the line instead of relying on periodic shocking, and they haven't seen slime since. For a property with a documented history of reinfection, that upfront cost often beats paying for repeat service calls and lab fees for years.
+Picture a household that deals with repeat infestations for two summers, shocking the well three times with the slime creeping back within a couple months each time. After the third round, they have a continuous chlorination injection system installed for about $1,800. It feeds a small, steady dose of chlorine into the line instead of relying on periodic shocking. For a property with a documented history of reinfection, that upfront cost often beats paying for repeat service calls and lab fees for years.
 
 A short list of habits helps most households avoid the problem in the first place:
 

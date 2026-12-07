@@ -21,7 +21,7 @@ faq:
 ---
 It's 6 a.m., you turn the kitchen tap, and nothing comes out. No sputter, no trickle, just silence and that sinking feeling in your stomach.
 
-If you're on a private well, there's no utility company to call. It's your system and your problem. Here's the part most homeowners don't know: when we get a "well pump not working" call in the Wenatchee Valley, roughly two out of three turn out to be something other than a dead pump. A tripped breaker. A stuck pressure switch. A waterlogged tank. Things that cost $0 to $400 to fix, not $2,500.
+If you're on a private well, there's no utility company to call. It's your system and your problem. Here's the part most homeowners don't know: many "well pump not working" problems in the Wenatchee Valley turn out to be something other than a dead pump. A tripped breaker. A stuck pressure switch. A waterlogged tank. Things that cost $0 to $400 to fix, not $2,500.
 
 So before you assume the worst, run through the seven checks below. They take about 20 minutes, need no special tools, and will either get your water back on or tell you exactly what to say when you call a pro.
 
@@ -31,7 +31,7 @@ A well system is a chain: power comes from your panel, runs through a pressure s
 
 When water stops, any link in that chain could be the culprit. The pump itself is actually the least likely failure on any given day, because it's built to last 10 to 15 years. The cheap parts around it, the switch, the contacts, the tank bladder, fail far more often.
 
-That's good news for your wallet, and a little troubleshooting can save you a service call. If you'd rather have someone walk you through it live, [call us at (509) 300-5151](tel:+15093005151) and we'll talk it through over the phone before anyone rolls a truck. We do that for free, every week.
+That's good news for your wallet, and a little troubleshooting can save you a service call. If you'd rather have someone walk you through it live, [call us at (509) 300-5151](tel:+15093005151) and we'll talk it through over the phone before anyone rolls a truck.
 
 Now grab a flashlight and let's go down the list.
 
@@ -51,9 +51,9 @@ One warning. If the breaker trips again within a few minutes, stop. A breaker th
 
 The pressure switch is the small gray or black box, usually about the size of your fist, mounted near your pressure tank on a short pipe nipple. It's the brain of the system. It tells the pump to turn on around 40 PSI and off around 60 PSI on most setups.
 
-Look and listen. Is it clicking rapidly? Buzzing? Do you see scorch marks or smell burnt plastic? Pressure switches cost about $25 to $40 in parts and they're the single most common failure we see. The contacts inside pit and burn over years of arcing, and one day they just don't connect.
+Look and listen. Is it clicking rapidly? Buzzing? Do you see scorch marks or smell burnt plastic? Pressure switches cost about $25 to $40 in parts and they're the single most common failure. The contacts inside pit and burn over years of arcing, and one day they just don't connect.
 
-Dale in Cashmere heard a faint clicking from his pump house for two weeks last fall and figured it would sort itself out. It didn't. The switch contacts welded shut, the pump ran nonstop for most of a weekend while he was in Spokane, and the motor overheated. A $280 switch-and-service visit became a $2,400 pump replacement. If your switch is clicking, chattering, or visibly burnt, that's the day to deal with it, not next month. More on diagnosing this in our guide to [pressure switch problems](/blog/pressure-switch-problems/).
+Say you hear a faint clicking from the pump house for two weeks and figure it will sort itself out. It won't. The switch contacts weld shut, the pump runs nonstop for most of a weekend while you're out of town, and the motor overheats. A $280 switch-and-service visit becomes a $2,400 pump replacement. If your switch is clicking, chattering, or visibly burnt, that's the day to deal with it, not next month. More on diagnosing this in our guide to [pressure switch problems](/blog/pressure-switch-problems/).
 
 ### 3. Tap-test the pressure tank
 
@@ -77,7 +77,7 @@ In Leavenworth, Cashmere, and the higher spots above the valley floor, frozen li
 
 Check the pump house first. Is the heat lamp burnt out? Door blown open? Feel the exposed pipes. A frozen section is often frosted or noticeably colder than the rest.
 
-Rick up the Chumstick north of Leavenworth lost water on a 9-degree January morning. His pump was fine. A heat tape had failed on the 30 feet of line between the wellhead and the house, and the pipe froze solid. A $40 heat tape and two hours of careful thawing fixed it. Left another day, that pipe splits and the repair runs $900 or more. We wrote up safe thawing methods in our post on [frozen well pipes](/blog/frozen-well-pipes/).
+Picture losing water on a 9-degree January morning. The pump is fine. A heat tape has failed on the 30 feet of line between the wellhead and the house, and the pipe froze solid. A $40 heat tape and two hours of careful thawing fixes it. Left another day, that pipe splits and the repair runs $900 or more. We wrote up safe thawing methods in our post on [frozen well pipes](/blog/frozen-well-pipes/).
 
 ### 6. Consider the well itself
 
@@ -125,7 +125,7 @@ There's a clear line between smart homeowner checks and risky guesswork. Stop an
 - **You have livestock, orchard blocks, or a household that can't wait.** No water in July with animals on the property is an emergency, not a project.
 - **The water came back wrong.** Sand, sediment, cloudiness, or odor after an outage means something changed downhole.
 
-Marta runs a small horse property outside Quincy. Last August her pump quit at 4 p.m. on a Friday, 102 degrees, six horses, no stock water. She did exactly the right thing: checked the breaker, heard the switch click with no pump response, and called instead of poking further. Our tech found a failed control box capacitor, swapped it, and had water flowing by 7:30 that evening for $340. Total downtime, about four hours. That's what [24/7 emergency well service](/emergency-well-service-wenatchee/) is for, and yes, we answer at 4 p.m. on Fridays.
+Picture a small horse property where the pump quits at 4 p.m. on a Friday, 102 degrees, six horses, no stock water. The right move is to check the breaker, listen for the switch click with no pump response, and call instead of poking further. A failed control box capacitor is a quick swap, and a repair like that can run around $340. That's what [24/7 emergency well service](/emergency-well-service-wenatchee/) is for, and yes, we answer at 4 p.m. on Fridays.
 
 If it does turn out to be the pump, replacement isn't the disaster it sounds like. A modern pump, sized right, typically gives you 10 to 15 years of quiet service, and our [well pump repair team](/well-pump-repair-wenatchee/) will always tell you straight whether repair or replacement is the better money.
 
@@ -141,7 +141,7 @@ Most pump failures send warnings for weeks or months. Around here, three local f
 
 The cheap insurance: walk out to your pressure tank twice a year, tap-test it, watch one full pump cycle on the gauge, and listen for 60 seconds of chatter-free running. Five minutes in April and October beats a 6 a.m. surprise in January. If your pump is past the 10-year mark, start planning the replacement now instead of getting ambushed by it.
 
-And if you're standing in the pump house right now with a flashlight and a bad feeling, skip the guesswork. [Call (509) 300-5151](tel:+15093005151), describe what you're seeing, and we'll tell you honestly whether it's a $200 fix or a bigger conversation. Free estimates, licensed and insured in Washington, and we've probably seen your exact problem this month already.
+And if you're standing in the pump house right now with a flashlight and a bad feeling, skip the guesswork. [Call (509) 300-5151](tel:+15093005151), describe what you're seeing, and we'll tell you honestly whether it's a $200 fix or a bigger conversation. Estimates are free.
 
 ## Frequently Asked Questions
 

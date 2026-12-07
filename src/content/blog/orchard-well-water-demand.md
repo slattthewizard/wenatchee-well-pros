@@ -47,7 +47,7 @@ Here's what peak-season ET looks like for the three fruits that dominate orchard
 
 These are averages for a mature, full-canopy block on the valley floor during a hot stretch. Young orchards use less because the canopy is smaller. Benches and canyon sites can run hotter or cooler depending on elevation and wind exposure, which shifts the numbers a bit in either direction.
 
-Angela runs six acres of Bing and Rainier cherries outside Chelan, and for three seasons she irrigated on the same schedule she'd used since planting, without ever recalculating for the mature canopy. By her fifth leaf, the trees needed nearly twice the water they had as saplings, but the schedule never changed. Fruit started splitting on the vine right before her 2025 harvest, and she lost close to $14,000 in marketable cherries. A revised irrigation schedule, based on the numbers above instead of the original planting-year schedule, fixed it the following season at no equipment cost at all. Sometimes the fix is the math, not the pump.
+Picture a grower with six acres of cherries who irrigates on the same schedule used since planting, without ever recalculating for the mature canopy. By the fifth leaf, the trees need nearly twice the water they did as saplings, but the schedule never changed. Fruit starts splitting on the vine right before harvest, and close to $14,000 in marketable cherries could be lost. A revised irrigation schedule, based on the numbers above instead of the original planting-year schedule, can fix it the following season at no equipment cost at all. Sometimes the fix is the math, not the pump.
 
 ## Turning Gallons Per Acre Into GPM Your Well Has to Deliver
 
@@ -63,7 +63,7 @@ Five acres at 11.25 GPM per acre means your well and pump need to sustain roughl
 
 Drip and micro-sprinkler systems apply water efficiently, so the numbers above are close to what actually needs to leave the wellhead. Overhead sprinklers lose more to evaporation and wind drift, so plan for 15 to 20 percent more raw gallons to deliver the same amount to the root zone.
 
-Miguel planted four acres of Gala and Fuji apples near Cashmere in 2023 and had his well tested at 30 GPM sustained, which sounded like plenty. Once the trees matured, his actual demand at a 10-hour set came out to roughly 46 GPM, well past what the well could sustain, and the pump was cycling on low water cutoff three or four afternoons a week. We split his irrigation into two 5-hour sets instead of one 10-hour set, which cut his instantaneous GPM need to around 23, well inside his well's real capacity. No new well, no new pump, just a different schedule.
+Say a grower plants four acres of Gala and Fuji apples and has the well tested at 30 GPM sustained, which sounds like plenty. Once the trees mature, actual demand at a 10-hour set comes out to roughly 46 GPM, well past what the well can sustain, and the pump starts cycling on low water cutoff several afternoons a week. Splitting irrigation into two 5-hour sets instead of one 10-hour set cuts the instantaneous GPM need to around 23, well inside the well's real capacity. No new well, no new pump, just a different schedule.
 
 If your own well's true sustained flow is a question mark rather than a known number, that's the place to start. Our guide to [well yield testing](/blog/well-yield-test/) covers exactly how that gets measured and what a normal number looks like for wells around here.
 
@@ -97,13 +97,13 @@ Here's a rough guide for drip-irrigated orchards at a 12-hour set, using the pea
 
 These numbers assume the well can sustain that flow for the full irrigation window without excessive drawdown, which is not something you should assume without testing. A well that flashes 60 GPM for the first ten minutes and then fades to 20 doesn't help you at hour three of a set.
 
-The Nguyen family planted nine acres of Bartlett and D'Anjou pears near Quincy in 2022, working off a driller's initial estimate that the well "should do fine." Nobody ran a real sustained test before the trees went in the ground. By year three, the well was drawing down hard after 90 minutes of pumping and the family was losing pressure right when the afternoon heat hit hardest. A proper yield test showed a sustained capacity of just 38 GPM, well under the roughly 70 GPM their block needed at peak. Rather than drill a second well at an estimated $45,000, we installed a 20,000-gallon storage tank with a booster pump for about $22,000. The well now fills the tank around the clock, and the booster handles the peak demand the well alone never could. For more on how storage and booster setups work alongside a well that's short on yield, our [irrigation well pump guide](/blog/irrigation-well-pumps/) goes deeper on the equipment side, and our [well pump sizing guide](/blog/well-pump-sizing/) walks through matching horsepower to your real numbers instead of a guess.
+Say a family plants nine acres of pears, working off a driller's initial estimate that the well "should do fine." Nobody runs a real sustained test before the trees go in the ground. By year three, the well draws down hard after 90 minutes of pumping and pressure drops right when the afternoon heat hits hardest. A proper yield test shows a sustained capacity of just 38 GPM, well under the roughly 70 GPM the block needs at peak. Rather than drill a second well at an estimated $45,000, a 20,000-gallon storage tank with a booster pump for about $22,000 is one alternative. The well fills the tank around the clock, and the booster handles the peak demand the well alone never could. For more on how storage and booster setups work alongside a well that's short on yield, our [irrigation well pump guide](/blog/irrigation-well-pumps/) goes deeper on the equipment side, and our [well pump sizing guide](/blog/well-pump-sizing/) walks through matching horsepower to your real numbers instead of a guess.
 
 ## What To Do When Your Well Can't Meet Orchard Irrigation Well Water Demand
 
 If the math above doesn't add up for your property, you have real options before you assume a new well is the only answer.
 
-**Split your irrigation into shorter, more frequent sets.** As shown with Miguel's apples, stretching or splitting your window can cut your instantaneous GPM need significantly without touching the well or pump at all.
+**Split your irrigation into shorter, more frequent sets.** As the apple example above shows, stretching or splitting your window can cut your instantaneous GPM need significantly without touching the well or pump at all.
 
 **Add storage.** A tank and booster system lets a modest well fill around the clock and release strong flow during your irrigation window, which is often far cheaper than a new well or a bigger pump alone.
 

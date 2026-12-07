@@ -21,7 +21,7 @@ faq:
 ---
 Your shower turns into a dribble the second someone flushes a toilet. Sound familiar? If you're on a private well anywhere from Cashmere to Moses Lake, you've probably lived that moment, and it never happens at a convenient time.
 
-Here's the good news. Low water pressure on a well is one of the most fixable problems we see. About half the time the fix costs a few hundred dollars or less, and you can narrow down the cause yourself in 20 minutes with a tire gauge and a flashlight. In this guide we'll walk through the seven most common causes of low well water pressure, the quick checks you can do safely today, what each repair actually costs in North Central Washington, and how to know when it's time to put the wrench down and call someone.
+Here's the good news. Low water pressure on a well is one of the most fixable well problems. Often the fix costs a few hundred dollars or less, and you can narrow down the cause yourself in 20 minutes with a tire gauge and a flashlight. In this guide we'll walk through the seven most common causes of low well water pressure, the quick checks you can do safely today, what each repair actually costs in North Central Washington, and how to know when it's time to put the wrench down and call someone.
 
 ## Why Low Water Pressure on a Well Happens in the First Place
 
@@ -61,9 +61,9 @@ Walk the line between the wellhead and the house. Soggy ground in August, unusua
 
 One firm rule: checking a breaker is fine, but don't open the pressure switch cover or wire anything while power is on. A 240 volt pump circuit isn't a learning opportunity. That's where DIY stops.
 
-## 7 Causes of Low Well Water Pressure, Ranked by How Often We See Them
+## 7 Causes of Low Well Water Pressure, Ranked by How Common They Are
 
-After years of service calls across Wenatchee, East Wenatchee, Leavenworth, Chelan, Quincy, and Moses Lake, this is the honest breakdown.
+Across Wenatchee, East Wenatchee, Leavenworth, Chelan, Quincy, and Moses Lake, this is the usual breakdown.
 
 ### 1. Waterlogged or failed pressure tank
 
@@ -93,7 +93,7 @@ A cracked pipe between the well and the house bleeds pressure constantly. A fail
 
 The toughest one. Hot, dry summers and heavy irrigation season can pull the water table down, and a well that's marginal to begin with may struggle by August. The USGS has good plain-language background on [groundwater decline and depletion](https://www.usgs.gov/special-topics/water-science-school/science/groundwater-decline-and-depletion) if you want to understand what's happening under your property. If your pressure tanks up fine at night but falls apart midday in summer, or your water runs cloudy then quits, the well itself may be the issue. A flow test will tell you for sure.
 
-Here's a real example. Dale in Cashmere called us last July after ignoring a clicking pressure switch for two weeks. By the time we got there, the short cycling had cooked his pump motor. What started as a $185 switch replacement became a $2,400 pump replacement. The lesson isn't to panic over every noise. It's that pressure symptoms are cheap to diagnose and expensive to ignore.
+Say your pressure switch has been clicking for two weeks and you ignore it. The short cycling can cook the pump motor, and what started as a $185 switch replacement becomes a $2,400 pump replacement. The lesson isn't to panic over every noise. It's that pressure symptoms are cheap to diagnose and expensive to ignore.
 
 ## What It Costs to Fix Low Water Pressure on a Well
 
@@ -112,7 +112,7 @@ Real numbers matter more than vague reassurance, so here's what these repairs ty
 
 Two patterns worth noticing. First, the cheap fixes are the common ones. Second, the expensive problems usually announce themselves early with cheap symptoms. A $250 switch call today beats a $3,000 pump job in August.
 
-Marisol in Quincy is a good example of the happy version. Her pressure had been sliding for a month, and she was bracing for a new pump. Turned out her 12 year old pressure tank had lost its bladder. We swapped in a new 32 gallon tank for about $1,100, reset the air charge, and her pressure went from a weak 35 psi crawl back to a steady 40/60 cycle the same afternoon. No pump needed.
+Here's the happy version. Say your pressure has been sliding for a month and you're bracing for a new pump. It turns out the 12 year old pressure tank has lost its bladder. A new 32 gallon tank for about $1,100 and a reset air charge can take pressure from a weak 35 psi crawl back to a steady 40/60 cycle the same afternoon. No pump needed.
 
 Not sure which column you're in? [Request a free estimate](/#contact) and we'll give you a straight answer before any work starts.
 
@@ -132,7 +132,7 @@ A variable speed controller runs the pump at whatever speed matches your demand,
 
 A bigger tank doesn't raise your peak pressure, but it smooths out the swings and extends pump life. For homes with long pipe runs or low producing wells, a cistern with a booster pump can transform daily life.
 
-The Hendersons up in Leavenworth went the constant pressure route in 2025 after years of 25 psi showers whenever their irrigation ran. Their well was fine, producing 10 gallons per minute, but the old 40/60 setup couldn't keep up with simultaneous demand on a 700 foot run from the wellhead. The new variable speed system holds 55 psi all day. Total job was $3,800, and they've told us twice it was the best money they've put into the house.
+A common case for constant pressure: a well that's fine, producing 10 gallons per minute, but an old 40/60 setup that can't keep up with simultaneous demand on a long run from the wellhead, so showers drop to 25 psi whenever irrigation runs. A variable speed system can hold pressure steady all day in that situation.
 
 ## When to Stop Troubleshooting and Call a Pro
 
@@ -149,7 +149,7 @@ A breaker that trips repeatedly means the pump motor is drawing too much current
 
 Water quality matters here too. A system that's been limping along at low pressure, or sat partially drained during repairs, is worth testing afterward. The Washington State Department of Health recommends private well owners [test their water at least annually](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water), and pressure work is a natural time to do it.
 
-If you're seeing any of the red flags above, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) handles diagnosis and repair across the whole valley, and if your tank is the problem, [pressure tank replacement](/pressure-tank-replacement-wenatchee/) is usually a same-day job. We're licensed and insured in Washington, estimates are free, and we answer the phone 24/7 because no-water emergencies don't keep business hours. Call [(509) 300-5151](tel:+15093005151) and talk to someone who's pulled pumps in your zip code.
+If you're seeing any of the red flags above, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) handles diagnosis and repair across the whole valley, and if your tank is the problem, [pressure tank replacement](/pressure-tank-replacement-wenatchee/) is usually a same-day job. Estimates are free, and we answer the phone 24/7 because no-water emergencies don't keep business hours. Call [(509) 300-5151](tel:+15093005151).
 
 Low pressure is annoying, but it's also your well system talking to you. Listen early, check the cheap stuff first, and don't let a $200 problem grow into a $4,000 one.
 

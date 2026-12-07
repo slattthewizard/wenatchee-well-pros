@@ -21,9 +21,9 @@ faq:
 ---
 Two neighbors. One well. A $4,200 pump bill. Guess how that conversation goes when nothing is in writing.
 
-We see this scenario play out across North Central Washington every year, and you're right to take it seriously before it becomes your problem. The good news is that a solid shared well agreement in Washington solves almost all of it before the first argument starts. In this guide we'll walk through what these agreements actually do, what Washington law says about shared wells, what your agreement needs to cover, the pitfalls we see most around Wenatchee and the surrounding valleys, and what to watch for when you're buying or selling a home on a shared well.
+This scenario plays out across North Central Washington, and you're right to take it seriously before it becomes your problem. The good news is that a solid shared well agreement in Washington solves almost all of it before the first argument starts. In this guide we'll walk through what these agreements actually do, what Washington law says about shared wells, what your agreement needs to cover, the common pitfalls around Wenatchee and the surrounding valleys, and what to watch for when you're buying or selling a home on a shared well.
 
-We're well contractors, not lawyers, so treat this as field-tested guidance and have a real attorney draft or review your final document. But after years of working on shared systems from Cashmere to Moses Lake, we know exactly where these arrangements break down. If you're staring at a shared well right now and aren't sure what shape it's in, [call us at (509) 300-5151](tel:+15093005151) and we'll take a look. Estimates are free.
+We're well contractors, not lawyers, so treat this as general guidance and have a real attorney draft or review your final document. If you're staring at a shared well right now and aren't sure what shape it's in, [call us at (509) 300-5151](tel:+15093005151) and we'll take a look. Estimates are free.
 
 ## What a Shared Well Agreement in Washington Actually Does
 
@@ -54,7 +54,7 @@ Third, hook enough homes to one well and you stop being a private well at all. I
 
 ## What Every Washington Shared Well Agreement Should Cover
 
-We've read a lot of these documents over the years, usually while standing in a pump house with two unhappy neighbors. The thin ones cause trouble. Here's what the good ones include.
+The thin ones cause trouble. Here's what the good ones include.
 
 ### Ownership and easements
 
@@ -78,25 +78,25 @@ How are disputes resolved? Mediation first is common. What happens if a party wa
 
 If you want a professional read on the physical system before you sign anything, [request a free shared well assessment here](/#contact). We'll document pump age, tank condition, flow rate, and wiring so the agreement reflects reality instead of guesswork.
 
-## The Pitfalls We See Most in North Central Washington
+## Common Pitfalls in North Central Washington
 
-The legal stuff fails quietly. The mechanical stuff fails loudly. Here are three calls that stuck with us.
+The legal stuff fails quietly. The mechanical stuff fails loudly. Here are three patterns to plan for.
 
 ### The handshake that died with the original owners
 
-Dale in Cashmere shared a well with his neighbor for 19 years on nothing but a handshake and a wave. Then the neighbor passed, the kids sold the house, and the new owners arrived with a different view of things. When the submersible pump quit that October, the replacement quote came to $4,200. The new neighbors pointed out, correctly, that nothing in writing obligated them to pay a cent. Dale ate the whole bill because the well sat on his property and his family needed water that week. A recorded agreement would have cost a few hundred dollars in legal fees two decades earlier.
+Say two neighbors share a well for 19 years on nothing but a handshake and a wave. Then one neighbor passes, the kids sell the house, and the new owners arrive with a different view of things. When the submersible pump quits that October, the replacement quote comes to $4,200. The new neighbors point out, correctly, that nothing in writing obligates them to pay a cent. The owner of the parcel where the well sits eats the whole bill because the family needs water that week. A recorded agreement would have cost a few hundred dollars in legal fees two decades earlier.
 
 ### The irrigation creep
 
-Marcy up near Chelan called us about weak pressure every evening. Her shared well had served two homes comfortably for years. Then the third party on the system put in a half acre of new lawn with automatic sprinklers running every day at 6 p.m. The well produced about 8 gallons per minute, which is fine for two or three households but not for households plus heavy irrigation in a Chelan summer. A [well yield test](/blog/well-yield-test/) confirmed the well was fine. The usage wasn't. Her agreement said nothing about irrigation, so the fix took an awkward season of negotiation instead of one paragraph of contract language.
+A common pattern: a shared well has served two homes comfortably for years. Then a third party on the system puts in a half acre of new lawn with automatic sprinklers running every day at 6 p.m. If the well produces about 8 gallons per minute, that's fine for two or three households but not for households plus heavy irrigation in a Chelan summer. A [well yield test](/blog/well-yield-test/) shows the well is fine. The usage isn't. If the agreement says nothing about irrigation, the fix takes an awkward season of negotiation instead of one paragraph of contract language.
 
-### The sale that nearly collapsed
+### The sale that nearly collapses
 
-Marcus made an offer on a place outside Quincy last spring. Two days before closing, his lender flagged the shared well: no recorded agreement, no easement for the supply line crossing the neighbor's alfalfa field. FHA and VA loans generally require a recorded shared well agreement, and plenty of conventional lenders want one too. The deal sat in limbo for three weeks while attorneys drafted documents and the neighbor decided whether to cooperate. He did, and it closed. Not everyone is that lucky.
+Say a buyer makes an offer on a place outside Quincy. Two days before closing, the lender flags the shared well: no recorded agreement, no easement for the supply line crossing the neighbor's alfalfa field. FHA and VA loans generally require a recorded shared well agreement, and plenty of conventional lenders want one too. The deal sits in limbo for weeks while attorneys draft documents and the neighbor decides whether to cooperate. Not everyone is that lucky.
 
 ## Shared Well Costs: Who Pays for What
 
-Here's the kind of cost reality your agreement needs to anticipate. These are typical ranges we see in the Wenatchee area, and a two-way or three-way split changes the pain level a lot.
+Here's the kind of cost reality your agreement needs to anticipate. These are typical ranges for the Wenatchee area, and a two-way or three-way split changes the pain level a lot.
 
 | Expense | Typical Cost | Per Home (2-way split) | Per Home (3-way split) |
 |---|---|---|---|
@@ -120,7 +120,7 @@ Before you waive contingencies, get four things:
 3. **A water test.** Bacteria and nitrates at minimum. Around here we also recommend arsenic, since it shows up naturally in some North Central Washington groundwater.
 4. **A yield test.** A well that serves one home fine may struggle with two or three, especially in late summer when the water table dips.
 
-Sellers, get ahead of this. If your shared well has no recorded agreement, fix that before you list. You'll avoid the Marcus situation, and buyers' lenders will thank you.
+Sellers, get ahead of this. If your shared well has no recorded agreement, fix that before you list. You'll avoid a stalled closing, and buyers' lenders will thank you.
 
 One more thing on the mechanical side. Shared systems work harder than single-home systems. The pump cycles more, the pressure tank takes more abuse, and small problems hit multiple families at once. If your shared pump is short cycling, losing pressure, or tripping the breaker, don't wait for the group text to turn ugly. Our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) handles shared systems all over Chelan, Douglas, and Grant counties, and we're available 24/7 when the water stops. [Reach out for a free estimate](/#contact) or call (509) 300-5151.
 

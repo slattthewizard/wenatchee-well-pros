@@ -21,7 +21,7 @@ faq:
 ---
 Your pump hums for a second, maybe kicks the breaker, then goes dead silent. Before you assume the pump itself is shot and start pricing a $3,000 replacement, there's a smaller, cheaper box worth checking first. On a 3-wire submersible system, the well pump control box is often the actual culprit, and swapping it runs a fraction of what a new pump costs.
 
-We see this mix-up constantly across the Wenatchee Valley. A homeowner hears a hum or a click, assumes the worst, and calls asking about pump replacement. Half the time the pump down the hole is fine. It's the little metal box mounted near the pressure tank, usually gray or green, about the size of a large lunchbox, that's given out. If you want the short version now, [call us at (509) 300-5151](tel:+15093005151) and we'll walk you through it over the phone before you spend a dime.
+This mix-up is common across the Wenatchee Valley. A homeowner hears a hum or a click, assumes the worst, and calls asking about pump replacement. Half the time the pump down the hole is fine. It's the little metal box mounted near the pressure tank, usually gray or green, about the size of a large lunchbox, that's given out. If you want the short version now, [call us at (509) 300-5151](tel:+15093005151) and we'll walk you through it over the phone before you spend a dime.
 
 ## What a Well Pump Control Box Does
 
@@ -46,7 +46,7 @@ If your system is due for a checkup anyway, our [well pump repair team in Wenatc
 
 ## Common Well Pump Control Box Problems and What They Sound Like
 
-Here's what we run into most often on service calls, roughly in order of frequency.
+Here's what tends to come up most often, roughly in order of frequency.
 
 ### The pump hums but doesn't start
 
@@ -68,11 +68,11 @@ A relay with pitted or welded contacts buzzes or chatters without actually engag
 
 If the run capacitor is degrading rather than fully dead, the motor may run rough, cycle oddly, or lose power under load. This one's sneakier because the system half-works, so people put off calling until it fails completely, usually at the worst time.
 
-Kyle out in Cashmere had this exact pattern for about three weeks. The pump would hum, catch on the second or third try, then run fine. He figured it was just an old system being an old system. When it finally quit for good on a Sunday, our tech found a start capacitor that had been slowly cooking itself for months. A $220 same-day capacitor swap fixed it. Had he called at week one instead of week three, it would've been a scheduled weekday visit instead of a weekend emergency call.
+Say you have this exact pattern for about three weeks. The pump hums, catches on the second or third try, then runs fine. You figure it's just an old system being an old system. When it finally quits for good on a Sunday, the culprit turns out to be a start capacitor that has been slowly cooking itself for months. A $220 capacitor swap fixes it. Call at week one instead of week three, and it's a scheduled weekday visit instead of a weekend emergency call.
 
 ## Control Box vs. Pressure Switch: How to Tell Which One Failed
 
-This is the mix-up we untangle more than almost anything else. Both parts sit near the pressure tank. Both can click, buzz, or go silent. Both failures look identical from the kitchen faucet: no water.
+This is one of the most common mix-ups. Both parts sit near the pressure tank. Both can click, buzz, or go silent. Both failures look identical from the kitchen faucet: no water.
 
 Here's the practical difference. The pressure switch tells the system when to call for water, based on tank pressure. The control box is what actually starts and runs a 3-wire motor once that call comes in. If your system uses a 2-wire pump, there's no separate control box at all, and the pressure switch is your only suspect.
 
@@ -98,7 +98,7 @@ There's a real limit to what's safe to check yourself here, more so than with a 
 
 The EPA's [guidance for private well owners](https://www.epa.gov/privatewells) is blunt about leaving well system electrical work to licensed professionals, and that's exactly the line we'd draw with our own families. A control box replacement takes a trained tech under an hour. A DIY mistake with a live capacitor can put you in the ER.
 
-Diane in Chelan smelled something faintly hot near her pump house after a thunderstorm rolled through and correctly killed the breaker before touching anything. A power surge from a nearby lightning strike had fried her control box. Because she didn't poke around inside it, our tech swapped the box safely the next morning for $410, and nobody got hurt in the meantime. That's the outcome we want for every call like this.
+Say you smell something faintly hot near the pump house after a thunderstorm rolls through, and you correctly kill the breaker before touching anything. A power surge from a nearby lightning strike may have fried the control box. Because you didn't poke around inside it, the box gets swapped safely the next morning for $410, and nobody gets hurt in the meantime. That's the outcome to aim for.
 
 ## What Well Pump Control Box Repair Costs in the Wenatchee Valley
 

@@ -35,11 +35,11 @@ That's why the color matters so much. Iron oxidizes orange. Manganese oxidizes b
 
 ## Orange and Rust-Red Stains: Iron in Your Well Water
 
-Orange is the color most well owners around here already recognize. It's iron, and it's the single most common staining complaint we get from Cashmere to Moses Lake, because the basalt and glacial deposits under most of North Central Washington are loaded with iron-bearing minerals.
+Orange is the color most well owners around here already recognize. It's iron, and it's the single most common staining complaint from Cashmere to Moses Lake, because the basalt and glacial deposits under most of North Central Washington are loaded with iron-bearing minerals.
 
 Iron can show up two ways. Water that runs clear at the tap and turns rusty after sitting in a bucket overnight has dissolved ferrous iron. Water that's already tinted orange or red right out of the faucet has ferric iron, the oxidized form. Either way, the stains show up first in toilet tanks, tub rings, and on white fabric that comes out of the wash looking permanently rust-tinged.
 
-Karen in Moses Lake noticed a faint orange ring in her guest bathroom two winters ago and figured it was just an old toilet. By spring, her white towels were coming out of the laundry with a rust cast that no amount of bleach would lift, and bleach actually made it worse by setting the stain into the fibers. A lab test showed 3.8 ppm iron, well above the 0.3 ppm staining threshold. An air-injection iron filter installed for $2,400 solved it inside a week, and her whites have run clean since.
+A typical progression: you notice a faint orange ring in a guest bathroom and figure it's just an old toilet. By spring, white towels come out of the laundry with a rust cast that no amount of bleach will lift, and bleach actually makes it worse by setting the stain into the fibers. A lab test shows 3.8 ppm iron, well above the 0.3 ppm staining threshold. An air-injection iron filter installed for $2,400 is the kind of fix that clears it up.
 
 We cover the full picture, including which of the three iron forms you're dealing with and how each one gets treated, in our guide to [iron in well water](/blog/iron-in-well-water/). If your stains are orange and you want a straight answer on cost before you commit to anything, [call us at (509) 300-5151](tel:+15093005151).
 
@@ -49,7 +49,7 @@ If the ring in your toilet tank looks black, dark brown, or purplish instead of 
 
 Manganese loves porcelain, ice cube trays, and coffee makers, where it builds a stubborn black scale that's hard to scrub loose. It's also worth taking more seriously than iron, because research cited by the EPA has linked higher manganese exposure to neurological effects in developing brains, which matters if there's a baby drinking formula mixed from the tap in your house.
 
-Walt in Quincy dealt with black rings in every sink for the better part of a year and assumed a softener would clear it up, since it had worked for a neighbor's hard water. It didn't touch the staining, because his water tested at 0.7 ppm manganese, well past what a softener's resin can handle before it starts fouling. A dedicated air-injection filter, installed for $2,600 once the lab numbers came back, finally cleared it. Guessing first cost him a wasted $350 softener cartridge upgrade before he tested at all.
+Say you've dealt with black rings in every sink for the better part of a year and assumed a softener would clear it up, since it worked for a neighbor's hard water. It doesn't touch the staining if the water tests at 0.7 ppm manganese, well past what a softener's resin can handle before it starts fouling. A dedicated air-injection filter, around $2,600 once the lab numbers are back, is what clears it. Guessing first can mean a wasted $350 softener cartridge upgrade before testing at all.
 
 We go deeper on the health questions and treatment ranges in our guide to [manganese in well water](/blog/manganese-in-well-water/), worth a read if anyone in your house is mixing formula or has a liver condition.
 
@@ -59,13 +59,13 @@ Blue-green staining is the one homeowners recognize least, and it's usually the 
 
 The cause almost always traces back to pH. Groundwater that's naturally acidic, common in parts of Chelan and Douglas counties where water picks up carbon dioxide moving through soil and rock, slowly dissolves copper right out of your pipes. A pH below about 6.5 is aggressive enough to eat into copper plumbing year after year. The staining is your first visible warning. Pinhole leaks in copper pipe are what happens if nobody catches it.
 
-Walt and Ines Ibarra bought an older home outside Leavenworth with original 1970s copper plumbing still in the walls. They noticed a faint blue-green stain under the kitchen faucet within a few months of moving in and chalked it up to an old fixture. A year later, a pinhole leak opened up in a wall behind the water heater, and the repair plus drywall work ran them $1,650. A water test afterward showed a pH of 5.9. A neutralizing filter, installed for $2,200, brought the pH up to a safe range and stopped the corrosion before it could open a second leak.
+Picture an older home with original 1970s copper plumbing still in the walls. A faint blue-green stain appears under the kitchen faucet within a few months of moving in and gets chalked up to an old fixture. A year later, a pinhole leak opens up in a wall behind the water heater, and the repair plus drywall work runs $1,650. A water test afterward shows a pH of 5.9. A neutralizing filter, around $2,200, brings the pH up to a safe range and stops the corrosion before it can open a second leak.
 
 Copper in drinking water at high enough levels can also cause stomach upset, and the EPA regulates it directly through the Lead and Copper Rule, which you can read more about on the [EPA's official Lead and Copper Rule page](https://www.epa.gov/dwreginfo/lead-and-copper-rule). If you're seeing blue-green staining anywhere in your house, don't wait on it. [Request a free water test](/#contact) and get your pH checked before a stain turns into a leak behind a wall.
 
 ## White Crust and Chalky Stains: Hard Well Water
 
-White isn't technically a stain at all. It's mineral scale, calcium and magnesium deposited directly out of the water as it dries, and it's about the most common well water complaint in this region. Nearly every well we test in Chelan, Douglas, and Grant counties comes back somewhere between hard and very hard on the USGS scale.
+White isn't technically a stain at all. It's mineral scale, calcium and magnesium deposited directly out of the water as it dries, and it's about the most common well water complaint in this region. Wells in Chelan, Douglas, and Grant counties commonly come back somewhere between hard and very hard on the USGS scale.
 
 Hardness shows up as chalky white crust on faucets and showerheads, spotted glassware, soap that won't lather, and laundry that comes out of the dryer stiff and scratchy no matter what detergent you use. Unlike the other three colors on this list, hardness isn't corroding anything from the inside. It's just building up on the outside, and on the inside of your water heater, where it quietly shortens the tank's life by years.
 
@@ -88,7 +88,7 @@ Seeing more than one color at once is common, not a red flag by itself. Plenty o
 
 Every treatment system on this list is sized around real numbers, not guesses. A lab panel for staining complaints should cover iron, manganese, pH, hardness, and total dissolved solids at minimum, and it typically runs $150 to $400 depending on how many parameters you ask for.
 
-Skipping the test is the single most expensive mistake we see. Homeowners buy a softener for what turns out to be a copper corrosion problem, or an iron filter for water that's actually running high in manganese, and end up paying for two systems instead of one. A $150 to $400 test tells you exactly which row of the chart above you're in before you spend $1,200 or more on equipment.
+Skipping the test is the single most expensive mistake. Homeowners buy a softener for what turns out to be a copper corrosion problem, or an iron filter for water that's actually running high in manganese, and end up paying for two systems instead of one. A $150 to $400 test tells you exactly which row of the chart above you're in before you spend $1,200 or more on equipment.
 
 If you've never had a full panel run on your well, or it's been more than a couple of years, that's the first call to make, not the equipment aisle. [Reach out through our contact page](/#contact) and we'll get a sample tested and walk you through what the numbers mean before you buy anything.
 

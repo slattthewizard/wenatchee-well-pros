@@ -31,10 +31,10 @@ Across Washington, most residential wells fall between 100 and 500 feet deep. St
 
 West of the Cascades, wetter ground and shallow aquifers mean plenty of wells in the 50 to 150 foot range. Out here on the dry side, it's a different story. North Central Washington wells commonly run 150 to 400 feet, and wells pushing 600 feet or more aren't rare, especially out on the basalt plateaus around Quincy and Moses Lake.
 
-Here in the Wenatchee Valley specifically, most of the wells we service fall into three rough buckets:
+Here in the Wenatchee Valley specifically, most wells fall into three rough buckets:
 
 - **Shallow valley-floor wells:** 60 to 150 feet, usually near the Wenatchee or Columbia rivers
-- **Mid-depth bench and foothill wells:** 150 to 350 feet, the most common range we see
+- **Mid-depth bench and foothill wells:** 150 to 350 feet, the most common range
 - **Deep upland and plateau wells:** 350 to 700+ feet
 
 If you don't know which bucket your well falls into, that's worth fixing. Depth drives almost every well decision you'll ever make, from pump sizing to replacement cost. Not sure where to start? [Call us at (509) 300-5151](tel:+15093005151) and we'll help you pull your well's records and make sense of them. The call and the estimate are both free.
@@ -53,7 +53,7 @@ The tradeoff is that shallow gravel wells track the river and the snowpack. In a
 
 Climb out of the valley toward Cashmere, Leavenworth, or the slopes above East Wenatchee, and the drill rig has to punch through granite, sandstone, and other hard rock. Water in bedrock lives in fractures, and fractures are unpredictable. The driller goes down until they hit enough cracks to deliver the flow you need. That might happen at 180 feet. It might happen at 500.
 
-Dale, a customer of ours in Cashmere, learned this the expensive way in 2023. He bought five acres above the valley floor and figured his well would match the neighbor's 110-footer down the hill. His driller didn't hit usable water until 285 feet and cased the well to 320. The difference in drilling cost was a little over $9,000. The lesson: never budget off the neighbor's well log.
+Say you buy five acres above the valley floor and figure your well will match the neighbor's 110-footer down the hill. Then the driller doesn't hit usable water until 285 feet and has to case the well deeper. The difference in drilling cost can run into the thousands. The lesson: never budget off the neighbor's well log.
 
 ### Columbia Basin basalt
 
@@ -63,7 +63,7 @@ Basalt aquifers in parts of the Columbia Basin have also been declining for deca
 
 ## How Deep Are Wells in Washington by Town? Local Numbers
 
-These are typical ranges based on what we see in the field and what shows up in state well logs. Your parcel can absolutely fall outside them.
+These are typical ranges based on what shows up in state well logs. Your parcel can absolutely fall outside them.
 
 | Area | Typical depth range | Common ground type | Notes |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Deeper wells need more from the pump. Lifting water 400 feet takes a lot more ho
 
 Here's the part nobody warns you about when they drill deep: every future service call costs more too. Pulling a pump from 500 feet means more pipe, more wire, more labor, and usually a pump hoist truck instead of two guys and a tripod.
 
-Marisol, near Quincy, has a 540 foot well. When her 12-year-old pump finally quit last summer, the replacement ran about $4,800 all-in: a 1.5 HP submersible, 540 feet of new poly pipe and wire, and most of a day with the hoist truck. Her sister's 140 foot well in East Wenatchee got a new pump the same year for $2,400. Same brand of pump, half the cost, almost entirely because of depth.
+Compare two homeowners. One has a 540 foot well near Quincy, and replacing the pump means a 1.5 HP submersible, 540 feet of new poly pipe and wire, and most of a day with the hoist truck, roughly $4,800 all-in. The other has a 140 foot well in East Wenatchee, and the same brand of pump runs about $2,400. Half the cost, almost entirely because of depth.
 
 Rough rules of thumb for our area:
 
@@ -114,7 +114,7 @@ Not every old well has a log on file, and rural addresses sometimes make the sea
 
 - **Your purchase paperwork.** Well logs and yield tests often ride along with rural real estate sales. If you're currently buying, read our guide on [well inspections when buying a home](/blog/well-inspection-buying-home/).
 - **Ask the previous owner or the drilling company.** Local drillers keep records going way back.
-- **Have it measured.** When we pull a pump for service, we know exactly how much pipe comes out. We can also sound a well to find the static water level.
+- **Have it measured.** When a pump is pulled for service, you know exactly how much pipe comes out. A well pro can also sound a well to find the static water level.
 
 One thing not to do: drop a weighted string down the casing yourself. It's easy to tangle the line around the pump wiring or drop something on top of the pump, and either mistake turns a free question into a paid service call.
 
@@ -124,7 +124,7 @@ A well's depth is fixed the day it's drilled. The water level inside it isn't.
 
 Static water levels in parts of Chelan, Douglas, and Grant counties move with snowpack, irrigation season, and long-term aquifer trends. A shallow well with the pump set at 90 feet might have had 40 feet of water above the pump in 1995 and 12 feet today. The well didn't change. The water did.
 
-Greg, up the Entiat side of the Chelan area, found this out in August two summers ago. His 85 foot well started sucking air every afternoon during irrigation season, spitting and sputtering at the kitchen tap. The well wasn't dead, the water level was just dipping below his pump intake during peak draw. We lowered his pump 15 feet to the bottom of his usable casing and added a low-water cutoff to protect the motor. Total bill: under $900, and it bought him years. The long-term fix may eventually be deepening the well, but not yet.
+Picture an 85 foot well that starts sucking air every afternoon during irrigation season, spitting and sputtering at the kitchen tap. The well isn't dead, the water level is just dipping below the pump intake during peak draw. A common stopgap is lowering the pump to the bottom of the usable casing and adding a low-water cutoff to protect the motor. That can buy years. The long-term fix may eventually be deepening the well, but not yet.
 
 Warning signs your water level is flirting with your pump depth:
 
@@ -137,8 +137,7 @@ These same symptoms can also point at a failing pump or a waterlogged pressure t
 
 One more depth note for new wells: in Washington, most household wells are permit-exempt for the drilling itself, but the driller must be licensed and must file that well report with Ecology. The Department of Health also publishes [private well guidance](https://doh.wa.gov/community-and-environment/drinking-water) worth a read for any well owner.
 
-If you've got questions about your specific well, depth, water level, pump, any of it, [reach out for a free estimate](/#contact) or call (509) 300-5151. We've pulled pumps from 60 foot wells in downtown Wenatchee and 650 foot wells outside Moses Lake, and we're happy to talk through yours.
-
+If you've got questions about your specific well, depth, water level, pump, any of it, [reach out for a free estimate](/#contact) or call (509) 300-5151.
 ## Frequently Asked Questions
 
 ### How deep is the average well in Washington State?

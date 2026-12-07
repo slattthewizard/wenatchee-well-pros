@@ -7,7 +7,7 @@ primaryKeyword: "diy well pump repair"
 secondaryKeywords: "well pump troubleshooting, fix well pump yourself, well pump not working troubleshooting, home well pump repair, well pump repair near me"
 publishedDate: "2026-06-13"
 tag: "Pump Repair"
-subtitle: "About half the \"dead pump\" calls we run in the Wenatchee Valley end without us replacing a single major part."
+subtitle: "Many \"dead pump\" problems in the Wenatchee Valley end without replacing a single major part."
 canonical: "https://wenatcheewellpros.com/blog/diy-well-pump-repair/"
 faq:
   - question: "Can I replace a well pressure switch myself?"
@@ -19,7 +19,7 @@ faq:
   - question: "How much does professional well pump repair cost in Wenatchee?"
     answer: "Simple fixes like a pressure switch or gauge typically run $150 to $350. Pressure tank replacement lands between $550 and $1,200 installed. A full submersible pump replacement usually costs $1,500 to $4,500 depending on depth and pump size. We give free estimates before any work starts, so you'll know the number up front."
 ---
-About half the "dead pump" calls we run in the Wenatchee Valley end without us replacing a single major part. The homeowner was twenty minutes and a few free checks away from water, and they didn't know it.
+Many "dead pump" problems in the Wenatchee Valley end without replacing a single major part. The homeowner was twenty minutes and a few free checks away from water, and they didn't know it.
 
 So yes, you're right to try some things yourself before you pay anyone. A lot of diy well pump repair is genuinely doable. Checking the breaker, reading the pressure gauge, testing the tank's air charge, swapping a clogged filter. None of that requires a license or special tools.
 
@@ -55,13 +55,13 @@ This one finds more problems than all the others combined. Kill the breaker, ope
 
 If water comes out of the air valve, your tank's bladder has failed and the tank is waterlogged. That's the number one pump killer in our service area. Here's why that matters so much.
 
-## The Story of Dale's $1,400 Lesson in Cashmere
+## Why a Waterlogged Tank Is an Expensive Thing to Ignore
 
-Dale in Cashmere called us last August, but about six weeks later than he should have. His pump had been kicking on and off every 30 seconds whenever someone showered. He noticed the clicking from the pressure switch, figured the system was "just working hard" in the heat, and ignored it.
+Say your pump has been kicking on and off every 30 seconds whenever someone showers. You notice the clicking from the pressure switch, figure the system is "just working hard" in the heat, and ignore it.
 
-What was actually happening: his pressure tank was waterlogged. With no air cushion, the pump started and stopped thousands of extra times a week. Pump motors are built for maybe 100 starts a day. Dale's was doing 100 an hour.
+What's likely happening: the pressure tank is waterlogged. With no air cushion, the pump starts and stops thousands of extra times a week. Pump motors are built for maybe 100 starts a day. A waterlogged system can be doing 100 an hour.
 
-The motor burned out on a Saturday with a sink full of canning tomatoes. The tank that caused it would have cost about $650 installed. Instead, Dale paid $650 for the tank plus $1,450 to pull and replace a 180-foot submersible pump. A two-minute tire gauge test would have caught it. If your system is clicking fast, read up on [well pump short cycling](/blog/well-pump-short-cycling/) today, not next month.
+Eventually the motor burns out, usually at the worst possible moment. The tank that caused it would have cost about $650 installed. Ignore it, and you pay $650 for the tank plus $1,450 to pull and replace a 180-foot submersible pump. A two-minute tire gauge test would have caught it. If your system is clicking fast, read up on [well pump short cycling](/blog/well-pump-short-cycling/) today, not next month.
 
 ## DIY Well Pump Repair Jobs You Can Actually Handle
 
@@ -79,7 +79,7 @@ Plenty of homes from East Wenatchee to Moses Lake run whole-house sediment filte
 
 When it hits 5 degrees in Leavenworth, exposed pipe in pump houses freezes. A space heater, heat tape, or a hair dryer will thaw it safely over an hour or two. What won't end well is open flame.
 
-Rob up the Icicle River road learned that one. Frozen pump house line in January, propane torch, melted a PVC fitting, flooded the pump house, and shorted his control box. His "free" fix ran $2,800 once everything was repaired. Patience is cheaper. Our guide to [frozen well pipes](/blog/frozen-well-pipes/) covers the safe sequence.
+Picture a frozen pump house line in January and a propane torch. It can melt a PVC fitting, flood the pump house, and short the control box. That "free" fix can run $2,800 once everything is repaired. Patience is cheaper. Our guide to [frozen well pipes](/blog/frozen-well-pipes/) covers the safe sequence.
 
 ### Clean or replace the gauge and hose connections
 
@@ -89,12 +89,11 @@ That's roughly where the safe list ends. If you've worked through it and you sti
 
 ## When to Stop: The Red Lines in DIY Well Pump Repair
 
-Every expensive disaster we've cleaned up started with someone crossing one of these lines. They're not suggestions.
+Most expensive disasters start with someone crossing one of these lines. They're not suggestions.
 
 **Stop at anything electrical past the breaker.** Pressure switch wiring, control boxes, splices in the pump house, the wire down the well. It's all 240 volts, often in damp spaces with concrete floors. Electricians get hurt on well systems. The EPA's [private well resources](https://www.epa.gov/privatewells) are great for understanding your system, but no agency anywhere recommends homeowner wiring work on a pump circuit.
 
-**Stop before pulling the pump.** A submersible pump on 200 feet of pipe and wire can weigh well over 200 pounds, and wells around Wenatchee commonly run 150 to 400 feet deep. Drop it, and you've turned a $1,500 repair into a $15,000 problem, because a pump wedged sideways in the casing can mean drilling a new well. We've fished exactly two homeowner-dropped pumps out successfully. The other ones stayed down there.
-
+**Stop before pulling the pump.** A submersible pump on 200 feet of pipe and wire can weigh well over 200 pounds, and wells around Wenatchee commonly run 150 to 400 feet deep. Drop it, and you've turned a $1,500 repair into a $15,000 problem, because a pump wedged sideways in the casing can mean drilling a new well.
 **Stop at repeated breaker trips, burning smells, or humming without pumping.** Those are motor and wiring failures. More resets equal more damage.
 
 **Stop at anything inside the well casing.** Dropped tools, dropped hardware, and broken well seals contaminate your drinking water and damage the casing. The Washington State Department of Health's [private well guidance](https://doh.wa.gov/community-and-environment/drinking-water) is blunt about keeping wells sealed and protected for a reason.
@@ -120,7 +119,7 @@ Notice the pattern. The jobs that are safe to DIY save you $100 to $300. The job
 
 ## What Happens When You Do Call
 
-One more quick story, because not every call ends in a big bill. Marcy in Quincy phoned us on a 102-degree afternoon last July. No water, three kids home, panic in her voice. We ran the same checks with her over the phone that you just read. Tripped breaker from a morning power blip. One reset, water restored, zero dollars, five minutes.
+Not every no-water problem ends in a big bill. Picture a 102-degree afternoon, no water, and a houseful of kids. You run the same checks you just read, and it turns out to be a tripped breaker from a morning power blip. One reset, water restored, zero dollars, five minutes.
 
 When it is a real failure, here's our process. We diagnose at the tank and switch first, then megger-test the wiring down the well before we ever pull pipe, so you're never paying for a pump you didn't need. Most [well pump repairs in Wenatchee](/well-pump-repair-wenatchee/) wrap up the same day. And if you're standing in a dry kitchen right now, our [24/7 emergency well service](/emergency-well-service-wenatchee/) covers the whole valley, Leavenworth to Moses Lake.
 

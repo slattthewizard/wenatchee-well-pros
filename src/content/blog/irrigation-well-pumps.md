@@ -23,7 +23,7 @@ One mature acre of apples in the Wenatchee Valley can drink more than 8,000 gall
 
 If you farm or keep acreage anywhere between Cashmere and Moses Lake, you already know this. Our summers are hot, dry, and long, and the difference between a good crop and a stressed one usually comes down to whether the water showed up on time. The right irrigation well pump makes that automatic. The wrong one makes every heat wave a gamble.
 
-This guide covers what we've learned installing and repairing irrigation pumps across Chelan, Douglas, and Grant counties. We'll walk through why a household pump can't do this job, how to size a pump using real GPM numbers, what installations actually cost in 2026, the water rights rules you can't ignore in Washington, and how to keep the whole system alive through our freeze-and-bake climate.
+This guide covers irrigation pumps across Chelan, Douglas, and Grant counties. We'll walk through why a household pump can't do this job, how to size a pump using real GPM numbers, what installations actually cost in 2026, the water rights rules you can't ignore in Washington, and how to keep the whole system alive through our freeze-and-bake climate.
 
 ## Why Your House Pump Can't Water an Orchard
 
@@ -31,7 +31,7 @@ A typical domestic well pump in our area is a 1/2 to 1 HP submersible pushing 8 
 
 Here's the math. During peak summer evapotranspiration, a mature orchard block in North Central Washington can use around 0.3 inches of water per day. One acre-inch is about 27,000 gallons, so that's roughly 8,100 gallons per acre per day. If you irrigate in a 12 hour set, you need about 11 GPM per acre just to keep up. Five acres means 55 GPM or more. A house pump trying to deliver that will run flat out, overheat, and die young.
 
-We see it every season. Somebody buys five acres outside East Wenatchee, plants trees, tees their drip system into the domestic well line, and by August the pump is short cycling and the house has no pressure. Irrigation needs its own properly sized pump, and often its own well.
+A common pattern: somebody buys five acres outside East Wenatchee, plants trees, tees their drip system into the domestic well line, and by August the pump is short cycling and the house has no pressure. Irrigation needs its own properly sized pump, and often its own well.
 
 Not sure what your current setup can actually handle? Give us a call at [(509) 300-5151](tel:+15093005151) and we'll talk through your acreage, your well, and your options before you spend a dime. Estimates are always free.
 
@@ -53,17 +53,17 @@ Then check what your well can actually produce. A pump that pulls 60 GPM from a 
 
 This is the total pressure the pump has to generate: the depth to the pumping water level, plus the elevation rise from wellhead to your highest emitter, plus pipe friction losses, plus the operating pressure your system needs. Drip systems usually want 25 to 45 PSI at the manifold. Impact sprinklers want 50 to 60 PSI. Every 1 PSI equals 2.31 feet of head, so a sprinkler system alone adds 115 to 140 feet of head before you've lifted a drop out of the ground.
 
-On benches above the Columbia, elevation is the silent killer. We've sized pumps near Chelan where the orchard sat 180 feet above the wellhead. That elevation alone demanded more head than the entire rest of the system.
+On benches above the Columbia, elevation is the silent killer. Say an orchard near Chelan sits 180 feet above the wellhead. That elevation alone can demand more head than the entire rest of the system.
 
 ### Horsepower
 
 Horsepower falls out of the first two numbers. Typical irrigation well pumps around here run 3 to 30 HP, compared to the 1/2 to 1 HP in a domestic well. Bigger isn't better. An oversized pump wastes power, hammers your pipes, and cycles itself to death. Our full [well pump sizing guide](/blog/well-pump-sizing/) goes deeper on the calculations.
 
-Teresa, who runs 14 acres of cherries near Chelan, learned this the expensive way. Her previous installer put in a 15 HP pump against a well that tested at 45 GPM. The pump outran the well every afternoon, tripped on dry-run protection, and her trees went thirsty during the 2024 heat wave. We swapped it for a properly matched 7.5 HP unit with a flow restrictor. Her power bill dropped about $90 a month and the well has never run dry since.
+Here's how oversizing goes wrong. Say an installer puts a 15 HP pump on a well that tests at 45 GPM. The pump outruns the well every afternoon, trips on dry-run protection, and the trees go thirsty in a heat wave. A properly matched 7.5 HP unit with a flow restrictor fixes the mismatch and cuts the power bill too.
 
 ## What an Irrigation Well Pump Costs in North Central Washington
 
-Real numbers from jobs we've done across the valley in the past two years. Your price depends on well depth, horsepower, wire run, and how much of the old system is salvageable.
+Typical ranges across the valley. Your price depends on well depth, horsepower, wire run, and how much of the old system is salvageable.
 
 | Setup | Typical pump | Installed cost range |
 |---|---|---|
@@ -88,7 +88,7 @@ A permit-exempt well lets you irrigate a lawn or noncommercial garden of one hal
 
 The Washington Department of Ecology enforces this, and in fully appropriated basins like parts of the Wenatchee watershed, new irrigation rights are hard to get. Before you plant trees or buy a pump, confirm what your parcel actually has. Ecology's water rights page is the place to start: [https://ecology.wa.gov/water-shorelines/water-supply/water-rights](https://ecology.wa.gov/water-shorelines/water-supply/water-rights). Many orchard parcels in our area carry old certificates or irrigation district shares, and a title search or a call to Ecology's Central Regional Office in Union Gap can confirm what transferred with your sale.
 
-We're pump installers, not water lawyers, but we've seen people spend $20,000 on a well and pump for ground they couldn't legally irrigate. Check the paper first. The USGS also publishes groundwater level data for our basins if you want to see what the aquifer is doing long term: [https://www.usgs.gov/mission-areas/water-resources](https://www.usgs.gov/mission-areas/water-resources).
+We're pump installers, not water lawyers, but people do spend $20,000 on a well and pump for ground they couldn't legally irrigate. Check the paper first. The USGS also publishes groundwater level data for our basins if you want to see what the aquifer is doing long term: [https://www.usgs.gov/mission-areas/water-resources](https://www.usgs.gov/mission-areas/water-resources).
 
 ## Submersible, Turbine, or Centrifugal: Picking the Right Pump Type
 
@@ -106,7 +106,7 @@ For high-volume wells and bigger horsepower, a lineshaft turbine puts the motor 
 
 If you're pulling from a surface source, a pond, or a storage tank that your well fills overnight, an above-ground centrifugal does the pressurizing. Pairing a modest well pump with a 10,000 to 20,000 gallon storage tank and a booster is a smart fix for low-yield wells. The well refills the tank 24 hours a day, and the booster delivers big GPM during your irrigation window.
 
-That tank-and-booster setup saved Rick's pears in Cashmere. His well only made 18 GPM, nowhere near the 70 GPM his nine acres needed at peak. Instead of gambling $35,000 on drilling a new well, we set a 15,000 gallon tank and a 5 HP booster for about $19,000 total. His well now runs gently around the clock, the tank buffers the demand, and he hasn't stressed a tree since.
+Here's where a tank-and-booster setup earns its keep. Say your well only makes 18 GPM, nowhere near the 70 GPM nine acres need at peak. Instead of gambling $35,000 on drilling a new well, you set a 15,000 gallon tank and a 5 HP booster for about $19,000 total. The well runs gently around the clock and the tank buffers the demand.
 
 ## Keeping Your Irrigation Pump Alive Year After Year
 
@@ -120,7 +120,7 @@ Central Washington is hard on equipment. Hundred-degree Augusts, sub-zero Januar
 
 **Mind the dry years.** Static water levels in some local aquifers drop during drought cycles. If your pump starts sucking air late in the season, the fix may be lowering the pump setting, not replacing it.
 
-Dale, who runs a small hobby orchard outside Quincy, skipped the fall blowout in 2024 because the forecast looked mild. A 9 degree night in late November split his manifold and froze the check valve. The April repair bill was $3,400. The blowout he skipped would have cost $250. He's on our fall schedule now, every year, automatically.
+Say you skip the fall blowout because the forecast looks mild. A 9 degree night in late November splits the manifold and freezes the check valve. The spring repair bill is $3,400. The blowout you skipped would have cost $250.
 
 Mid-season breakdowns don't wait for business hours, and neither do we. If your pump quits with fruit on the trees, call [(509) 300-5151](tel:+15093005151) day or night. We run 24/7 emergency service across Chelan, Douglas, and Grant counties.
 

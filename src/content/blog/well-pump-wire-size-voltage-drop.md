@@ -7,7 +7,7 @@ primaryKeyword: "well pump wire size"
 secondaryKeywords: "well pump voltage drop, submersible pump wire gauge, well pump cable size chart, undersized well pump wire, pump motor burnout wiring"
 publishedDate: "2026-08-29"
 tag: "Well Care"
-subtitle: "Here is a scenario we see more often than we would like. A homeowner replaces a well pump, everything works, and three years later the new pump is dead. They replace it again."
+subtitle: "Here is a scenario that happens more often than it should. A homeowner replaces a well pump, everything works, and three years later the new pump is dead. They replace it again."
 canonical: "https://wenatcheewellpros.com/blog/well-pump-wire-size-voltage-drop/"
 faq:
   - question: "What size wire does a well pump need?"
@@ -19,7 +19,7 @@ faq:
   - question: "How much voltage drop is acceptable on a well pump circuit?"
     answer: "The accepted standard is under 3 percent from the panel to the motor, and pump manufacturers size their published cable charts to hit that. Drop is measured with the pump running, not sitting idle, because voltage only falls when current is actually flowing through the wire."
 ---
-Here is a scenario we see more often than we would like. A homeowner replaces a well pump, everything works, and three years later the new pump is dead. They replace it again. Two and a half years after that, dead again. By the third failure they are convinced somebody sold them junk pumps.
+Here is a scenario that happens more often than it should. A homeowner replaces a well pump, everything works, and three years later the new pump is dead. They replace it again. Two and a half years after that, dead again. By the third failure they are convinced somebody sold them junk pumps.
 
 The pumps were usually fine. What killed them was the wire.
 
@@ -37,7 +37,7 @@ That does not sound catastrophic. It is. An induction motor asked to do a fixed 
 
 The starting moment is worse. A submersible motor draws several times its running current for the fraction of a second it takes to spin up, and voltage drop is proportional to current. A motor that sees acceptable voltage while running can see a serious sag every single time it starts. If it starts twenty times a day for a decade, that adds up to a lot of thermal abuse.
 
-The industry standard is to keep voltage drop under 3 percent for a motor branch circuit. Manufacturers size their cable charts around that number, and every submersible pump warranty we have read expects it.
+The industry standard is to keep voltage drop under 3 percent for a motor branch circuit. Manufacturers size their cable charts around that number, and submersible pump manufacturers expect it.
 
 ## Why Long Runs Are Normal Around Here
 
@@ -77,7 +77,7 @@ Nuisance breaker trips in hot weather fit the same picture, since heat, high cur
 
 ## Where This Goes Wrong on Real Jobs
 
-A few recurring situations account for most of the undersized wire we find.
+A few recurring situations account for most undersized wire.
 
 The well got deeper and the wire did not change. A property owner deepens a well or sets the pump substantially lower to chase a dropping water table, which happens around here during dry stretches, and the existing cable gets reused because it is already in the hole. The run just got seventy feet longer without anyone recalculating. Our piece on [deepening a well versus drilling new](/blog/deepen-well-vs-drill-new/) covers that decision, and cable sizing belongs in it.
 
@@ -105,7 +105,7 @@ Do not open a well disconnect, a control box, or a pressure switch enclosure to 
 
 What you can do is gather history. How old is the current pump? How old was the one before it? Has anyone deepened the well or changed the pump size? Do the lights dim on start? That information tells a technician where to look before they ever pull a cover.
 
-We check wire sizing as part of every pump replacement across Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake, and we will tell you plainly if your existing cable is not right for the pump you are about to buy. Call [(509) 300-5151](tel:+15093005151) or [request a free estimate](/#contact).
+If you are about to buy a pump, ask for the wire sizing to be checked first. Call [(509) 300-5151](tel:+15093005151) or [request a free estimate](/#contact).
 
 ## Frequently Asked Questions
 

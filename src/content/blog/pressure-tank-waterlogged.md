@@ -17,11 +17,11 @@ faq:
   - question: "What should my pressure tank's air charge be?"
     answer: "Set the pre-charge 2 PSI below your pressure switch's cut-in setting, measured with the pump off and the system drained to zero. That means 28 PSI for a 30/50 switch or 38 PSI for a 40/60 switch. Checking it with water pressure still in the tank gives a false high reading."
   - question: "Will a waterlogged tank ruin my well pump?"
-    answer: "Yes, given enough time. The short cycling it causes can multiply daily pump starts by ten, and pumps wear out by starts, not years. We routinely see pumps fail two to five years early behind a waterlogged tank, so treat constant clicking as urgent, not cosmetic."
+    answer: "Yes, given enough time. The short cycling it causes can multiply daily pump starts by ten, and pumps wear out by starts, not years. A pump behind a waterlogged tank can fail years early, so treat constant clicking as urgent, not cosmetic."
 ---
 Your well pump is supposed to kick on a handful of times a day. If it's clicking on every time you rinse a coffee mug, something's wrong, and nine times out of ten the culprit is a waterlogged pressure tank.
 
-It's one of the most common problems we see across Wenatchee, East Wenatchee, and the whole Columbia River valley. It's also one of the most expensive to ignore, because a waterlogged tank doesn't just annoy you. It quietly grinds your well pump to death, turning a $400 tank problem into a $2,500 pump replacement.
+It's one of the most common problems across Wenatchee, East Wenatchee, and the whole Columbia River valley. It's also one of the most expensive to ignore, because a waterlogged tank doesn't just annoy you. It quietly grinds your well pump to death, turning a $400 tank problem into a $2,500 pump replacement.
 
 The good news? Diagnosing a waterlogged pressure tank takes about ten minutes and a $10 tire gauge. In this guide we'll cover the symptoms that give it away, what causes a tank to fill up with water, how to test yours, and exactly what the fixes cost in North Central Washington.
 
@@ -67,7 +67,7 @@ When a bladder ruptures, the trapped air charge mixes into your water. You'll ge
 
 Knock on the upper third of the tank. It should ring hollow. If it thuds like you're knocking on a full rain barrel, water has taken over the air space.
 
-Gary in East Wenatchee heard that rapid clicking from his pump house for three weeks last summer and figured it was normal hot-weather behavior. By the time he called us, his 1.5 HP submersible had cooked its motor windings. The tank fix would've run him about $725 installed. Instead he paid $2,400 for a new pump and the tank. Three weeks of "I'll deal with it later" cost him $1,700.
+Say you hear that rapid clicking from the pump house for three weeks and figure it's normal hot-weather behavior. By the time you call someone, a 1.5 HP submersible may have cooked its motor windings. The tank fix would have run about $725 installed. Instead you pay $2,400 for a new pump and the tank. Three weeks of "I'll deal with it later" costs $1,700.
 
 ## What Causes a Pressure Tank to Become Waterlogged
 
@@ -89,7 +89,7 @@ Our wells in orchard country pull a lot of minerals. Hard water scale and fine s
 
 Plenty of older homes around Cashmere, Chelan, and Quincy still run pre-1980 galvanized tanks with no bladder at all. In those, the air and water touch directly, and the water slowly absorbs the air. Those tanks need their air charge restored every few months forever, or an upgrade to a modern bladder tank.
 
-Marlene, on a place up Chumstick Highway outside Leavenworth, had the slow-leak version. Her 20-gallon tank had bled down from 38 PSI of pre-charge to 4 PSI over about six years. Her pump was starting roughly 200 times a day, and the pressure switch contacts were so pitted they'd started to stick. We recharged the tank, replaced the $90 switch, and her pump starts dropped back to about 40 a day. Total bill: $260. Her bladder was still good, so she dodged the big one.
+Here's what the slow-leak version can look like. A 20-gallon tank bleeds down from 38 PSI of pre-charge to 4 PSI over about six years. The pump starts roughly 200 times a day, and the pressure switch contacts get so pitted they start to stick. Recharge the tank and replace the $90 switch, and pump starts drop back to about 40 a day. Total bill: $260. The bladder is still good, so you dodge the big one.
 
 ## How to Check Your Tank in 10 Minutes
 
@@ -123,7 +123,7 @@ A few notes on those numbers. Tank prices climbed in the last few years, so quot
 
 Also factor in what the tank is protecting. A new submersible pump in our area runs $1,800 to $3,500 installed depending on depth and horsepower. Read up on the [signs your well pump is failing](/blog/signs-well-pump-failing/), because if a waterlogged tank has been hammering your pump for months, it's smart to have the pump's amp draw tested before you sink money into just the tank.
 
-Tom runs 15 acres of apples outside Quincy and learned the sizing lesson the hard way. His 20-gallon tank was undersized for his house plus frost-protection sprinklers, and it waterlogged twice in four years. We swapped him to an 86-gallon tank for $1,650. His pump starts dropped from about 180 a day during irrigation season to under 50, and his power bill dipped about $14 a month from fewer motor surges.
+Sizing is the other lesson. A 20-gallon tank that's undersized for a house plus frost-protection sprinklers can waterlog repeatedly. Swapping to an 86-gallon tank for $1,650 can cut pump starts from about 180 a day during irrigation season to under 50, with fewer motor surges along the way.
 
 When the diagnosis points to replacement, our [pressure tank replacement service in Wenatchee](/pressure-tank-replacement-wenatchee/) handles the whole job in a half day, including hauling off the old tank. And if the cycling has already taken your pump down with it, our [well pump repair crew](/well-pump-repair-wenatchee/) can usually get water flowing again the same day.
 
@@ -137,7 +137,7 @@ Add our mineral-heavy groundwater, which scales up bladders and fittings, and th
 
 The fix is simple: check your tank's air charge every spring and fall. Put it on the calendar with your other [well maintenance schedule](/blog/well-maintenance-schedule/) items. The EPA recommends private well owners do an annual system checkup anyway, and their [private well owner resources](https://www.epa.gov/privatewells) are worth bookmarking. The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) also keeps good guidance for the roughly one in five Washington households on a private well.
 
-One safety line we'll draw clearly. Checking air pressure and adding air is safe homeowner work. Replacing a tank, rewiring a pressure switch, or anything involving the pump's electrical supply beyond flipping the breaker is not. A 240-volt well circuit doesn't give second chances. When in doubt, [get a free estimate from our licensed techs](/#contact) instead of guessing.
+One safety line we'll draw clearly. Checking air pressure and adding air is safe homeowner work. Replacing a tank, rewiring a pressure switch, or anything involving the pump's electrical supply beyond flipping the breaker is not. A 240-volt well circuit doesn't give second chances. When in doubt, [get a free estimate](/#contact) instead of guessing.
 
 ## Frequently Asked Questions
 
@@ -155,4 +155,4 @@ Set the pre-charge 2 PSI below your pressure switch's cut-in setting, measured w
 
 ### Will a waterlogged tank ruin my well pump?
 
-Yes, given enough time. The short cycling it causes can multiply daily pump starts by ten, and pumps wear out by starts, not years. We routinely see pumps fail two to five years early behind a waterlogged tank, so treat constant clicking as urgent, not cosmetic.
+Yes, given enough time. The short cycling it causes can multiply daily pump starts by ten, and pumps wear out by starts, not years. A pump behind a waterlogged tank can fail years early, so treat constant clicking as urgent, not cosmetic.

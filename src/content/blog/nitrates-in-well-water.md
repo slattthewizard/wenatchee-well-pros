@@ -21,7 +21,7 @@ faq:
 ---
 Your well water can look crystal clear, smell like nothing, and taste perfectly fine, and still carry enough nitrate to put an infant in the hospital. There's no warning at the tap. None.
 
-That's what makes nitrates in well water different from the contaminants people usually worry about. Iron stains your sink. Sulfur smells like rotten eggs. Nitrates give you nothing to notice, and around here, in orchard and farm country from Cashmere to Moses Lake, they're one of the most common problems we see on private well tests.
+That's what makes nitrates in well water different from the contaminants people usually worry about. Iron stains your sink. Sulfur smells like rotten eggs. Nitrates give you nothing to notice, and around here, in orchard and farm country from Cashmere to Moses Lake, they're one of the most common problems on private well tests.
 
 The good news is this problem is completely manageable. A test costs less than a tank of gas, and proven treatment options exist at every budget. In this article we'll cover where nitrates come from, what the numbers on a test report actually mean, who's most at risk, and exactly how to fix it if your well comes back high.
 
@@ -57,11 +57,11 @@ Long-term consumption of high-nitrate water has been studied for links to thyroi
 
 One thing nitrates won't do is hurt you in the shower. Nitrate is a drinking and cooking water problem. You don't absorb meaningful amounts through your skin, which matters when we get to treatment, because it means you usually don't need to treat every drop in the house.
 
-## Two Local Wells, Two Wake-Up Calls
+## Two Ways a Nitrate Wake-Up Call Plays Out
 
-Marta in Quincy had her first baby last spring. Her midwife asked one question at a checkup: are you on a well? She was, and she'd been mixing formula with tap water for three weeks. Her test came back at 13 mg/L, three points over the federal limit. She switched to bottled water that afternoon, and within a week had an under-sink reverse osmosis unit installed for about $850. Follow-up testing on the RO tap reads under 1 mg/L. The baby's fine. Marta still talks about those three weeks.
+Say a new mother is asked one question at a checkup: are you on a well? She is, and she's been mixing formula with tap water for three weeks. The test comes back at 13 mg/L, three points over the federal limit. She switches to bottled water that afternoon, and within a week an under-sink reverse osmosis unit goes in for about $850. Follow-up testing on the RO tap reads under 1 mg/L. Nothing about the water had looked or tasted wrong in those three weeks.
 
-Gary runs 40 acres of pears outside Cashmere on a well his dad drilled in 1978. His nitrate tested at 6.2 mg/L back in 2019. Under the limit, so he shrugged it off. When he finally retested in 2023, it had climbed to 8.9. Same well, same water source, just a steady upward creep. That trend line convinced him to act before he crossed 10. He now retests every spring and put in a nitrate treatment system last year. The lesson: a passing test isn't a permanent pass. The number moves.
+Or say a pear grower's well tests at 6.2 mg/L one year. Under the limit, so he shrugs it off. Four years later it has climbed to 8.9. Same well, same water source, just a steady upward creep. That trend line is the signal to act before it crosses 10: retest every spring and price a nitrate treatment system. The lesson: a passing test isn't a permanent pass. The number moves.
 
 ## How to Test Your Well Water for Nitrates
 
@@ -73,7 +73,7 @@ Here's our standing advice for wells in Chelan, Douglas, and Grant counties:
 
 - **Test nitrate and bacteria every year.** Spring is the best time, after snowmelt and the start of irrigation season, when nitrate levels tend to peak.
 - **Test immediately** if you're pregnant, bringing home a baby, buying a home with a well, or if a neighbor's well tested high.
-- **Keep every result.** A single number tells you where you are. Five years of numbers tell you where you're headed, like Gary's well did.
+- **Keep every result.** A single number tells you where you are. Five years of numbers tell you where you're headed, like the pear grower's well above.
 
 While you're at it, add arsenic to the panel once every few years. It's the other invisible contaminant common in Washington groundwater, and we covered it in our guide to [arsenic in Washington well water](/blog/arsenic-in-well-water-washington/). For the full rundown on what to test and when, see our [well water testing guide for the Wenatchee area](/blog/well-water-testing-wenatchee/).
 
@@ -94,7 +94,7 @@ One critical warning: **do not boil the water.** Boiling kills bacteria, but it 
 
 Here's where homeowners waste the most money, because the two most common water treatment devices in American homes do nothing for nitrate. A carbon filter, including the pitcher and fridge filters everyone owns, won't touch it. Neither will a standard water softener. Plenty of folks have both and assume they're covered. They're not.
 
-These are the options that actually work, with real installed prices from our service area:
+These are the options that actually work, with typical installed prices for our service area:
 
 | Treatment Option | Removes Nitrates? | Typical Installed Cost | Best For |
 |---|---|---|---|
@@ -109,9 +109,9 @@ For most families, the under-sink RO is the right call. Since nitrate only matte
 
 Anion exchange makes sense for higher flows, or when you want every tap covered. It works like a softener but with resin that grabs nitrate instead of hardness minerals. One caution: it needs proper sizing and maintenance, because an exhausted resin bed can dump nitrate back into the water in a concentrated slug.
 
-Ron and Patty bought a five-acre place outside Moses Lake in 2024. Their lender required a flow test but not a water quality test, and the home inspector didn't sample either. Eight months later a routine test came back at 11.4 mg/L. They put in a nitrate-selective anion exchange system for $2,800 and now test twice a year. If they'd caught it during the purchase, they could have negotiated that cost into the deal. That's exactly why we push water testing in our [well inspection guide for home buyers](/blog/well-inspection-buying-home/).
+Say you buy a five-acre place outside Moses Lake. The lender requires a flow test but not a water quality test, and the home inspector doesn't sample either. Eight months later a routine test comes back at 11.4 mg/L, and a nitrate-selective anion exchange system for $2,800 goes in. Caught during the purchase, that cost could have been negotiated into the deal. That's exactly why we push water testing in our [well inspection guide for home buyers](/blog/well-inspection-buying-home/).
 
-Whatever system you choose, treatment isn't fire-and-forget. Test the treated water once or twice a year to confirm the equipment is still doing its job. We service wells and treatment questions across the basin, including [well service in Quincy](/well-service-quincy/) and [well service in Moses Lake](/well-service-moses-lake/), where nitrate questions come up more than anywhere else we work.
+Whatever system you choose, treatment isn't fire-and-forget. Test the treated water once or twice a year to confirm the equipment is still doing its job. We service wells and treatment questions across the basin, including [well service in Quincy](/well-service-quincy/) and [well service in Moses Lake](/well-service-moses-lake/), where nitrate questions come up often.
 
 ## Protecting Your Well Going Forward
 
@@ -127,7 +127,7 @@ Treatment fixes the water. Prevention protects the well. A few practical moves:
 
 And if you're seeing other water quality issues alongside nitrate, sediment, staining, or smells, a properly designed setup can knock out several problems at once. Our overview of [well water filtration systems](/blog/well-water-filtration-systems/) walks through how the pieces fit together.
 
-Got a test result you don't know what to do with, or a baby on the way and an untested well? Don't sit on it. [Call (509) 300-5151](tel:+15093005151) and we'll help you sort out next steps, usually in one phone call. Estimates are always free, and we're licensed and insured in Washington.
+Got a test result you don't know what to do with, or a baby on the way and an untested well? Don't sit on it. [Call (509) 300-5151](tel:+15093005151) and we'll help you sort out next steps, usually in one phone call. Estimates are always free.
 
 ## Frequently Asked Questions
 

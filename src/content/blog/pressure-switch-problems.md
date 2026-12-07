@@ -21,7 +21,7 @@ faq:
 ---
 A part that costs about $25 causes more no-water calls in the Wenatchee Valley than any other piece of your well system. Not the pump sitting 300 feet down the casing. Not the pressure tank. The pressure switch, a gray box the size of a deck of cards, usually mounted right next to your tank.
 
-If your water quit, your pressure is bouncing around, or your pump won't shut off, there's a good chance you're looking at well pressure switch problems. That's actually good news. Of all the things that can go wrong with a well, this is one of the cheapest and fastest to fix. In this guide, we'll walk through how the switch works, the six failures we see most across Chelan, Douglas, and Grant counties, the safe steps you can take yourself, and what a fix really costs. By the end you'll know whether you're dealing with a $25 part or something bigger.
+If your water quit, your pressure is bouncing around, or your pump won't shut off, there's a good chance you're looking at well pressure switch problems. That's actually good news. Of all the things that can go wrong with a well, this is one of the cheapest and fastest to fix. In this guide, we'll walk through how the switch works, the six most common failures across Chelan, Douglas, and Grant counties, the safe steps you can take yourself, and what a fix really costs. By the end you'll know whether you're dealing with a $25 part or something bigger.
 
 And if you'd rather skip straight to a fix, [call us at (509) 300-5151](tel:+15093005151). We answer 24/7 and estimates are free.
 
@@ -41,7 +41,7 @@ A pressure switch cycles thousands of times a year on a typical rural property. 
 
 ## 6 Common Well Pressure Switch Problems and Their Symptoms
 
-Here's what failure actually looks like, ranked by how often we see each one on service calls.
+Here's what failure actually looks like, roughly ranked by how common each one is.
 
 ### 1. Pump won't turn on at all
 
@@ -65,9 +65,9 @@ Water blasts out, fades to a trickle, then surges back. The switch may be cuttin
 
 ### 6. Visible scorching, corrosion, or ants
 
-Yes, ants. They crawl into switch housings, get zapped across the contacts, and jam them. We pull at least a dozen ant-packed switches out of pump houses around Quincy and Moses Lake every summer. Corrosion from a damp pump house does the same thing more slowly.
+Yes, ants. They crawl into switch housings, get zapped across the contacts, and jam them. Corrosion from a damp pump house does the same thing more slowly.
 
-Dale in Cashmere heard the clicking for two weeks and figured it would sort itself out. By the time he called us, the short cycling had cooked his pump motor's start capacitor too. His bill went from what would have been a $250 switch-and-service call to $680. The clicking is never going to sort itself out. If you're hearing it now, [request a free estimate](/#contact) before it takes the pump with it.
+Say you hear the clicking for two weeks and figure it will sort itself out. By the time you call, the short cycling can cook the pump motor's start capacitor too, and a simple switch-and-service call becomes a much bigger bill. The clicking is never going to sort itself out. If you're hearing it now, [request a free estimate](/#contact) before it takes the pump with it.
 
 ## Troubleshooting Well Pressure Switch Problems Safely
 
@@ -97,11 +97,11 @@ With the cover on, give the side of the switch housing a firm tap with a screwdr
 
 If you want to pull the cover and look for scorched contacts or ant debris, shut off the breaker first and verify the gauge and your faucets confirm the pump isn't running. The switch carries 240 volts. People get hurt on these every year. Anything past looking, like testing voltage, swapping the switch, or adjusting the spring nuts, is where we'd tell our own family to put the screwdriver down and call a pro. The EPA's [private well owner resources](https://www.epa.gov/privatewells) say the same thing about leaving electrical work to licensed techs, and we'll co-sign that all day.
 
-Marcie out in Quincy followed steps 1 through 4 from her phone while talking to our dispatcher on a Saturday morning. She found the gauge stuck at 12 psi with no click. Because she'd already narrowed it down, our tech arrived with the right switch on the truck and had her water back in 40 minutes. Total bill: $240. Good troubleshooting on your end makes our visit faster and cheaper.
+Say you work through steps 1 through 4 and find the gauge stuck at 12 psi with no click. Because you've already narrowed it down, whoever comes out knows to bring the right switch. Good troubleshooting on your end makes the visit faster and cheaper.
 
 ## What Pressure Switch Repair Costs in the Wenatchee Valley
 
-Here's what you're realistically looking at, based on what we charge and what we see across North Central Washington.
+Here's what you're realistically looking at, across North Central Washington.
 
 | Repair | Parts | Typical Total (Installed) | Time |
 |---|---|---|---|
@@ -117,14 +117,14 @@ Compare any of this to a full pump replacement at $2,000 to $5,000 and the lesso
 
 ## When It's Not the Switch
 
-About a third of the "bad switch" calls we run turn out to be something else. Here's what masquerades as well pressure switch problems:
+Plenty of "bad switch" diagnoses turn out to be something else. Here's what masquerades as well pressure switch problems:
 
 - **Waterlogged pressure tank.** The most common impostor. The tank loses its air cushion, pressure swings wildly, and the switch chatters trying to keep up.
 - **Failing well pump.** A worn pump builds pressure slowly or not at all, so the switch stays closed and the pump "runs constantly." The switch is fine. The pump isn't.
 - **Leak between the well and house.** A buried line leak bleeds pressure, forcing constant cycling. Look for soggy spots or unusually green grass between the wellhead and the house, even in August.
 - **Dropping water table.** In dry years, some wells around here pull down hard by late summer. If your problems show up only during irrigation season, the aquifer may be the story, not the switch. The Washington Department of Ecology tracks groundwater conditions statewide, and their [well construction and licensing resources](https://ecology.wa.gov/water-shorelines/water-supply/wells) are worth a bookmark for any well owner.
 
-Tom, up the Entiat Valley north of Wenatchee, replaced his pressure switch twice in one winter before calling us. Both switches were fine. His pump house had a gap under the door, the sensing tube was freezing solid overnight, and each "dead" switch thawed and worked perfectly by the time he tested it at noon. We sealed and insulated the pump house for $180 and the problem never came back. If your switch only fails on cold mornings, read our piece on [frozen well pipes](/blog/frozen-well-pipes/) before you buy another part.
+A common pattern: someone replaces a pressure switch twice in one winter and both switches were fine. The pump house has a gap under the door, the sensing tube freezes solid overnight, and each "dead" switch thaws and works perfectly by noon. Sealing and insulating the pump house fixes it. If your switch only fails on cold mornings, read our piece on [frozen well pipes](/blog/frozen-well-pipes/) before you buy another part.
 
 Not sure which problem you've got? That's exactly what a diagnostic visit is for. [Schedule a free estimate](/#contact) and we'll test the switch, tank, and pump in one trip.
 

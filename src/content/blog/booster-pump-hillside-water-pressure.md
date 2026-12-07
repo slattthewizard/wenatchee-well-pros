@@ -45,7 +45,7 @@ The direction matters as much as the distance. If your well is uphill from your 
 
 ## Signs You Need a Booster Pump on a Hillside or Benchland Property
 
-A few patterns show up over and over on hillside and benchland service calls across the valley.
+A few patterns show up over and over on hillside and benchland properties across the valley.
 
 Pressure is fine at the lowest tap in the house but weak or nonexistent at the highest fixture, especially a second story bathroom or an upstairs shower. Irrigation zones at the top of a slope barely pop up sprinkler heads while zones lower on the same property run strong. Drip emitters at the high end of an orchard block deliver a trickle while the low end of the same block gets a steady flow off the identical system. Pressure that was acceptable at move-in has gotten worse as the pump ages, because an aging pump has less reserve capacity to fight elevation loss on top of everything else.
 
@@ -62,7 +62,7 @@ Booster systems range quite a bit depending on how much elevation you're fightin
 | Second pressure tank located partway up the slope | Stores pressurized water closer to the point of use | $600 to $1,800 for the tank, plus line work | Long uphill runs where a booster alone isn't enough |
 | Constant pressure (variable speed) system at the well | Matches pump output to demand across the whole property | $2,000 to $5,500 | Combined issues: elevation, irrigation, and an aging pump all at once |
 
-Ray and Donna bought a place up on the Wenatchee Heights bench two years ago, about 140 feet above where their well sits near the bottom of their lot. Pressure at the kitchen sink was fine. Their second floor shower was a joke, and their two upper rows of Honeycrisp trees never got proper coverage off the drip system. A booster pump with its own small tank, installed between the wellhead and the house, ran them $2,100 and solved both problems the same week.
+Picture a place on a bench about 140 feet above where its well sits near the bottom of the lot. Pressure at the kitchen sink is fine. The second floor shower is a joke, and the two upper rows of orchard trees never get proper coverage off the drip system. A booster pump with its own small tank, installed between the wellhead and the house, is the kind of fix that can address both problems at once.
 
 If your situation is more than one weak fixture, [call us at (509) 300-5151](tel:+15093005151) and we'll measure your actual elevation change with a level and a laser, not a guess, before we recommend anything.
 
@@ -76,7 +76,7 @@ A bigger or replacement well pump helps when the pump itself can't produce enoug
 
 A constant pressure system, which we cover in depth in our guide to [constant pressure well systems](/blog/constant-pressure-well-systems/), makes sense when you're dealing with elevation loss plus variable demand, like a house with irrigation, guests, and multiple bathrooms all pulling water at different times. It won't create pressure that isn't there, but it manages what you do have far more evenly than a standard tank cycle can on a steep property.
 
-Hank, who owns a hillside lot above Lake Chelan with a killer lake view and a brutal 180 foot elevation gain from his well, ended up needing two of these solutions together. His well and pump tested fine, but pressure at the house was under 15 psi on a hot day. We installed a booster pump with a dedicated small tank partway up his access road for $2,650, and paired it with a pressure switch adjustment at the source. He went from a weak dribble to a steady 55 psi at the house, and his irrigation zones finally reach the top terrace of his property.
+Say you own a hillside lot above Lake Chelan with a brutal 180 foot elevation gain from the well. The well and pump test fine, but pressure at the house is under 15 psi on a hot day. That is a case where two of these solutions often work together: a booster pump with a dedicated small tank partway up the access road, paired with a pressure switch adjustment at the source.
 
 ## Why Benchland and Orchard Properties Feel This the Most
 
@@ -84,7 +84,7 @@ This isn't an abstract physics problem here. It's daily life for a big chunk of 
 
 Orchard operations feel this doubly hard, because a drip or micro-sprinkler system depends on even pressure across every emitter to water the whole block uniformly. Our guide on [orchard well water demand](/blog/orchard-well-water-demand/) goes into how much flow a working orchard needs, but flow alone doesn't matter if the top of the block is 100 vertical feet above the pump station and simply isn't getting its share of the pressure that flow requires.
 
-Groundwater conditions add another layer some summers. The USGS has solid plain-language background on how water tables shift with [groundwater decline and depletion](https://www.usgs.gov/special-topics/water-science-school/science/groundwater-decline-and-depletion) during dry years, and a well that's already working harder to keep up in August has even less reserve to fight elevation loss on top of seasonal demand. That combination is exactly why hillside and benchland properties tend to call us more often in July and August than any other months.
+Groundwater conditions add another layer some summers. The USGS has solid plain-language background on how water tables shift with [groundwater decline and depletion](https://www.usgs.gov/special-topics/water-science-school/science/groundwater-decline-and-depletion) during dry years, and a well that's already working harder to keep up in August has even less reserve to fight elevation loss on top of seasonal demand. That combination is exactly why hillside and benchland properties tend to feel the problem most in July and August.
 
 ## When to Call a Well Professional
 
@@ -92,7 +92,7 @@ You can measure your own elevation change with a garden hose level trick or a la
 
 A booster pump that's undersized won't solve your problem. One that's oversized can starve your well pump, cause cavitation, or fight your existing pump in ways that shorten both their lives. Placement matters too. Put a booster too close to the wellhead and it can pull the well pump into a vacuum. Put it in an unheated shed on a bench above Leavenworth and it freezes the first hard winter.
 
-Any work involving wiring, check valves at the wellhead, or connecting a new pump into an existing system is a job for a licensed well contractor, not a weekend project. If your pressure problem comes with cloudy water, a tripping breaker, or a pump that won't shut off, stop troubleshooting on your own and call [our well pump repair team in Wenatchee](/well-pump-repair-wenatchee/). We're licensed and insured across Chelan, Douglas, and Grant counties, and estimates are free.
+Any work involving wiring, check valves at the wellhead, or connecting a new pump into an existing system is a job for a licensed well contractor, not a weekend project. If your pressure problem comes with cloudy water, a tripping breaker, or a pump that won't shut off, stop troubleshooting on your own and call [our well pump repair team in Wenatchee](/well-pump-repair-wenatchee/). Estimates are free.
 
 Elevation problems are also a good excuse to check your water quality if it's been a while. The Washington State Department of Health recommends private well owners [test their water at least once a year](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water), and if we're already out installing a booster or replacing a [pressure tank](/pressure-tank-replacement-wenatchee/), it's an easy add-on to the visit.
 

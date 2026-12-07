@@ -46,7 +46,7 @@ Do this before your last visit of the season, not on your way out the door with 
 5. **Consider shock chlorinating before you close up**, especially if you did any work on the well that season, pulled the pump, or replaced the cap. Disinfecting before a long closure gives you a clean baseline instead of finding out what grew in there over the winter.
 6. **Document what you did and when.** A simple note taped inside the pump house, breaker off, tank drained, date, saves the next person real guesswork.
 
-Skip step one and you're rolling the dice on the priciest single mistake we see on cabin properties. A cracked yard hydrant or a burst line behind an exterior wall doesn't show itself until spring, and by then it's flooded a crawl space or soaked into insulation for months.
+Skip step one and you're rolling the dice on the priciest single mistake on cabin properties. A cracked yard hydrant or a burst line behind an exterior wall doesn't show itself until spring, and by then it's flooded a crawl space or soaked into insulation for months.
 
 ## Starting Up a Seasonal Cabin Well in Spring: The Checklist
 
@@ -63,7 +63,7 @@ That order matters. Testing water before the pump and pressure system are confir
 
 ## What Skipping These Steps Actually Costs
 
-We've pulled enough pumps and repaired enough burst lines at cabin properties to know the pattern. The corners people cut are almost always the same, and so are the bills that follow.
+The corners people cut on cabin wells are almost always the same, and so are the bills that follow.
 
 | Skipped Step | What Often Happens | Typical Cost to Fix |
 |---|---|---|
@@ -73,9 +73,9 @@ We've pulled enough pumps and repaired enough burst lines at cabin properties to
 | Never exercised or inspected the pump before a long closure | Pump seizes, fails, or burns out on the first startup | $1,800 to $4,500, full replacement |
 | Skipped a professional check-in altogether | A developing problem gets caught after hours instead of during a planned visit | Emergency call premium of $150 to $300 on top of the repair |
 
-The Alvarez family's cabin near Plain is a case we still bring up. They closed for the season without draining an outdoor yard hydrant, figuring it was rated "frost-free" and would be fine on its own. A hairline crack from a prior season had gone unnoticed, and that first hard freeze split it the rest of the way. They didn't find the flooded crawl space until Memorial Day weekend, by which point insulation and subfloor needed replacing along with the hydrant itself. The repair and cleanup ran just over $2,400. Draining that one hydrant in October would have taken five minutes. Our guide on [frozen well pipes](/blog/frozen-well-pipes/) covers how to spot and thaw damage like this before it gets worse.
+Picture a cabin owner who closes for the season without draining an outdoor yard hydrant, figuring it's rated "frost-free" and will be fine on its own. A hairline crack from a prior season has gone unnoticed, and the first hard freeze splits it the rest of the way. The flooded crawl space isn't found until Memorial Day weekend, by which point insulation and subfloor need replacing along with the hydrant itself. The repair and cleanup could easily run $2,400. Draining that one hydrant in October would have taken five minutes. Our guide on [frozen well pipes](/blog/frozen-well-pipes/) covers how to spot and thaw damage like this before it gets worse.
 
-Not every expensive mistake is a burst pipe. A cabin owner on the west side of Lake Chelan reopened his place in June after it sat closed for nearly a year following a slow sale. Nobody had shocked the well going in or coming out. The toilet tank had telltale reddish slime, and a water test flagged both elevated iron and coliform bacteria. Between the retest, a professional shock chlorination, and a follow-up treatment, he was into it for around $650, plus a delayed opening while he waited on lab results. One shock treatment before closing the sale would have saved him the wait and most of the cost.
+Not every expensive mistake is a burst pipe. Say a cabin owner reopens a place in June after it sat closed for nearly a year following a slow sale. Nobody shocked the well going in or coming out. The toilet tank shows telltale reddish slime, and a water test flags both elevated iron and coliform bacteria. Between the retest, a professional shock chlorination, and a follow-up treatment, that could be around $650, plus a delayed opening while waiting on lab results. One shock treatment before closing would have saved the wait and most of the cost.
 
 ## Water Quality After a Season Closed: Testing and Chlorination
 
@@ -94,7 +94,7 @@ Most of the checklist above is manageable on your own. Draining hydrants, insula
 - **The wellhead looks damaged**, whether that's a cracked cap, a corroded seal, or evidence something got into the casing over the winter.
 - **The pump won't cycle normally on startup**, humming without building pressure, tripping the breaker, or short cycling. That's a sign of a real problem, not something to keep flipping the breaker on and hoping clears itself.
 - **Anything involves the wellhead's electrical connections.** Flipping the breaker is fine. Touching wiring or the pressure switch internals is not, since well circuits run on 240 volts.
-- **The property changed hands and you have no history on the well.** A first visit from a licensed tech before you rely on the water is worth the cost of a service call.
+- **The property changed hands and you have no history on the well.** A first visit from a well pump pro before you rely on the water is worth the cost of a service call.
 - **A water test comes back positive** and you're not confident running the shock chlorination process correctly on your own.
 
 If your cabin is near Leavenworth, Plain, Chelan, or anywhere else in North Central Washington and you want someone else to handle the shutdown or startup end to end, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) covers seasonal properties on the same schedule as full-time homes, and our [24/7 emergency well service](/emergency-well-service-wenatchee/) is there if something goes wrong on a weekend you're actually up at the cabin. [Request a free estimate](/#contact) before you close up this fall and we'll walk the whole system with you once, so you know exactly what shape it's in going into winter.

@@ -7,7 +7,7 @@ primaryKeyword: "well drilling cost washington"
 secondaryKeywords: "cost to drill a well in washington state, well drilling price per foot washington, new well cost wenatchee, how much does it cost to drill a well, residential well drilling cost"
 publishedDate: "2026-07-02"
 tag: "Cost Guide"
-subtitle: "A new residential well in Washington runs $15,000 to $40,000 in 2026, and we've watched deep basalt jobs out toward Quincy blow past $50,000."
+subtitle: "A new residential well in Washington runs $15,000 to $40,000 in 2026, and deep basalt jobs out toward Quincy can blow past $50,000."
 canonical: "https://wenatcheewellpros.com/blog/well-drilling-cost-washington/"
 faq:
   - question: "How much does it cost to drill a well per foot in Washington?"
@@ -19,15 +19,15 @@ faq:
   - question: "Is it cheaper to deepen an existing well or drill a new one?"
     answer: "Deepening can make sense when the casing is sound and the rig can re-enter the bore, often costing 40 to 60 percent of a new well. Older wells with damaged or undersized casing usually can't be deepened safely, so a new bore wins. Get the existing well inspected and the pump ruled out first, since a worn pump is the most common false alarm for a \"failing\" well."
 ---
-A new residential well in Washington runs $15,000 to $40,000 in 2026, and we've watched deep basalt jobs out toward Quincy blow past $50,000. That's not a typo, and it's not a contractor trying to scare you.
+A new residential well in Washington runs $15,000 to $40,000 in 2026, and deep basalt jobs out toward Quincy can blow past $50,000. That's not a typo, and it's not a contractor trying to scare you.
 
 If you just got a drilling quote and your stomach dropped, you're in good company. Well drilling cost in Washington has climbed about 30 percent since 2020, driven by fuel, steel casing prices, and a shortage of licensed drillers. The good news? Once you understand what you're actually paying for, you can make smart calls that shave thousands off the total.
 
-We're Wenatchee Well Pros. We don't drill wells ourselves, but we install and service the pumps, pressure tanks, and plumbing on hundreds of them across Chelan, Douglas, and Grant counties. We see the invoices. We know which line items are fair and which ones deserve a second look. This guide breaks down 2026 prices per foot, what makes North Central Washington wells more expensive than the wet side of the state, the permits you'll need, and when fixing your existing well beats drilling a new one.
+We're Wenatchee Well Pros. We don't drill wells ourselves, but we install and service the pumps, pressure tanks, and plumbing on them across Chelan, Douglas, and Grant counties. This guide breaks down 2026 prices per foot, what makes North Central Washington wells more expensive than the wet side of the state, the permits you'll need, and when fixing your existing well beats drilling a new one.
 
 ## Well Drilling Cost in Washington: 2026 Numbers
 
-Most Washington drillers price by the foot, then add separate charges for casing, the well seal, development, and mobilization. Here's what we're seeing on invoices in 2026.
+Most Washington drillers price by the foot, then add separate charges for casing, the well seal, development, and mobilization. Here's what to expect in 2026.
 
 | Item | Typical 2026 Cost | Notes |
 |---|---|---|
@@ -69,17 +69,17 @@ A drill rig weighs as much as a loaded dump truck. Steep orchard roads outside L
 
 State code requires steel casing through unstable formations and a minimum 18 feet of surface seal. If your well produces marginal flow, the driller may need to drill deeper or develop the well longer to get usable yield. A proper [well yield test](/blog/well-yield-test/) at completion tells you what the well can actually sustain, and your lender will likely want it documented anyway.
 
-## Real Jobs, Real Numbers From Our Service Area
+## How This Plays Out on the Ground
 
-Numbers in a table are one thing. Here's how it plays out on the ground.
+Numbers in a table are one thing. Here are three patterns that show how it can go.
 
-**Marv in East Wenatchee** bought two acres on the bench above Grant Road in 2025. Neighbor logs showed water around 380 feet. His driller hit a usable aquifer at 410 feet, mostly basalt. Drilling and casing came to $31,200. We installed a 1.5 HP submersible pump, 410 feet of drop pipe, and a pressure tank for $9,400. With trenching, electrical, and fees, Marv was all-in at $44,800.
+**A bench lot where the neighbor logs hold up.** Say you buy two acres on a bench above East Wenatchee. Neighbor logs show water around 380 feet, and the driller hits a usable aquifer at 410 feet, mostly basalt. Drilling and casing, then the pump system, trenching, electrical, and fees all stack on top, and the all-in total lands in the deep-basalt range from the table above.
 
-**Carla near Quincy** wasn't so lucky. Her first bore went 460 feet and came up nearly dry, producing under half a gallon a minute. She paid a negotiated dry-hole rate of about $14,000, then moved the rig 600 feet based on a hydrogeologist's advice. The second hole hit 12 gallons per minute at 340 feet. Total project: $58,000. A $1,200 site study before the first hole probably would have saved her $14,000.
+**A dry first hole.** Say your first bore near Quincy goes 460 feet and comes up nearly dry, producing under half a gallon a minute. You pay a negotiated dry-hole rate, then move the rig based on a hydrogeologist's advice, and the second hole produces a usable flow. Total project cost climbs well past a typical well. A site study before the first hole could have saved the dry-hole bill.
 
-**Pete up the Chumstick outside Leavenworth** almost drilled when his 28-year-old well "quit." Turned out the well was fine. His pump was shot, which is no surprise at that age, since most [well pumps last 10 to 15 years](/blog/how-long-do-well-pumps-last/). We replaced the pump and pressure tank for $6,800 and saved him a $30,000 drilling project he didn't need.
+**A well that "quit" but didn't.** Say a 28-year-old well outside Leavenworth stops delivering and you start pricing a new drill. Often the well is fine and the pump is shot, which is no surprise at that age, since most [well pumps last 10 to 15 years](/blog/how-long-do-well-pumps-last/). Replacing the pump and pressure tank costs a fraction of a new drilling project.
 
-Pete's story is the one we see most. If your water stopped or slowed, get the existing system diagnosed before you call a driller. [Request a free estimate](/#contact) and we'll tell you straight whether the well or the equipment is the problem.
+That last pattern is a common one. If your water stopped or slowed, get the existing system diagnosed before you call a driller. [Request a free estimate](/#contact) and we'll tell you straight whether the well or the equipment is the problem.
 
 ## Don't Forget the Pump System: The Other $5,000 to $12,000
 
@@ -89,7 +89,7 @@ A complete water system on a new well includes the submersible pump sized to you
 
 Budget $4,500 to $7,500 for a typical 200-foot setup, and $8,000 to $12,000 for deep wells over 400 feet where heavier pumps, more wire, and more pipe drive the price. Constant-pressure systems add $1,500 to $3,000 but are worth a look on deep wells and homes with irrigation.
 
-This is the part we do every week. See our [well pump replacement service](/well-pump-replacement-wenatchee/) for what an installed system includes, and our [pressure tank replacement page](/pressure-tank-replacement-wenatchee/) if your tank is the weak link.
+This is the part we handle. See our [well pump replacement service](/well-pump-replacement-wenatchee/) for what an installed system includes, and our [pressure tank replacement page](/pressure-tank-replacement-wenatchee/) if your tank is the weak link.
 
 ## Permits, Water Rights, and Washington's Rules
 
@@ -109,7 +109,7 @@ You can't change the geology under your land, but you can control plenty.
 
 **Get three bids with per-foot pricing in writing.** Make every bid break out drilling, casing, seal, development, and mobilization separately so you're comparing apples to apples.
 
-**Ask about the dry-hole rate before signing.** Carla's $14,000 lesson, in one sentence.
+**Ask about the dry-hole rate before signing.** A dry first hole is the costly lesson, in one sentence.
 
 **Drill in the off season.** Some drillers discount late fall and winter work when the schedule thins out. Around here that can mean 5 to 10 percent.
 
@@ -117,7 +117,7 @@ You can't change the geology under your land, but you can control plenty.
 
 **Coordinate the pump install with the driller's schedule.** When we know the completion date, depth, and yield ahead of time, we can have the right pump on the truck the day the rig leaves. You get water days sooner and avoid return-trip charges.
 
-Want a second set of eyes on a drilling bid, or a firm quote on the pump system side? [Call (509) 300-5151](tel:+15093005151). We've read hundreds of these invoices and we'll tell you what's normal for your area.
+Want a second set of eyes on a drilling bid, or a firm quote on the pump system side? [Call (509) 300-5151](tel:+15093005151). We'll tell you what's normal for your area.
 
 ## The Bottom Line
 

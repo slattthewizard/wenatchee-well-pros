@@ -7,7 +7,7 @@ primaryKeyword: "fluoride in well water"
 secondaryKeywords: "fluoride in well water levels, fluoride well water testing, how to remove fluoride from well water, natural fluoride in groundwater, dental fluorosis well water"
 publishedDate: "2026-07-18"
 tag: "Well Care"
-subtitle: "A dentist in East Wenatchee once told a family their six-year-old had chalky white streaks on her front teeth, and the well in their backyard was the reason."
+subtitle: "A dentist notices chalky white streaks on a six-year-old's front teeth, and the well in the family's backyard turns out to be the reason."
 canonical: "https://wenatcheewellpros.com/blog/fluoride-in-well-water/"
 faq:
   - question: "What is a safe level of fluoride in well water?"
@@ -19,14 +19,13 @@ faq:
   - question: "Is fluoride in well water linked to arsenic too?"
     answer: "Both fluoride and arsenic can leach from the same basalt rock formations common under North Central Washington, so wells with elevated fluoride sometimes test high for arsenic as well. They're not guaranteed to travel together, but it's common enough that we recommend testing for both whenever you're checking one. A combined panel from a certified lab typically costs less than testing separately."
 ---
-A dentist in East Wenatchee once told a family their six-year-old had chalky white streaks on her front teeth, and the well in their backyard was the reason. No city water treatment plant, no fluoridation program, just groundwater pulling fluoride straight out of the basalt it moves through.
+Picture a dentist telling a family their six-year-old has chalky white streaks on her front teeth, and the well in their backyard is the reason. No city water treatment plant, no fluoridation program, just groundwater pulling fluoride straight out of the basalt it moves through.
 
 That surprises a lot of people. Fluoride in well water isn't something anyone adds on purpose out here. It shows up naturally, and the amount varies wildly from one well to the next, sometimes even between two wells on the same street. Some wells in Chelan, Douglas, and Grant counties have almost none. Others sit high enough to cause real problems.
 
 The good news is that fluoride is easy to test for and manageable once you know your number. This guide covers where it comes from, what levels actually mean for your family's health, and what it costs to fix if your well runs high.
 
-If you already suspect your water's an issue and just want a straight answer, [call us at (509) 300-5151](tel:+15093005151) or [request a free estimate here](/#contact). We test wells across North Central Washington every week and can usually get you answers within days.
-
+If you already suspect your water's an issue and just want a straight answer, [call us at (509) 300-5151](tel:+15093005151) or [request a free estimate here](/#contact).
 ## Why Fluoride Shows Up in Wenatchee-Area Well Water
 
 Fluoride is a naturally occurring mineral. It leaches out of certain rock formations as groundwater moves through them over years or decades. The Columbia River Basalt Group, the layered volcanic rock that underlies much of North Central Washington, is exactly the kind of formation known to release fluoride into the aquifers below it.
@@ -53,11 +52,11 @@ The secondary standard, which is a guideline rather than a hard rule, is 2.0 mg/
 
 For adults, low to moderate fluoride exposure isn't something to lose sleep over. The people who need to pay closest attention are households with young kids, especially if formula is being mixed with well water, since infants get a concentrated, repeated dose during exactly the window when their teeth are developing.
 
-## Two Local Wells, Two Fluoride Surprises
+## Two Ways a Fluoride Surprise Plays Out
 
-Renee and her husband bought a place outside Cashmere in 2023 with two young kids. Their home inspection covered flow rate but skipped water quality testing entirely. Eighteen months later, their pediatric dentist flagged mild white mottling on their four-year-old's front teeth at a routine checkup and asked point-blank if they were on well water. A full panel came back at 2.6 mg/L fluoride, over the secondary standard. They installed an under-sink reverse osmosis system for $650 and now run all drinking and cooking water through it. The mottling on the baby teeth won't reverse, but it stopped there.
+Say a family with two young kids buys a place with a well. The home inspection covers flow rate but skips water quality testing entirely. Eighteen months later, a pediatric dentist flags mild white mottling on a four-year-old's front teeth and asks point-blank if they're on well water. A full panel comes back at 2.6 mg/L fluoride, over the secondary standard. An under-sink reverse osmosis system for $650 handles all drinking and cooking water from then on. The mottling on the baby teeth won't reverse, but it stops there.
 
-Up in Leavenworth, Dale had been on the same well for over a decade with no issues he knew of. When his daughter got pregnant and moved back home for the last few months before her due date, the family decided to test everything in the house, fluoride included. It came back at 3.8 mg/L, close to the enforceable federal limit. Dale put in a whole-house reverse osmosis system for $4,100, partly because he wanted every tap covered with a grandbaby on the way, not just the kitchen sink. He says he wishes he'd tested a decade sooner, since the fluoride level had almost certainly been there the whole time.
+Or say a family has been on the same well for over a decade with no issues they know of. When a daughter who is pregnant moves back home, they decide to test everything in the house, fluoride included. It comes back at 3.8 mg/L, close to the enforceable federal limit. A whole-house reverse osmosis system for $4,100 covers every tap, not just the kitchen sink. The fluoride level had almost certainly been there the whole time, which is the argument for testing sooner.
 
 Neither family had any symptom they could see or taste before testing. That's the pattern with fluoride. It doesn't announce itself.
 
@@ -79,7 +78,7 @@ Professional water testing service, including sample collection and a plain-Engl
 
 This is where a lot of homeowners get tripped up, because the most common home water treatment devices don't touch fluoride at all. A standard carbon filter, including the pitcher filters everyone keeps in the fridge, will not remove it. Neither will a conventional water softener, since softeners are built to swap out calcium and magnesium, not fluoride ions.
 
-Here's what actually works, with real installed costs from jobs we've done around Wenatchee:
+Here's what actually works, with typical installed costs around Wenatchee:
 
 | Treatment Option | Removes Fluoride? | Typical Installed Cost | Best For |
 |---|---|---|---|
@@ -106,11 +105,11 @@ A few practical habits make a real difference:
 
 **Keep your results on file and share them with your dentist.** Dentists base fluoride supplement recommendations for kids partly on water source. A well owner who shows up with an actual lab result gets better guidance than one who just says "we're on a well."
 
-**Check in on treatment equipment during other well work.** If you're already having your pump serviced or a pressure tank swapped out, it's a good time to have a tech look at your treatment system too. We handle both through our [well pump repair services](/well-pump-repair-wenatchee/) and [pressure tank replacement](/pressure-tank-replacement-wenatchee/) work, and we're happy to check treatment equipment while we're already on site.
+**Check in on treatment equipment during other well work.** If you're already having your pump serviced or a pressure tank swapped out, it's a good time to have a tech look at your treatment system too. Our [well pump repair services](/well-pump-repair-wenatchee/) and [pressure tank replacement](/pressure-tank-replacement-wenatchee/) pages cover both.
 
 **Don't ignore a high wellhead or casing problem.** A cracked cap or damaged casing is an electrical and structural issue, not a DIY fix. That's down-hole and wellhead work that needs a licensed pro, separate from anything you can do about fluoride itself.
 
-If your test comes back high, or you just want to know where your well stands before it becomes a dental office surprise, [call (509) 300-5151](tel:+15093005151) any time. Estimates are free, and we're licensed and insured across Chelan, Douglas, and Grant counties.
+If your test comes back high, or you just want to know where your well stands before it becomes a dental office surprise, [call (509) 300-5151](tel:+15093005151) any time. Estimates are free across Chelan, Douglas, and Grant counties.
 
 ## Frequently Asked Questions
 

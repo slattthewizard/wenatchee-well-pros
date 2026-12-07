@@ -57,9 +57,9 @@ Casing damage hides underground, but it leaves fingerprints in your water and yo
 
 Two or more of these together? Get a camera inspection before the problem gets expensive. [Request a free estimate](/#contact) and we'll scope the well and show you the footage.
 
-### Teresa's well near Quincy
+### What waiting on grit can cost
 
-Teresa runs a small horse property south of Quincy on a well drilled in 1979. She noticed grit in the stock tanks in March, figured it was just spring runoff, and let it ride. By June her 8-year-old pump seized, full of sand. The camera found a rusted-through section at 41 feet. Total bill: $2,400 for a casing liner plus $3,100 for a new pump. If she'd called in March, the pump would likely have survived, and she'd have saved three grand.
+Say you notice grit in the stock tanks in March, figure it's just spring runoff, and let it ride. By June an 8-year-old pump seizes, full of sand. A camera finds a rusted-through section at 41 feet. Total bill: $2,400 for a casing liner plus $3,100 for a new pump. Act in March, and the pump would likely have survived, saving three grand.
 
 ## Well Casing Repair Options Compared
 
@@ -98,9 +98,9 @@ A few things move the needle on price. Depth matters most, since a liner for a 3
 
 One more cost angle: doing nothing. A breached casing quietly destroys pumps, pressure tanks, and fixtures while exposing your family to untreated surface water. The repair bill only grows.
 
-### The Hendersons in East Wenatchee
+### Why a camera inspection before closing pays off
 
-The Hendersons bought a 1968 home off Grant Road with a well that "worked fine" at closing. No camera inspection during the sale. Fourteen months later, recurring coliform hits and brown water after every irrigation season. The camera showed perforated casing from 25 to 60 feet. A full liner ran them $5,800. A $450 camera inspection before closing would have put that cost on the seller's side of the table. If you're buying rural property, read our piece on [well inspections when buying a home](/blog/well-inspection-buying-home/) first.
+Say you buy an older home with a well that "worked fine" at closing, and there's no camera inspection during the sale. Fourteen months later come recurring coliform hits and brown water after every irrigation season. The camera shows perforated casing from 25 to 60 feet, and a full liner runs $5,800. A $450 camera inspection before closing would have put that cost on the seller's side of the table. If you're buying rural property, read our piece on [well inspections when buying a home](/blog/well-inspection-buying-home/) first.
 
 ## Repair or Replace: When a Liner Isn't Enough
 
@@ -110,7 +110,7 @@ Most casing problems are repairable. But sometimes we tell homeowners straight u
 
 **Replacement makes more sense when** the casing is corroded along most of its length, the well yield has dropped below what your household needs, the well is too shallow or too close to contamination sources to ever meet code, or the bore itself is collapsing below the casing.
 
-Age is a factor but not the deciding one. We've lined 50-year-old wells that should run another 25 years, and we've condemned 30-year-old wells with thin-wall casing that looked like Swiss cheese on camera.
+Age is a factor but not the deciding one. A 50-year-old well with sound casing can run another 25 years, while a 30-year-old well with thin-wall casing can look like Swiss cheese on camera.
 
 There's also a middle path. If your well is marginal and your pump is old anyway, sometimes the smart move is a liner plus a new properly sized pump, refreshing the whole system for a third of the cost of drilling. Our guide to [upgrading an old well system](/blog/upgrading-old-well-system/) walks through that decision.
 
@@ -126,9 +126,9 @@ Put a real cap on it. A cracked or loose well cap lets insects, mice, and surfac
 
 And get a camera down the well every 10 years or whenever the pump comes out for service anyway. The rig is already set up, so the marginal cost is small, and the footage gives you a baseline to compare against later.
 
-### Marv's near miss in Cashmere
+### A near miss worth planning for
 
-Marv in Cashmere had us out last fall to replace a 16-year-old pump, nothing more. Since the pump was coming up anyway, he okayed a $300 camera run. We found a rust perforation starting at 33 feet, small enough that no symptoms had shown up yet. A point patch cost him $1,100 on the spot. Six months later his neighbor, same vintage well, same soil, ignored the grit in his water and ended up with a $6,200 liner and pump job. Timing is everything with casing damage.
+Say a 16-year-old pump is being replaced, nothing more. Since the pump is coming up anyway, you okay a $300 camera run. It turns up a rust perforation starting at 33 feet, small enough that no symptoms have shown up yet. A point patch costs $1,100 on the spot. A neighbor with a same-vintage well in the same soil who ignores the grit in the water can end up with a $6,200 liner and pump job. Timing is everything with casing damage.
 
 ## Frequently Asked Questions
 

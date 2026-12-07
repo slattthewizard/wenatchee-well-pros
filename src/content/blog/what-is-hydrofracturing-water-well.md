@@ -2,7 +2,7 @@
 title: "What Is Hydrofracturing a Water Well?"
 navTitle: "What Is Hydrofracturing a"
 metaTitle: "What Is Hydrofracturing a Water Well? How Well Fracking Works"
-metaDescription: "Hydrofracturing uses high pressure water to reopen fractures around a well bore and restore yield. What the process involves, how it differs from oil and gas fracking, and where it works."
+metaDescription: "Hydrofracturing reopens fractures around a well bore with high-pressure water to restore yield. How it works, how it differs from fracking, where it works."
 primaryKeyword: "hydrofracturing"
 secondaryKeywords: "hydrofracture, what is fracturing a well, hydrofracking for water wells, well fracking, fracking for water, water well fracking, hydrofracking definition"
 publishedDate: "2026-08-25"

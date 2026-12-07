@@ -2,7 +2,7 @@
 title: "How to Dig a Well in Washington: The Drilling Process Start to Finish"
 navTitle: "How to Dig a Well in"
 metaTitle: "How to Dig a Well in Washington: Process, Permits, Cost"
-metaDescription: "Thinking about digging a well? What actually happens on a drilling job in Washington, how the site gets chosen, what the permits require, and what it costs near Wenatchee."
+metaDescription: "Thinking about digging a well? What happens on a Washington drilling job, how the site is chosen, what permits require, and costs near Wenatchee."
 primaryKeyword: "how to dig a well"
 secondaryKeywords: "how do you dig a well, how do you know where to dig a well, digging a well, water well drilling process, can i dig my own well in washington, new well cost washington"
 publishedDate: "2026-08-25"

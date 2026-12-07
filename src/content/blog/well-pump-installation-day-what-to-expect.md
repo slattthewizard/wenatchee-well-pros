@@ -39,7 +39,7 @@ The truck usually rolls up between 8 and 9 in the morning. First thing the crew 
 
 Power gets shut off at the breaker before anyone touches the well cap. That's not optional. Well circuits run on 240 volts, and a tech isn't opening a live wellhead for any reason. With power confirmed off, the pressure tank gets drained and the cap comes off, exposing the pitless adapter and the top of the drop pipe.
 
-Dana, who owns a small place outside Cashmere, watched her crew do all of this in about twenty minutes flat before they'd even started pulling pipe. "I thought they'd just yank it," she said. "They spent more time making sure the power was dead than I expected." That caution is normal, and it's a good sign, not a delay.
+Homeowners are often surprised by how much time goes into making sure the power is dead before anyone starts pulling pipe. That caution is normal, and it's a good sign, not a delay.
 
 ## Pulling the Old Pump: What Comes Up From Down Below
 
@@ -47,7 +47,7 @@ This is the part homeowners find most interesting, and often the most telling. T
 
 What comes up tells the story of what killed the pump. Scarred impellers usually mean sand or grit ground the pump down early, common in Columbia Valley wells. A pump caked in orange slime points to iron bacteria rather than simple wear. A pump that looks fine but just stopped running often means the failure was electrical, in the wiring or control box, not the pump itself.
 
-Marisol, whose well sits at 380 feet outside Quincy, had a pump pulled last spring that looked almost new on the outside. The motor had burned out from a failing check valve that let water fall back down the pipe every time the pump shut off, forcing it to restart against a full column of water hundreds of times a day. That extra strain is exactly the kind of thing a good crew catches on the way up, not after the new pump fails the same way.
+Say a pump comes up from a 380-foot well and looks almost new on the outside. The motor has burned out from a failing check valve that let water fall back down the pipe every time the pump shut off, forcing it to restart against a full column of water hundreds of times a day. That extra strain is exactly the kind of thing a good crew catches on the way up, not after the new pump fails the same way.
 
 For most 100 to 250 foot wells, pulling the old pump takes 30 to 60 minutes. Deeper wells, or a pump that's stuck or corroded to the pipe, can stretch that closer to 90 minutes.
 
@@ -57,7 +57,7 @@ Once the old pump is up, the crew doesn't just uncoil new wire and drop a new pu
 
 The wire gets checked splice by splice for corrosion, cracked insulation, or water intrusion, especially at any point where it was spliced rather than run as one continuous length. Drop pipe gets checked for pitting, thread wear, and whether it's galvanized steel (older, heavier, more prone to corrosion) or poly pipe (lighter, more common in newer installs).
 
-Frank, out on a benchland property above Chelan, figured his crew would just swap the pump and be done. Instead they found a wire splice from the original 1990s installation, the insulation gone brittle and starting to crack. Replacing that splice added about $180 to his bill that day. Skipping it would have meant pulling a brand-new pump again within a year or two when that splice finally failed underwater.
+A homeowner might figure the crew will just swap the pump and be done. Instead the crew finds a wire splice from an original 1990s installation, the insulation gone brittle and starting to crack. Replacing that splice might add about $180 to the bill that day. Skipping it could mean pulling a brand-new pump again within a year or two when that splice finally fails underwater.
 
 This is also when a check valve gets inspected or replaced if it's original to the well, since a bad check valve is one of the more common reasons a "new" pump seems to struggle from day one.
 
@@ -69,7 +69,7 @@ Depth matters more than most homeowners realize. Set a pump too high and it can 
 
 The pitless adapter is the fitting that connects the underground pipe to the horizontal line running to your house, and it's what lets the whole assembly seat properly without a pit or vault at the wellhead. A misaligned pitless connection is one of the more common causes of a leak that shows up weeks later, so this step gets checked carefully before the cap goes back on.
 
-On a sandy well, like several we service around Quincy and the lower valley, this is also when a sand shroud gets added if the old pump's impellers showed heavy wear. It's a small part, usually $100 to $250, that can add years to a new pump's life on a well that runs gritty.
+On a sandy well, as around Quincy and the lower valley, this is also when a sand shroud gets added if the old pump's impellers showed heavy wear. It's a small part, usually $100 to $250, that can add years to a new pump's life on a well that runs gritty.
 
 ## Chlorination and Startup: How Your Water Gets Restored
 
@@ -109,7 +109,7 @@ For homeowners weighing whether their current pump is close to needing this whol
 
 The Washington State Department of Health publishes guidance on disinfecting private wells after any work that opens the casing, worth a look if you want the state's own standard for the chlorination step: [doh.wa.gov](https://doh.wa.gov/community-and-environment/drinking-water). The EPA's private well owner guidance also recommends testing water after any pump service, which pairs well with the shock treatment your crew already performs: [epa.gov](https://www.epa.gov/privatewells).
 
-If you've got a pump on its way out, or you're just trying to plan around installation day before it turns into an emergency, our [well pump replacement team in Wenatchee](/well-pump-replacement-wenatchee/) handles this process weekly across Chelan, Douglas, and Grant counties. Many of these same jobs also turn up a tired pressure tank, and our [pressure tank replacement service](/pressure-tank-replacement-wenatchee/) can bundle that in the same visit instead of a second trip. [Request a free estimate](/#contact) or call [(509) 300-5151](tel:+15093005151) and we'll tell you honestly what your installation day will look like.
+If you've got a pump on its way out, or you're just trying to plan around installation day before it turns into an emergency, our [well pump replacement team in Wenatchee](/well-pump-replacement-wenatchee/) handles this process across Chelan, Douglas, and Grant counties. Many of these same jobs also turn up a tired pressure tank, and our [pressure tank replacement service](/pressure-tank-replacement-wenatchee/) can bundle that in the same visit instead of a second trip. [Request a free estimate](/#contact) or call [(509) 300-5151](tel:+15093005151) and we'll tell you honestly what your installation day will look like.
 
 ## Frequently Asked Questions
 

@@ -2,7 +2,7 @@
 title: "Power Outage Well Water Backup Plan: What Actually Keeps the Taps Running"
 navTitle: "Power Outage Well Water Backup"
 metaTitle: "Power Outage Well Water Backup Plan for Wenatchee Homes"
-metaDescription: "When the power goes out, so does your well pump. See the pressure tank drawdown reality, how much stored water you need, and generator vs battery backup options. Wenatchee Well Pros, (509) 300-5151."
+metaDescription: "No power means no well pump. Pressure tank drawdown, how much stored water you need, and generator vs. battery backup options. (509) 300-5151."
 primaryKeyword: "power outage well water backup plan"
 secondaryKeywords: "well water during power outage, backup water supply for well, pressure tank without power, generator vs battery backup well pump, emergency water plan for well owners"
 publishedDate: "2026-08-04"
@@ -39,7 +39,7 @@ Most homeowners assume their pressure tank holds more water than it does. A pres
 
 A standard 20-gallon pressure tank has maybe 5 to 6 gallons of real drawdown. A larger 44-gallon tank might give you 12 to 14 gallons. Run a shower at 2.5 gallons a minute, flush a toilet, and start a load of laundry, and a 20-gallon tank's drawdown can vanish in under five minutes once the power's out.
 
-Curtis, who farms a few acres outside Moses Lake, found this out during a windstorm outage last winter. His family kept the taps running like normal, two showers and a dishwasher load, assuming the tank would carry them until power came back. Water quit in under ten minutes. He called us afterward, and we upgraded him to a larger 44-gallon tank for $1,050 along with 30 gallons of stored water in food-grade containers.
+Here's how people find this out. A windstorm takes the power out, and the family keeps the taps running like normal, two showers and a dishwasher load, assuming the tank will carry them until power comes back. Water quits in under ten minutes. The fix afterward is usually a larger 44-gallon tank, around $1,050, along with 30 gallons of stored water in food-grade containers.
 
 Knowing your tank's drawdown changes how you use water during an outage. Once the power's out, treat every gallon like it's the last one until you know your generator or stored water is covering you. Skip laundry and long showers, and check that your [pressure tank](/blog/pressure-tank-waterlogged/) isn't already waterlogged and shortchanging you before an outage ever hits.
 
@@ -47,9 +47,9 @@ Knowing your tank's drawdown changes how you use water during an outage. Once th
 
 The Washington State Department of Health recommends storing at least one gallon of drinking water per person per day, with a minimum three-day supply for any household ([doh.wa.gov](https://doh.wa.gov/community-and-environment/drinking-water)). On a well, we'd push that further. A three-day supply covers drinking and basic hygiene, not flushing toilets or running a dishwasher, so plan on more if you want any normalcy.
 
-A family of four covers the DOH minimum with just 12 gallons, but that's bare survival math. We tell customers to keep 20 to 30 gallons on hand in food-grade containers, rotated every six months, plus extra per pet or head of livestock. Setting that up runs $50 to $150, one of the cheapest parts of any power outage well water backup plan.
+A family of four covers the DOH minimum with just 12 gallons, but that's bare survival math. A better target is 20 to 30 gallons on hand in food-grade containers, rotated every six months, plus extra per pet or head of livestock. Setting that up runs $50 to $150, one of the cheapest parts of any power outage well water backup plan.
 
-The Osei family, who live outside Leavenworth, went through an outage in 2025 that stretched almost 30 hours after a wildfire took out a nearby transmission line. They had no stored water and no generator. For two days they drove twenty minutes each way to shower at a relative's house in Cashmere and hauled drinking water back in jugs. Afterward they spent about $180 on stackable water containers and a simple rotation system, cheap insurance against the next multi-day outage.
+Picture an outage that stretches almost 30 hours after a wildfire takes out a nearby transmission line, with no stored water and no generator in the house. For two days the family drives twenty minutes each way to shower at a relative's place and hauls drinking water back in jugs. Spending about $180 on stackable water containers and a simple rotation system beforehand is cheap insurance against that.
 
 Stored water in containers is an emergency reserve, meant to bridge you through the outage itself. That's different from a cistern water storage system, which is a permanent fix for a well that can't produce water fast enough even with the power on. If your well tests weak on yield rather than just losing power occasionally, our guide to [cistern water storage systems](/blog/cistern-water-storage-systems/) covers that separate problem in detail. Some rural properties end up with both, a cistern for daily low-yield struggles and a stored water reserve for outages on top of that.
 
@@ -61,11 +61,11 @@ Stored water and tank awareness buy you hours to a couple of days. For outages t
 
 We cover the full generator sizing math, wattage charts, and safe hookup rules in our [generator for well pump guide](/blog/generator-for-well-pump/). This section is about choosing a category, not sizing one, so if you already know you want a generator, that guide has the numbers.
 
-A portable generator with a 240-volt outlet, paired with a transfer switch or interlock kit from a licensed electrician, is the most common setup we install across Chelan, Douglas, and Grant counties. Expect $700 to $1,500 for the generator and another $300 to $1,000 for the switch or interlock.
+A portable generator with a 240-volt outlet, paired with a transfer switch or interlock kit from a licensed electrician, is the most common setup across Chelan, Douglas, and Grant counties. Expect $700 to $1,500 for the generator and another $300 to $1,000 for the switch or interlock.
 
 A battery backup system works differently. A bank of deep-cycle batteries feeds a dedicated backup pump or an inverter wired into your pump circuit through a control panel. There's no noise, no fuel to store, and nothing to start outside in a storm. The tradeoff is runtime: typically several hours up to about a day depending on battery bank size, then it needs the grid or a generator to recharge.
 
-Denise, who lives in East Wenatchee, wanted backup power for her half-horsepower pump but didn't want a generator running outside her bedroom window at 2 a.m. She installed a battery backup system for $2,400 in early 2026. During a 14-hour ice storm outage that February, the system carried her pump through six or seven normal cycles without a hitch, and she says she didn't realize the power was back until her clock radio started blinking.
+Say you want backup power for a half-horsepower pump but don't want a generator running outside the bedroom window at 2 a.m. A battery backup system, around $2,400 installed, can carry the pump through six or seven normal cycles during a 14-hour ice storm outage without any noise or fuel to manage.
 
 Here's how the main options stack up:
 
@@ -82,7 +82,7 @@ Not sure which combination fits your property? [Get a free backup power assessme
 
 ## Building Your Power Outage Well Water Backup Plan, Step by Step
 
-Putting an actual plan together doesn't take long. Here's the order we walk customers through:
+Putting an actual plan together doesn't take long. Here's the order to work through:
 
 1. Find your pressure tank's real drawdown, so you know how many minutes you actually have.
 2. Store 20 to 30 gallons of water, rotated twice a year, sized up for pets, livestock, or a larger household.

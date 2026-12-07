@@ -19,7 +19,7 @@ faq:
   - question: "How much does it cost to fix tannins in well water?"
     answer: "Light tannin staining can often be handled with a $500 to $1,200 activated carbon filter. Moderate to heavy tannins typically need a dedicated anion-exchange system, which runs $1,800 to $3,000 installed, sometimes more if hardness or acidity needs correcting at the same time. Start with a $150 to $400 lab test so you buy the right system the first time instead of guessing."
 ---
-Fill a glass from your kitchen tap and it looks like you brewed a weak cup of tea instead of poured water. No rust smell, no metallic taste, just a yellow-brown tint that won't go away no matter how long you run the faucet. That's usually tannins in well water, and it's one of the most common calls we get from folks living near creeks, orchards, and wooded lots around Wenatchee.
+Fill a glass from your kitchen tap and it looks like you brewed a weak cup of tea instead of poured water. No rust smell, no metallic taste, just a yellow-brown tint that won't go away no matter how long you run the faucet. That's usually tannins in well water, and it's one of the most common complaints from folks living near creeks, orchards, and wooded lots around Wenatchee.
 
 Tannins are not dangerous the way bacteria or nitrates can be, but they're stubborn, they stain, and they're often a sign that your well is drawing water from closer to the surface than you'd like. In this guide we'll cover where tannins come from, how to tell them apart from iron (people mix these up constantly), whether the water is safe to drink, and what it actually costs to fix in Chelan, Douglas, and Grant counties.
 
@@ -35,7 +35,7 @@ If your water has turned the color of weak tea and you want a straight answer on
 
 North Central Washington isn't swamp country, but we've got plenty of pockets where tannins show up. Shallow wells along creek bottoms in Leavenworth and the upper Wenatchee River valley often sit in forested, organic-rich soil. Properties near seasonal wetlands or old pond sites in Cashmere and Chelan can pull tannin-stained water too, especially from wells under 100 feet deep.
 
-Tom, who lives outside Leavenworth on a wooded acre near Icicle Creek, called us in the spring after noticing his bathtub water looked like weak coffee every time it rained hard. His well was only 60 feet deep, sitting in soil packed with decades of pine needle duildup and forest litter. A $180 water test confirmed tannins with no iron or bacteria present. We installed a carbon and anion-exchange combo system for $2,400, and his water has run clear since, even through spring runoff.
+A common pattern: a wooded acre near a creek outside Leavenworth, and bathtub water that looks like weak coffee every time it rains hard. The well is only 60 feet deep, sitting in soil packed with decades of pine needle buildup and forest litter. A $180 water test confirms tannins with no iron or bacteria present. A carbon and anion-exchange combo system for $2,400 can keep the water running clear, even through spring runoff.
 
 Orchard properties add their own twist. Heavy irrigation, mulched rows, and organic ground cover near a wellhead can all feed tannins into a shallow aquifer, especially after a wet spring. If your well sits less than 100 feet deep and near cultivated ground, tannins are worth checking for even if your water looks fine most of the year.
 
@@ -43,7 +43,7 @@ Orchard properties add their own twist. Heavy irrigation, mulched rows, and orga
 
 This mix-up costs homeowners real money, because tannin treatment and iron treatment are two different systems. Guess wrong and you'll pay twice.
 
-Denise in Chelan spent $600 on an iron filter cartridge setup after her water turned brownish-yellow near her property, close to a low wetland area. The filter did almost nothing. A lab test later showed her iron level was normal, well under 0.1 ppm, but her tannin count was high. She'd bought the wrong system entirely. We swapped in an anion-exchange resin unit built for tannins, and the discoloration cleared within a day of the first backwash cycle.
+Say your water turns brownish-yellow near a low wetland area, and you spend $600 on an iron filter cartridge setup. The filter does almost nothing. A lab test later shows your iron level is normal, well under 0.1 ppm, but your tannin count is high. You bought the wrong system entirely. An anion-exchange resin unit built for tannins is what the problem calls for.
 
 Here's the quick way to tell them apart before you pay for a lab test:
 
@@ -66,7 +66,7 @@ That's why we never recommend treating the color and calling it done. A full pan
 
 Don't skip the lab test. Tannin levels, pH, hardness, and the presence of iron or manganese all affect which system will actually work, and a wrong guess is an expensive lesson.
 
-Pete, who runs a small orchard outside Cashmere, learned that firsthand. He tried a standard whole-house sediment filter for $350 because his neighbor swore by it for cloudy water. It caught almost nothing, since tannins are dissolved organic molecules, not particles a sediment filter can trap. A $200 lab test showed a tannin count of 45 color units, well above the 15-unit threshold most people start noticing, along with a pH of 6.1. We installed an anion-exchange system sized for his acidity and tannin load for $2,700, and it's held steady through two irrigation seasons.
+Picture a small orchard outside Cashmere. The owner tries a standard whole-house sediment filter for $350 because a neighbor swore by it for cloudy water. It catches almost nothing, since tannins are dissolved organic molecules, not particles a sediment filter can trap. A $200 lab test shows a tannin count of 45 color units, well above the 15-unit threshold most people start noticing, along with a pH of 6.1. An anion-exchange system sized for that acidity and tannin load, around $2,700, is the fix.
 
 Once you know your numbers, here's how the main treatment options stack up:
 

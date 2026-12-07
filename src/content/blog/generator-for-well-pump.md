@@ -33,13 +33,13 @@ That fraction of a second is where small generators die. Your 1/2 HP pump might 
 
 There's another catch most folks miss. Almost every submersible pump around here runs on 240 volts, not 120. The little suitcase inverter generators that are so popular for camping only put out 120 volts. They can't run your well pump at any wattage. You need a generator with a 240 volt outlet, usually a four prong L14-30 twist lock.
 
-Dale in Cashmere learned this the hard way during the December windstorm in 2024. Power went out for 41 hours across his stretch of the valley. He had a nice 2,200 watt inverter generator in the shop, so he figured he was set. It ran the fridge and some lights fine, but it had no 240 volt outlet and nowhere near the surge capacity for his 1/2 HP pump. His family hauled water in buckets from a neighbor's stock tank for two days. He called us the following week, and now he's got a properly sized 6,500 watt unit and a transfer switch. Total cost was about $2,100 installed, less than one ruined holiday weekend.
+Here's how it plays out. A windstorm knocks the power out for 41 hours. You have a nice 2,200 watt inverter generator in the shop, so you figure you're set. It runs the fridge and some lights fine, but it has no 240 volt outlet and nowhere near the surge capacity for a 1/2 HP pump. Your family hauls water in buckets for two days. A properly sized 6,500 watt unit and a transfer switch would run about $2,100 installed, less than one ruined holiday weekend.
 
 Not sure what size pump is in your well? [Call us at (509) 300-5151](tel:+15093005151) and we'll pull it from your well records or check it on site, free of charge. Knowing your pump's horsepower is step one, and guessing wrong is expensive.
 
 ## What Size Generator to Run a Well Pump: The Numbers
 
-Here's the sizing chart we hand to customers. Find your pump's horsepower, then look at the minimum generator we'd actually recommend. The recommendation includes headroom for voltage stability and a few extra circuits like a fridge and some lights, because nobody buys a generator to run only the well.
+Here's a sizing chart. Find your pump's horsepower, then look at the minimum generator we'd actually recommend. The recommendation includes headroom for voltage stability and a few extra circuits like a fridge and some lights, because nobody buys a generator to run only the well.
 
 | Pump size | Running watts | Starting watts | Minimum generator we recommend |
 |---|---|---|---|
@@ -72,13 +72,13 @@ Quieter and easier on electronics, with cleaner power than open frame units. The
 
 Permanently installed, runs on propane or natural gas, starts itself within seconds of an outage. For orchard properties, folks with livestock, or anyone out toward Chelan or Quincy where outages can stretch past a day, this is the gold standard. Installed cost typically lands between $7,000 and $15,000. Your well pump becomes a non-issue because the whole panel stays live.
 
-Marcy, who runs a small horse property up Chumstick Highway outside Leavenworth, went through an ice storm in January 2025 that knocked her power out for 36 hours. Two horses drink 20 to 25 gallons a day between them, and she was melting snow on a propane burner by hour twelve. She put in a 12 kW standby unit that spring for $9,800. The next outage that fall lasted 14 hours, and she says the only way she knew was the text alert from the generator.
+Picture a small horse property hit by an ice storm that knocks the power out for 36 hours. Two horses drink 20 to 25 gallons a day between them, and you're melting snow on a propane burner by hour twelve. A 12 kW standby unit would run about $9,800 installed. The next outage might last 14 hours, and the only way you'd know is the text alert from the generator.
 
 If you're weighing options for your property, [reach out for a free generator readiness assessment](/#contact). We'll check your pump's horsepower, your pressure tank setup, and your panel, then give you straight numbers for each path. No pressure, no upsell.
 
 ## Hooking It Up Without Frying Your Pump or Hurting Someone
 
-This is the part where we get serious, because we see dangerous setups after every big outage.
+This is the part where we get serious, because dangerous setups show up after every big outage.
 
 Never backfeed your panel. That's the trick where someone plugs a generator into a dryer outlet with a homemade double male cord. It energizes your whole panel, sure. It also pushes power backward through the utility transformer and out onto the lines, where it can kill a lineman working to restore your power. It's illegal in Washington, it's a fire risk, and there's zero excuse for it when proper equipment is cheap.
 
@@ -90,11 +90,11 @@ The right ways to connect a generator for well pump duty:
 
 All three of those require an electrician. Pulling your well pump's pressure switch wiring apart yourself is a fast way to create a bigger problem, and the pressure switch is fussy enough on its own without amateur wiring in the mix. Your safe lane as a homeowner is checking breakers, plugging cords into proper inlets, and flipping transfer switches. Leave everything past that to a licensed pro.
 
-Rob, who farms 15 acres of alfalfa south of Quincy, found out what marginal power does to a motor. During a 2023 outage he ran his 1.5 HP pump on a borrowed 5,000 watt generator, right at the surge limit. The pump would groan, half start, trip the overload, and try again. He let it cycle like that for an afternoon. The low voltage starts overheated the windings, and three weeks later the motor failed at 11 years old, probably a couple of years early. New pump, installed at his depth, came to $3,400. We handled the [well pump replacement](/well-pump-replacement-wenatchee/), but a right sized generator would've been a tenth of that bill.
+Here's what marginal power does to a motor. Say you run a 1.5 HP pump on a borrowed 5,000 watt generator, right at the surge limit. The pump groans, half starts, trips the overload, and tries again. Let it cycle like that for an afternoon and the low voltage starts overheat the windings. Weeks later the motor fails, a couple of years early. A new pump, installed at depth, comes to $3,400. That means a [well pump replacement](/well-pump-replacement-wenatchee/), when a right sized generator would've been a tenth of that bill.
 
-## Mistakes We See After Every Big Outage
+## Common Mistakes After a Big Outage
 
-After fifteen plus years working wells from Lake Chelan down to Moses Lake, the same five mistakes show up every time the grid takes a hit.
+The same five mistakes show up every time the grid takes a hit.
 
 **Sizing off running watts only.** The number one error. The pump label says 8 amps at 240 volts, someone multiplies that out to 1,920 watts, buys a 3,500 watt generator, and it won't start a 1 HP motor. Always size off starting watts.
 
@@ -108,7 +108,7 @@ After fifteen plus years working wells from Lake Chelan down to Moses Lake, the 
 
 The Washington Department of Health recommends every household store at least one gallon of water per person per day for emergencies, and on a well that advice matters double. Their [drinking water emergency guidance](https://doh.wa.gov/community-and-environment/drinking-water) is worth a read. Stored water buys you time. A generator buys you normalcy.
 
-And if an outage ends but your water doesn't come back, don't assume the pump is toast. Tripped breakers and pressure switch hangups after power events are common and cheap to fix. Our [24/7 emergency well service](/emergency-well-service-wenatchee/) exists for exactly these moments, and the truck carries the parts that usually fail. You can also [call (509) 300-5151 any hour](tel:+15093005151) and talk to a real tech, not an answering service.
+And if an outage ends but your water doesn't come back, don't assume the pump is toast. Tripped breakers and pressure switch hangups after power events are common and cheap to fix. Our [24/7 emergency well service](/emergency-well-service-wenatchee/) exists for exactly these moments. You can also [call (509) 300-5151 any hour](tel:+15093005151) and talk to a real tech, not an answering service.
 
 ## The Bottom Line on Backup Power for Your Well
 
@@ -116,7 +116,7 @@ Here's the short version. Find your pump's horsepower. Multiply running watts by
 
 Private wells serve more than 40 million Americans according to the [USGS overview of groundwater wells](https://www.usgs.gov/special-topics/water-science-school/science/groundwater-wells), and every one of those households is one storm away from the same problem. The difference between a rough week and a minor inconvenience is a machine you can size correctly in an afternoon.
 
-We've helped hundreds of families across Chelan, Douglas, and Grant counties set up reliable backup water. We'll tell you the honest minimum, not the biggest unit on the lot. Estimates are always free, and we're licensed and insured in Washington.
+We'll tell you the honest minimum, not the biggest unit on the lot. Estimates are always free.
 
 ## Frequently Asked Questions
 

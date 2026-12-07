@@ -41,9 +41,9 @@ A worn gasket or a corroded adapter body doesn't announce itself with a dramatic
 
 **Water leaking out** means your pump runs longer to maintain pressure, since some of what it's pushing never makes it to the house. Your electric bill creeps up, the pump short-cycles more, and you're wearing out a $2,000 to $4,500 part to compensate for a $300 fitting.
 
-**Water leaking in** is worse. If the seal fails and surface water finds its way into the casing at the pitless adapter, it can carry bacteria, agricultural runoff, or septic contamination straight into your drinking water. This is exactly the failure mode behind a lot of coliform bacteria hits we see on water tests for older wells around orchard country, where irrigation water and fertilizer are right at ground level near the wellhead.
+**Water leaking in** is worse. If the seal fails and surface water finds its way into the casing at the pitless adapter, it can carry bacteria, agricultural runoff, or septic contamination straight into your drinking water. This is a classic failure mode behind coliform bacteria hits on water tests for older wells around orchard country, where irrigation water and fertilizer are right at ground level near the wellhead.
 
-Dennis, who farms a few acres outside Quincy, called us in March after a routine water test came back positive for coliform. He'd never had an issue in fifteen years on the property. We pulled the well cap and found the pitless adapter's rubber gasket had dry-rotted and cracked, letting irrigation runoff seep past the seal every time his sprinklers ran near the casing. A new stainless steel adapter and gasket ran him $420, plus $180 to shock chlorinate the well afterward. Cheap compared to what a sick family or a failed real estate inspection would have cost him.
+Say a routine water test comes back positive for coliform on a well that has never had an issue. Pull the well cap and the pitless adapter's rubber gasket may have dry-rotted and cracked, letting irrigation runoff seep past the seal every time the sprinklers run near the casing. A new stainless steel adapter and gasket runs about $420, plus $180 to shock chlorinate the well afterward. Cheap compared to what a sick family or a failed real estate inspection would cost.
 
 [Request a free estimate](/#contact) if you've had a positive bacteria test and haven't had your wellhead and pitless adapter inspected. It's one of the first things we check.
 
@@ -57,11 +57,11 @@ Most homeowners never see the fitting itself since it's buried, but there are gr
 - **A positive bacteria or nitrate test with no obvious source nearby** should always put the pitless adapter and well cap seal on the inspection list.
 - **Visible corrosion on an older galvanized adapter**, if you've ever had the casing exposed for other work, is reason enough to replace it proactively.
 
-Sharon in Cashmere noticed her yard stayed muddy right around the wellhead all through a dry August, while the rest of the lawn was cracked and brown. She figured it was a sprinkler line. It turned out to be a cracked pitless adapter fitting, original to a well drilled in 1988, finally giving out after almost forty years. Replacement and a bit of excavation ran $780 total. Given the age of the fitting, that's about as long as you can reasonably expect one to last.
+Say the yard stays muddy right around the wellhead all through a dry August, while the rest of the lawn is cracked and brown. It's easy to blame a sprinkler line, but it can turn out to be a cracked pitless adapter fitting finally giving out after decades in an older well. Replacement and a bit of excavation can run $780 total. Given the age of the fitting, that's about as long as you can reasonably expect one to last.
 
 ## Pitless Adapter Repair vs. Replacement: What It Costs
 
-Pitless adapter work always involves excavation down to the casing, so labor is a bigger share of the bill than the part itself. Here's what we typically see across the Wenatchee service area.
+Pitless adapter work always involves excavation down to the casing, so labor is a bigger share of the bill than the part itself. Here's what typical costs look like across the Wenatchee service area.
 
 | Job | Typical cost |
 |---|---|
@@ -92,7 +92,7 @@ This whole process touches the wellhead, the electrical whip running to your sub
 
 A lot of the housing stock in Leavenworth, Cashmere, and the older parts of East Wenatchee sits on wells drilled well before current standards existed. If your well predates the 1970s, there's a real chance it still has a pit-style setup instead of a pitless adapter, or an early adapter made from materials that have long since worn out.
 
-Roberta bought an older farmhouse outside Chelan last spring. The home inspection flagged an old concrete well pit, the kind that's essentially a buried root cellar around the wellhead, as a safety and sanitation concern. Our [well inspection for home buyers](/blog/well-inspection-buying-home/) team confirmed it: the pit collected groundwater every spring thaw, sitting inches from the casing seal. She had it converted to a proper pitless adapter setup for $1,450, which included decommissioning the pit and pouring a new surface seal. Her lender required the fix before closing, and honestly, she'd have wanted it done regardless.
+Picture buying an older farmhouse where the home inspection flags an old concrete well pit, the kind that's essentially a buried root cellar around the wellhead, as a safety and sanitation concern. A [well inspection for home buyers](/blog/well-inspection-buying-home/) can confirm it: the pit collects groundwater every spring thaw, sitting inches from the casing seal. Converting it to a proper pitless adapter setup can run $1,450, which includes decommissioning the pit and pouring a new surface seal. A lender may require the fix before closing, and you'd want it done regardless.
 
 If you're buying a rural property with a private well, always ask whether it has a pitless adapter or an older pit-style connection. The [Washington State Department of Health drinking water program](https://doh.wa.gov/community-and-environment/drinking-water) publishes well construction and sanitary seal standards that inspectors and lenders reference, and pit-style wells routinely fail those standards today.
 

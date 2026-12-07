@@ -51,7 +51,7 @@ Swing check valves use a hinged flapper instead of a spring. Gravity and flow co
 
 Foot valves sit at the very bottom of the suction line in a shallow well jet pump setup, below the water line, keeping the suction pipe primed between pump cycles. They take the most abuse because they're constantly submerged and exposed to sediment, and they fail more often than any other type on this list.
 
-On deep wells, we install multiple check valves spaced along the drop pipe rather than relying on one valve at the pump to hold back hundreds of feet of water. This is standard practice recommended by pump manufacturers and it dramatically cuts the water hammer and wear that a single valve would otherwise absorb alone.
+On deep wells, multiple check valves are spaced along the drop pipe rather than relying on one valve at the pump to hold back hundreds of feet of water. This is standard practice recommended by pump manufacturers and it dramatically cuts the water hammer and wear that a single valve would otherwise absorb alone.
 
 ## Why Well Pump Check Valves Fail
 
@@ -63,11 +63,11 @@ Every check valve eventually wears out, but a few things speed that up in our pa
 
 **Debris jamming the seat.** Sand, rust flakes from an aging casing, or bits of scale can lodge under the disc and prop it open just enough to leak. This is more common in older wells or ones that have never been chlorinated or cleaned.
 
-**The wrong valve for the application.** We occasionally find a shallow-well foot valve installed on a deep submersible setup, or a single check valve trying to hold back 300 feet of water column alone. Undersized or mismatched valves fail years earlier than they should.
+**The wrong valve for the application.** Sometimes a shallow-well foot valve ends up installed on a deep submersible setup, or a single check valve trying to hold back 300 feet of water column alone. Undersized or mismatched valves fail years earlier than they should.
 
-Rosalie in Cashmere called us about a bang that shook her kitchen cabinets every time the pump cycled off. She'd lived with it for months, figuring it was just an old house. It turned out to be a worn swing check valve at the wellhead that had stopped seating cleanly. We swapped it for a spring-loaded poppet valve for $280, and the banging stopped the same afternoon. If that sound is familiar, our guide on [water hammer in well systems](/blog/water-hammer-well-system/) covers other causes worth ruling out too.
+Say a bang shakes your kitchen cabinets every time the pump cycles off, and you've lived with it for months, figuring it's just an old house. A common culprit is a worn swing check valve at the wellhead that has stopped seating cleanly, and swapping it for a spring-loaded poppet valve can end the banging. If that sound is familiar, our guide on [water hammer in well systems](/blog/water-hammer-well-system/) covers other causes worth ruling out too.
 
-Out in Quincy, an orchard owner named Hank Delgado was running an irrigation well pump that kept short cycling every 15 to 20 seconds whenever a zone was running. He assumed the pressure tank was waterlogged and almost replaced it. Our tech found a failed check valve leaking backward instead, letting the tank drain fast between cycles. The valve replacement ran $340 versus the $1,200 he was about to spend on a new tank he didn't need. Irrigation wells take a beating from constant cycling during growing season, which we cover more in our piece on [irrigation well pumps](/blog/irrigation-well-pumps/).
+Or say an irrigation well pump keeps short cycling every 15 to 20 seconds whenever a zone is running. You assume the pressure tank is waterlogged and nearly replace it, when a failed check valve leaking backward is actually letting the tank drain fast between cycles. A valve replacement costs far less than a new tank you didn't need. Irrigation wells take a beating from constant cycling during growing season, which we cover more in our piece on [irrigation well pumps](/blog/irrigation-well-pumps/).
 
 ## Signs Your Check Valve Has Failed
 
@@ -89,7 +89,7 @@ If multiple valves along a deep drop pipe have failed together, often from age r
 
 Emergency after-hours calls, like the middle-of-the-night no-water situations a total prime loss can cause, add $150 to $300 to the standard service rate. Our [24/7 emergency well service](/emergency-well-service-wenatchee/) covers exactly that kind of call, any hour, any day.
 
-Marta and her husband out near East Wenatchee woke up to zero pressure on a Tuesday morning, nothing at any faucet. Their submersible pump had lost prime overnight after a failed check valve let the entire column drain back to the water table. The pump itself was fine, it just had nothing to push. Pulling the pump, replacing two worn valves, and resetting the system cost $980, done same day. Compare that to a full pump replacement at $1,800 to $4,500, and catching a check valve early looks like a bargain.
+Picture waking up to zero pressure, nothing at any faucet. The submersible pump lost prime overnight after a failed check valve let the entire column drain back to the water table. The pump itself is fine, it just has nothing to push. Pulling the pump, replacing the worn valves, and resetting the system is a far smaller job than a full pump replacement at $1,800 to $4,500, and catching a check valve early looks like a bargain.
 
 ## Preventing Check Valve Failure
 

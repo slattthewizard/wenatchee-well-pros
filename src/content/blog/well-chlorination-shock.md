@@ -34,13 +34,13 @@ Here's when it's the right tool:
 - **A positive total coliform test.** This is the big one. Coliform bacteria themselves usually won't make you sick, but they signal that surface water or debris is reaching your well.
 - **Any time the well is opened up.** New pump, pressure tank work, a pulled drop pipe, a new well cap. If the seal was broken, shock it.
 - **A brand new well**, before first use. Most drillers do this, but confirm it.
-- **After flooding or heavy snowmelt** reaches the wellhead. We see this every spring in low spots around Cashmere and the creek bottoms near Leavenworth.
+- **After flooding or heavy snowmelt** reaches the wellhead. This is a risk every spring in low spots around Cashmere and the creek bottoms near Leavenworth.
 - **A well that sat unused** for months, like a vacation place up at Lake Chelan.
 - **Rotten egg smell or slimy red-brown buildup.** Sulfur and iron bacteria respond to chlorine, at least temporarily. If your water [smells like rotten eggs](/blog/well-water-smells-rotten-eggs/), shocking is usually step one.
 
-Marlene in Cashmere is a good example of how this usually goes. She bought a 3-acre orchard property last fall, and the pre-purchase water test came back positive for total coliform, negative for E. coli. She was quoted $2,800 by an out-of-town outfit for a "well remediation package." Instead, she spent $24 on bleach and test strips, shocked the well herself on a Saturday, and her retest two weeks later came back clean. Same well, same water, $2,776 saved.
+Here is how this usually goes. Say you buy a 3-acre orchard property, and the pre-purchase water test comes back positive for total coliform, negative for E. coli. An out-of-town outfit quotes $2,800 for a "well remediation package." Instead, you spend $24 on bleach and test strips, shock the well yourself on a Saturday, and a retest two weeks later comes back clean. Same well, same water, $2,776 saved.
 
-Not every story ends that way, and we'll get to the exceptions. If you'd rather have a licensed tech handle the whole thing, [request a free estimate](/#contact) and we'll give you a straight price over the phone, no remediation package required.
+Not every case ends that way, and we'll get to the exceptions. If you'd rather have a pro handle the whole thing, [request a free estimate](/#contact) and we'll give you a straight price over the phone, no remediation package required.
 
 One more thing before you start. If you haven't had a full water test in the last year, do that first. The [EPA's private well guidance](https://www.epa.gov/privatewells) recommends testing annually for coliform and nitrates at minimum. You need a baseline, because shocking a well right before testing can mask a real problem.
 
@@ -119,7 +119,7 @@ If the retest is clean, test again in 3 to 6 months to confirm it stays clean, t
 
 If it comes back positive again, you don't have a bacteria problem. You have a pathway problem. Something is letting contamination in, and no amount of bleach fixes a route.
 
-The Hendersons near Chelan learned that one the hard way. Their well tested positive three times over two summers, and they shocked it after each result. Worked for a few weeks, then the bacteria came back. When we finally got a look at the wellhead, the cap had a hairline crack and a missing vent screen, and we found mouse nesting material six feet down the casing. A $260 cap replacement and one final shock ended a two-year problem that three rounds of bleach never could.
+Here is a pattern that shows up often. A well tests positive three times over two summers, and it gets shocked after each result. It works for a few weeks, then the bacteria come back. When someone finally looks closely at the wellhead, the cap has a hairline crack and a missing vent screen, and there is mouse nesting material six feet down the casing. A $260 cap replacement and one final shock ended a two-year problem that three rounds of bleach never could.
 
 ## When Shock Chlorination Isn't Enough
 
@@ -131,9 +131,9 @@ Knowing when to stop DIYing matters as much as knowing the steps. Call a profess
 - **The wellhead is buried or in a well pit.** Older properties around the valley still have these, and they're contamination magnets that need a proper pitless adapter conversion.
 - **Anything electrical beyond flipping the breaker.** Period.
 
-Rick in Quincy hit two of these at once. His 280-foot irrigation-and-house well had a sulfur smell strong enough that his wife refused to do laundry in it. He shocked it twice in one summer, and both times the smell came back inside six weeks. Turned out he had a heavy iron bacteria colony coating the drop pipe and pump intake. We pulled the pump, found the intake screen half blocked with slime, cleaned the well with a stronger treatment, and his flow rate jumped from 9 gallons per minute back up to 14. The smell hasn't returned in over a year. While the pump is out of the hole is also the cheapest time to fix worn parts, which is why we always inspect during a [well pump repair](/well-pump-repair-wenatchee/) or cleaning.
+Say a 280-foot irrigation-and-house well has a sulfur smell strong enough that nobody wants to do laundry in it. The well gets shocked twice in one summer, and both times the smell comes back inside six weeks. The cause turns out to be a heavy iron bacteria colony coating the drop pipe and pump intake. Pulling the pump shows an intake screen half blocked with slime, and cleaning the well with a stronger treatment brings the flow rate back up. While the pump is out of the hole is also the cheapest time to fix worn parts, which is why we always inspect during a [well pump repair](/well-pump-repair-wenatchee/) or cleaning.
 
-If your well keeps fighting you, [get a free estimate](/#contact) and we'll tell you honestly whether it needs a $30 fix or a real repair. We're licensed and insured in Washington, and we work wells from Leavenworth to Moses Lake every week.
+If your well keeps fighting you, [get a free estimate](/#contact) and we'll tell you honestly whether it needs a $30 fix or a real repair. We work wells from Leavenworth to Moses Lake.
 
 ## Frequently Asked Questions
 

@@ -31,7 +31,7 @@ Labs don't use one universal unit, and that trips people up before they even get
 
 **ppm (parts per million)** shows up on some reports, especially for hardness or general mineral content. For water, mg/L and ppm are essentially the same number, because a liter of water weighs almost exactly one kilogram. A result of 8 mg/L nitrate and 8 ppm nitrate are the same result. Don't let the different label make you think you're looking at two different problems.
 
-**ppb (parts per billion)**, sometimes written as µg/L, shows up for contaminants that matter at much smaller concentrations, most often arsenic and lead. One ppb is a thousand times smaller than one ppm, so 10 ppb arsenic is a tiny fraction of 10 ppm. Mixing these two up is the single most common misread we see on a lab report.
+**ppb (parts per billion)**, sometimes written as µg/L, shows up for contaminants that matter at much smaller concentrations, most often arsenic and lead. One ppb is a thousand times smaller than one ppm, so 10 ppb arsenic is a tiny fraction of 10 ppm. Mixing these two up is a common misread on a lab report.
 
 **CFU/100mL (colony-forming units per 100 milliliters)** is the unit for bacteria results. Instead of a mass, it's a count of live bacteria colonies that grew from your sample. Many Washington labs simplify total coliform to a plain "Present" or "Absent" instead of a number, since for drinking water, any detection at all is the meaningful result, not the exact count.
 
@@ -47,7 +47,7 @@ This is the distinction that confuses more well owners than anything else on the
 
 That distinction is exactly why two people can look at a lab report with several "high" flags and need completely different responses. Someone with high iron and hardness needs a filtration conversation. Someone with elevated nitrate or arsenic needs to stop drinking the water until it's addressed. The EPA keeps the full official list of primary and secondary standards at [epa.gov](https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations), and it's worth five minutes to see exactly where your results land.
 
-**Anne in Chelan** found this out during a home sale last spring. Her lender-required panel came back with four flags: hardness, iron, pH, and arsenic. She assumed all four meant the same level of trouble and nearly walked away from the purchase. A quick call sorted it out: the hardness, iron, and pH were secondary, cosmetic issues any filtration company could fix. The arsenic result, 14 ppb against a 10 ppb MCL, was the only one that actually mattered for her health. She closed on the house and had a whole-house arsenic adsorption system installed for $2,400, which brought her water to under 3 ppb on the retest.
+**Picture a home sale.** The lender-required panel comes back with four flags: hardness, iron, pH, and arsenic. It's easy to assume all four mean the same level of trouble and nearly walk away from the purchase. Sorted out properly, the hardness, iron, and pH are secondary, cosmetic issues a filtration company can fix. The arsenic result, say 14 ppb against a 10 ppb MCL, is the only one that actually matters for health, and it calls for a treatment system and a retest.
 
 ## Reading Your Bacteria Results: Coliform and E. coli
 
@@ -59,7 +59,7 @@ Bacteria is almost always the first line on the report, and it's the simplest to
 
 A positive bacteria result almost always traces back to a physical entry point: a cracked or unsealed well cap, a corroded casing seam below grade, or spring runoff pooling around a low wellhead. Fixing the entry point and shock chlorinating the well resolves the vast majority of cases within a week or two.
 
-**Roy in Moses Lake** had six years of clean tests before a wet spring changed that. His April sample came back "Present" for total coliform, no E. coli, after snowmelt pooled around a wellhead sitting a few inches below grade. A well cap reseal and shock chlorination ran him $265, and his retest ten days later came back clean. If your bacteria result comes back positive, our guide to [shock chlorinating a well](/blog/well-chlorination-shock/) walks through what that process actually involves, and our full [well water testing](/blog/well-water-testing-wenatchee/) article covers how often to retest going forward.
+**A common pattern:** years of clean tests, then a wet spring changes that. The April sample comes back "Present" for total coliform, no E. coli, after snowmelt pools around a wellhead sitting a few inches below grade. A well cap reseal and shock chlorination, followed by a clean retest, resolves it. If your bacteria result comes back positive, our guide to [shock chlorinating a well](/blog/well-chlorination-shock/) walks through what that process actually involves, and our full [well water testing](/blog/well-water-testing-wenatchee/) article covers how often to retest going forward.
 
 ## Reading Your Chemistry Results: Nitrates, Arsenic, Lead, and the Nuisance Minerals
 
@@ -75,7 +75,7 @@ Once you're past bacteria, the rest of the report is a list of chemical concentr
 
 **Hardness, pH, and TDS:** None of these have a formal health-based limit. Hardness above roughly 180 mg/L (about 10.5 grains per gallon) is considered very hard and accelerates scale buildup in pipes, water heaters, and pressure tanks. A pH under 6.5 is acidic and can slowly corrode copper plumbing and pull lead from old solder. TDS above 500 mg/L often shows up as a flat or mineral taste.
 
-**Teresa in Leavenworth** ran her first-ever full panel after nine years on the same well and got back a nitrate-N result of 8.5 mg/L, close enough to the 10 mg/L limit that she wanted it handled immediately. An under-sink reverse osmosis system for the kitchen tap solved the drinking water problem for about $850 installed, and she now retests annually every spring instead of waiting another decade.
+**Say you run your first-ever full panel after nine years on the same well** and get back a nitrate-N result of 8.5 mg/L, close enough to the 10 mg/L limit that you want it handled. An under-sink reverse osmosis system for the kitchen tap can solve the drinking water problem, and retesting annually every spring beats waiting another decade.
 
 ### Quick Reference: What Common Well Water Test Results Mean
 

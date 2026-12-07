@@ -19,7 +19,7 @@ faq:
   - question: "Does boiling my well water get rid of PFAS?"
     answer: "No. Boiling doesn't break the carbon-fluorine bond that makes PFAS so persistent, and because boiling evaporates water, it can actually concentrate PFAS slightly in what's left behind. Boiling is useful for bacteria, not for PFAS or most other dissolved chemical contaminants."
 ---
-A chemical class banned from most new firefighting foam years ago can still be sitting in groundwater today, and it doesn't break down on its own. That's the blunt reality behind PFAS well water Washington homeowners are starting to ask us about, and it's a fair question. These compounds don't have a taste, a smell, or a color. The only way to know if they're in your water is to test for them.
+A chemical class banned from most new firefighting foam years ago can still be sitting in groundwater today, and it doesn't break down on its own. That's the blunt reality behind PFAS well water Washington homeowners are starting to ask about, and it's a fair question. These compounds don't have a taste, a smell, or a color. The only way to know if they're in your water is to test for them.
 
 The good news is that PFAS testing and treatment are both more accessible than they were even five years ago. In this guide we'll cover what PFAS actually are, where they tend to show up in North Central Washington groundwater, what the current health guidelines say, how to test correctly, and which treatment systems actually pull PFAS out of your water. We'll give you real cost numbers throughout, because this is a topic that attracts a lot of vague warnings and not enough straight answers.
 
@@ -65,7 +65,7 @@ A few practical takeaways:
 
 For current numbers and a plain-language explanation, the [Washington State Department of Health's PFAS page](https://doh.wa.gov/community-and-environment/contaminants/pfas/household-drinking-water) and the [EPA's PFAS drinking water resources](https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas) are both kept current.
 
-Denise, who lives outside Cashmere on a well her family has used for three generations, told us she'd never even heard of PFAS until her daughter mentioned the new EPA rule. She ordered a panel test out of curiosity more than worry. It came back with two PFAS compounds detected, both below the federal limits but not zero. She didn't need treatment, but she now retests every couple of years just to keep an eye on the trend. That's the right instinct. A single clean test isn't a lifetime guarantee, especially near an evolving plume.
+Say you've used the same family well for three generations and never heard of PFAS until someone mentions the new EPA rule. You order a panel test out of curiosity more than worry. It comes back with two PFAS compounds detected, both below the federal limits but not zero. You don't need treatment, but you retest every couple of years to keep an eye on the trend. That's the right instinct. A single clean test isn't a lifetime guarantee, especially near an evolving plume.
 
 ## How to Test Your Well Water for PFAS
 
@@ -112,7 +112,7 @@ Real, installed numbers for our service area:
 
 As with arsenic, most families get solid protection from an under-sink RO or GAC system at the kitchen tap, since drinking and cooking water is where PFAS exposure actually matters. Whole-house systems make more sense when a test shows higher concentrations or when a household wants every tap covered.
 
-Take Ray and Michelle out toward Quincy. Their well sits on land that's been in row crops for decades, not near any obvious industrial source, but they wanted to know for sure before their first grandchild started visiting for the summer. Their panel test came back with low but detectable PFOA. Rather than a $4,000 whole-house build, they installed a two-stage GAC system under the kitchen sink for $650 and retested clean six months later. It was a fraction of what they'd budgeted for after reading online forums that assumed the worst.
+Consider a well on land that's been in row crops for decades, not near any obvious industrial source, where the owners want to know for sure before a grandchild visits for the summer. The panel test comes back with low but detectable PFOA. Rather than a $4,000 whole-house build, they install a two-stage GAC system under the kitchen sink for $650 and retest clean six months later. That's a fraction of what they'd budgeted after reading online forums that assumed the worst.
 
 While we're already out for a water treatment install, it's a good time to have the rest of the system checked. A tired pressure tank or a pump on its last legs often gets caught during that same visit. Our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) and our crew doing [pressure tank replacement in Wenatchee](/pressure-tank-replacement-wenatchee/) can look at both while we're on site, so you're not scheduling three separate visits for one well.
 
@@ -128,7 +128,7 @@ Keep it simple and don't overspend before you know your numbers:
 
 One thing not to do: don't assume a clean neighbor test means your well is fine, and don't assume an old contamination story about a specific property applies to yours. PFAS moves with groundwater in ways that are hard to predict from the surface. Testing your own well is the only real answer.
 
-If you want help interpreting a lab report or a straight quote on treatment equipment, [reach out for a free estimate](/#contact). We're licensed and insured in Washington, we work on wells from Leavenworth to Moses Lake every week, and we'll tell you plainly if a simple under-sink system will cover you before we ever quote a bigger job.
+If you want help interpreting a lab report or a straight quote on treatment equipment, [reach out for a free estimate](/#contact). We'll tell you plainly if a simple under-sink system will cover you before we ever quote a bigger job.
 
 ## Frequently Asked Questions
 

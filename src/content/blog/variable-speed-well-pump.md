@@ -35,7 +35,7 @@ That's a mechanical difference inside the pump itself, separate from whether you
 
 ## Variable-Speed Well Pump Cost in the Wenatchee Valley
 
-Here's what these upgrades actually run across Chelan, Douglas, and Grant counties, based on real jobs.
+Here's what these upgrades actually run across Chelan, Douglas, and Grant counties.
 
 **Standard single-speed submersible pump replacement: $1,800 to $4,500.** This is your baseline. Depth, horsepower, and well conditions move the price around inside that range.
 
@@ -43,7 +43,7 @@ Here's what these upgrades actually run across Chelan, Douglas, and Grant counti
 
 **The upgrade premium: roughly $800 to $2,000.** That's the real number to weigh, not the full replacement cost. If you need a new pump anyway, you're only deciding whether to spend that extra amount, not the whole bill.
 
-Tom and Karen run a small cherry and apple operation outside Cashmere, with drip irrigation and frost-protection sprinklers pulling off the same well as the house. Their 12-year-old single-speed pump failed in June, right at the start of irrigation season. Instead of replacing it like-for-like, they went with a variable-speed submersible pump for $5,400 installed, about $1,600 more than a standard swap would have cost. Two seasons in, their pump handles the swing from a single kitchen faucet at 6 a.m. to full irrigation plus house demand at noon without short cycling, and their electric bill during peak watering months dropped by roughly $18 to $25 a month compared to their old setup's records.
+Picture a small cherry and apple operation outside Cashmere, with drip irrigation and frost-protection sprinklers pulling off the same well as the house. The old single-speed pump fails in June, right at the start of irrigation season. Instead of replacing it like-for-like, the owners could pay the premium for a variable-speed submersible pump. That kind of pump is built to handle the swing from a single kitchen faucet at 6 a.m. to full irrigation plus house demand at noon without short cycling, and it can trim the electric bill during peak watering months.
 
 If you're staring down a dead pump right now and trying to decide which way to go, [call us at (509) 300-5151](tel:+15093005151) for a same-day quote on both options priced against your actual well.
 
@@ -79,11 +79,11 @@ If your current pump short cycles under light use, a variable-speed unit's gentl
 
 ### Anyone watching their power bill closely
 
-Renata manages a small rental duplex in Moses Lake where the well pump had been cycling hard for years, sometimes 15 to 20 times an hour during summer watering. She replaced the aging single-speed pump with a variable-speed model for $2,900 total, a premium of about $900 over a standard swap. Her electric bill for the well's circuit dropped by close to $14 a month once the hard starts stopped, and the reduced cycling has meant zero pressure-switch calls in the two years since, where she'd been averaging one every eight to ten months before.
+Say you manage a small rental duplex where the well pump has been cycling hard for years, sometimes 15 to 20 times an hour during summer watering. Replacing the aging single-speed pump with a variable-speed model can cut the electric bill on the well's circuit once the hard starts stop, and reduced cycling can mean fewer pressure-switch repairs.
 
 ### Who should skip it
 
-A single-speed pump is still the right call for plenty of properties. Frank lives alone on a small lot in Quincy with one bathroom and no irrigation on his well. He asked us to quote a variable-speed pump after reading about them online, expecting better pressure. We priced it honestly: about $1,100 more than the standard pump his well actually needed, with no realistic scenario where he'd use enough variable demand to notice a difference or recoup the cost. He went with the standard pump and saved the money. If your usage pattern is simple, it usually stays that way.
+A single-speed pump is still the right call for plenty of properties. Say you live alone on a small lot with one bathroom and no irrigation on your well, and you're considering a variable-speed pump after reading about them online, expecting better pressure. That's a premium over the standard pump your well actually needs, with no realistic scenario where you'd use enough variable demand to notice a difference or recoup the cost. If your usage pattern is simple, it usually stays that way.
 
 ## The Trade-offs Nobody Mentions in the Sales Pitch
 
@@ -91,7 +91,7 @@ Variable-speed pumps are good technology, but they come with real downsides wort
 
 **The drive is the weak point.** A standard pump's control gear is basically a pressure switch, cheap and simple to replace. A variable-speed pump's built-in drive is electronics down in the well itself. When it fails, you're often looking at pulling the whole pump, and repair costs run $1,200 to $3,000 depending on what's involved.
 
-**Power quality matters more.** Surges, brownouts, and lightning strikes are harder on drive electronics than on a simple switch. Rural power out toward the canyons and orchards takes its share of hits. We strongly recommend surge protection on any variable-speed installation, and we won't install one without it.
+**Power quality matters more.** Surges, brownouts, and lightning strikes are harder on drive electronics than on a simple switch. Rural power out toward the canyons and orchards takes its share of hits. Surge protection is strongly recommended on any variable-speed installation.
 
 **Fewer techs can diagnose them.** Any well contractor can swap a pressure switch in twenty minutes. Diagnosing a failed drive inside a submersible pump takes specific training and sometimes brand-specific parts, which can mean a longer wait if something goes wrong.
 
@@ -101,7 +101,7 @@ Please don't attempt the pump swap or wiring yourself. Down-hole work and anythi
 
 ## So, Is a Variable-Speed Well Pump Worth the Upgrade?
 
-Here's the honest breakdown after installing both types across the valley for years.
+Here's the honest breakdown.
 
 **Worth it:** properties with irrigation sharing the well, households with real peak-demand swings, wells that have been short cycling for years, and anyone replacing a dead pump anyway, since the marginal cost is smaller than starting from scratch. If you're at that decision point, our [well pump replacement service page](/well-pump-replacement-wenatchee/) covers what the swap involves start to finish.
 
@@ -109,7 +109,7 @@ Here's the honest breakdown after installing both types across the valley for ye
 
 Whichever way you go, keep your water quality on the radar too. The Washington State Department of Health recommends private well owners test annually for bacteria and nitrates, and the [EPA's private well guidance](https://www.epa.gov/privatewells) is a solid resource on what else to test for and how often. Replacing pump equipment is a good excuse to get current, and the [Washington DOH drinking water program](https://doh.wa.gov/community-and-environment/drinking-water) can point you to a certified local lab.
 
-Want a straight answer for your specific well? [Request a free estimate](/#contact) and we'll test your existing pump, look at your actual usage pattern, and quote both a standard and a variable-speed option side by side. We're licensed and insured in Washington, serving Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake.
+Want a straight answer for your specific well? [Request a free estimate](/#contact) and we'll test your existing pump, look at your actual usage pattern, and quote both a standard and a variable-speed option side by side. We serve Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake.
 
 ## Frequently Asked Questions
 

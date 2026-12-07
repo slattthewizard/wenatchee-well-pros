@@ -39,7 +39,7 @@ Most private well tests report on two or three categories, and the wording on yo
 - **Total coliform positive, E. coli positive (or fecal coliform positive).** This means fecal contamination, from animal or human waste, is reaching your water. This is the version that requires same-day action.
 - **Total coliform negative.** Clean result. No action needed beyond your normal testing schedule.
 
-If your report shows E. coli, stop drinking and cooking with the water right now, switch to bottled water, and don't wait to see if a second test comes back different. That level of contamination carries real risk of gastrointestinal illness, and for kids, elderly family members, or anyone with a weakened immune system, it can get serious fast. Our [emergency well service](/emergency-well-service-wenatchee/) team fields these calls year-round, and we'd rather you call and it turn out to be minor than the other way around.
+If your report shows E. coli, stop drinking and cooking with the water right now, switch to bottled water, and don't wait to see if a second test comes back different. That level of contamination carries real risk of gastrointestinal illness, and for kids, elderly family members, or anyone with a weakened immune system, it can get serious fast. Our [emergency well service](/emergency-well-service-wenatchee/) page covers what to do, and it's better to call about a result that turns out to be minor than to wait on a serious one.
 
 ## Total Coliform vs. Fecal Coliform vs. E. coli: Why the Wording Matters
 
@@ -66,17 +66,17 @@ North Central Washington throws a few specific risk factors at private wells tha
 
 **Livestock and septic proximity.** Washington code requires at least 100 feet between a well and a septic drainfield, but older properties were sometimes grandfathered in closer, and corrals or pastures uphill from a well can carry runoff straight to it.
 
-**A cracked or unsealed well cap.** This is the single most common cause we find. A gap the size of a pencil is enough for insects, rodents, or surface water to get into the casing. We covered this in detail in our guide to [well cap replacement](/blog/well-cap-replacement/).
+**A cracked or unsealed well cap.** This is the single most common cause. A gap the size of a pencil is enough for insects, rodents, or surface water to get into the casing. We covered this in detail in our guide to [well cap replacement](/blog/well-cap-replacement/).
 
 The Washington Department of Health tracks coliform as one of the most frequently detected issues on private well tests statewide, and their guidance on interpreting bacteria results is worth a read if you want the full technical picture: [doh.wa.gov](https://doh.wa.gov/community-and-environment/drinking-water).
 
 ## Two Wells, Two Very Different Positive Tests
 
-Denise bought a small acreage outside East Wenatchee last fall. The pre-purchase water test came back total coliform positive, E. coli negative. Her real estate agent had seen it before and wasn't worried, but Denise wanted to understand why. A quick wellhead inspection found a hairline crack in the old concrete well cap, right where it met the casing. She had it replaced for $240, shocked the well the same afternoon, and her retest two weeks later came back completely clean. Total cost: under $300, and she closed on the house on schedule.
+Say you're buying a small acreage and the pre-purchase water test comes back total coliform positive, E. coli negative. A quick wellhead inspection turns up a hairline crack in the old concrete well cap, right where it meets the casing. Replacing the cap runs $240, and shocking the well the same afternoon followed by a retest two weeks later is the usual path to a clean result. Total cost: under $300, with no delay to closing.
 
-Tom and Linda's story near Leavenworth went differently. Their well sits about 60 feet from a seasonal creek, and after a wet spring their annual test came back positive for both total coliform and E. coli. They stopped drinking the water immediately and switched to bottled water for the household, then called us the same day. We found the well pit itself was the problem: a buried, unsealed concrete pit that had been standard construction when the well was drilled in the 1980s. Converting it to a proper above-grade wellhead with a pitless adapter ran $2,100, on top of a shock chlorination and retest. Expensive compared to Denise's fix, but it solved a problem that bleach alone never would have touched, since the pit itself was letting creek water in every time it rained.
+Now picture a different well, about 60 feet from a seasonal creek, where an annual test after a wet spring comes back positive for both total coliform and E. coli. The household stops drinking the water immediately, switches to bottled water, and calls a professional the same day. The problem turns out to be the well pit itself: a buried, unsealed concrete pit, standard construction when many wells were drilled in the 1980s. Converting it to a proper above-grade wellhead with a pitless adapter runs $2,100, on top of a shock chlorination and retest. Expensive compared to a cap replacement, but it solves a problem that bleach alone never would touch, since the pit itself lets creek water in every time it rains.
 
-Both households did the right thing: they tested, they took the result seriously, and they matched the fix to the actual cause instead of guessing.
+In both cases the right moves are the same: test, take the result seriously, and match the fix to the actual cause instead of guessing.
 
 ## What to Do in the First 24 Hours After a Positive Result
 
@@ -94,17 +94,17 @@ Don't sit on a positive result while you decide what to do. [Request a free esti
 
 ## Fixing It: Shock Chlorination, Prevention, and When It's Not Enough
 
-For the majority of total coliform positives, especially the kind Denise had, the standard fix is shock chlorination: dosing the well with a strong chlorine solution, letting it sit for 12 to 24 hours, then flushing it out. Done correctly, it costs about $30 in supplies and takes a weekend.
+For the majority of total coliform positives, especially the cracked-cap kind, the standard fix is shock chlorination: dosing the well with a strong chlorine solution, letting it sit for 12 to 24 hours, then flushing it out. Done correctly, it costs about $30 in supplies and takes a weekend.
 
 We've written a full step-by-step walkthrough of the process, including bleach dosing by well depth and exactly how long to wait before retesting, in our guide to [shock chlorination for wells](/blog/well-chlorination-shock/). If you're comfortable with basic wellhead work and the cap isn't damaged, that guide has everything you need.
 
-Shock chlorination is a one-time disinfection, though, not a permanent fix. It kills what's in the water today. It does nothing about a cracked cap, a buried pit, or a septic system too close to the wellhead, the way Tom and Linda's pit was letting creek water in with every storm. If your well tests positive again after a proper shock, you don't have a bacteria problem anymore. You have a pathway problem, and that calls for a physical inspection, not more bleach.
+Shock chlorination is a one-time disinfection, though, not a permanent fix. It kills what's in the water today. It does nothing about a cracked cap, a buried pit, or a septic system too close to the wellhead, the way an unsealed pit lets creek water in with every storm. If your well tests positive again after a proper shock, you don't have a bacteria problem anymore. You have a pathway problem, and that calls for a physical inspection, not more bleach.
 
 For households that want ongoing protection rather than periodic shocking, an ultraviolet disinfection system installed at the point of entry runs $800 to $1,500 installed and treats every gallon that enters the house continuously. We cover how that technology works in our guide to [UV treatment for well water](/blog/uv-treatment-well-water/).
 
 ### Preventing Repeat Positives
 
-Carlos, who lives on a small orchard near Chelan, shocked his well three times over two summers, and it kept coming back positive for total coliform every few months. By the time he called us, he'd spent close to $150 on bleach and test strips with nothing to show for it. A wellhead inspection found the culprit in about ten minutes: a missing vent screen that let rain and insects straight into the casing. A $180 cap and screen replacement, followed by one final shock chlorination, ended it. He hasn't had a positive test in over a year.
+A common pattern: a homeowner shocks the well three times over two summers, and it keeps coming back positive for total coliform every few months. Close to $150 goes to bleach and test strips with nothing to show for it. A wellhead inspection can spot the culprit in about ten minutes: a missing vent screen that lets rain and insects straight into the casing. A $180 cap and screen replacement, followed by one final shock chlorination, is what ends the cycle.
 
 A few habits keep most wells out of this cycle entirely:
 
@@ -125,7 +125,7 @@ Shock chlorination and a wellhead inspection cover most positive coliform result
 - **Anything involves the electrical connections at the wellhead.** The wiring for your pump runs right through that area, and it's not a DIY zone.
 - **You're on a shared well** and need to coordinate testing, treatment, or repairs with other households.
 
-We service wellheads, casings, and treatment systems across Chelan, Douglas, and Grant counties, including repair work tied to contamination issues through our [well pump repair service](/well-pump-repair-wenatchee/). Most wellhead defects that cause repeat coliform positives, cracked caps, bad seals, missing screens, cost far less to fix than the ongoing frustration of a well that never tests clean. [Call (509) 300-5151](tel:+15093005151) and we'll give you a straight answer about what your specific report means and what it'll take to fix it. Estimates are always free, and we're licensed and insured in Washington.
+We service wellheads, casings, and treatment systems across Chelan, Douglas, and Grant counties, including repair work tied to contamination issues through our [well pump repair service](/well-pump-repair-wenatchee/). Most wellhead defects that cause repeat coliform positives, cracked caps, bad seals, missing screens, cost far less to fix than the ongoing frustration of a well that never tests clean. [Call (509) 300-5151](tel:+15093005151) and we'll give you a straight answer about what your specific report means and what it'll take to fix it. Estimates are always free.
 
 ## Frequently Asked Questions
 

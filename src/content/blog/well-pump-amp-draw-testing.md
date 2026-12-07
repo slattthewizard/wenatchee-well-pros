@@ -2,7 +2,7 @@
 title: "Well Pump Amp Draw Testing: What the Readings Actually Mean"
 navTitle: "Well Pump Amp Draw Testing:"
 metaTitle: "Well Pump Amp Draw Testing: What the Readings Mean"
-metaDescription: "A well pump's amp draw can run high or low, and each points to a different problem. Learn what a clamp meter reading tells a technician, and why testing it live is a pro's job."
+metaDescription: "High or low well pump amp draw points to different problems. What a clamp meter reading tells a technician, and why live testing is a pro's job."
 primaryKeyword: "well pump amp draw testing"
 secondaryKeywords: "well pump amp draw, clamp meter well pump test, well pump nameplate amps, high amp draw well pump, low amp draw well pump"
 publishedDate: "2026-08-18"
@@ -17,7 +17,7 @@ faq:
   - question: "Does high amp draw always mean the pump needs to be replaced?"
     answer: "No. High amp draw can mean early motor wear that's still repairable, low supply voltage that has nothing to do with the pump itself, or sediment binding the impellers, none of which necessarily require a new pump. It's a strong signal that something needs attention, but a technician has to combine it with the pump's age, other symptoms, and sometimes a voltage check to tell you whether repair or replacement makes more sense."
   - question: "Why would a well pump have lower amp draw than the nameplate says it should?"
-    answer: "Low amp draw usually means the motor is spinning without a normal load attached to it, most often because a coupling has sheared, an impeller has worn away, or the pump is running dry. The motor sounds like it's working, but it isn't doing the job of moving water, so it pulls less current than it would under a proper load. </content>"
+    answer: "Low amp draw usually means the motor is spinning without a normal load attached to it, most often because a coupling has sheared, an impeller has worn away, or the pump is running dry. The motor sounds like it's working, but it isn't doing the job of moving water, so it pulls less current than it would under a proper load."
 ---
 Your electrician clips a clamp meter around the wire feeding your well pump and reads back a number. Maybe it's 22 amps on a motor rated for 13.2. Maybe it's 4 amps on a motor that should be pulling 11. Either way, that single reading just told a trained technician more about your pump's health than a week of watching the pressure gauge.
 
@@ -43,14 +43,14 @@ We also watch how the reading behaves over a full pump cycle, not just a single 
 
 ## High Amp Draw: What the Reading Usually Means
 
-A reading running noticeably above nameplate almost always means the motor is working harder than it should to do the same job. A few causes show up again and again on service calls across the valley.
+A reading running noticeably above nameplate almost always means the motor is working harder than it should to do the same job. A few causes show up again and again.
 
 - **Worn motor bearings or degrading windings.** As a motor ages, mechanical friction increases and winding insulation breaks down, both of which raise the current needed to spin the shaft.
 - **Sand, mineral scale, or debris binding the impellers.** North Central Washington's sediment-prone wells load the pump end with grit that makes the motor strain to turn it.
 - **Low supply voltage.** A sagging line, an undersized wire run, or a struggling transformer at the pole forces the motor to draw more current to make up the difference in power.
 - **A worn check valve or plumbing restriction downstream**, which makes the motor push against more resistance than it was sized for.
 
-Dale, who runs a small orchard outside Cashmere, called us after his summer power bill jumped and his pressure seemed a touch weaker than normal, nothing dramatic enough to worry him on its own. Our tech clamped the feed wire and found the motor pulling 19 amps against a 13.2 nameplate rating, about 44 percent over spec. That pattern almost always means a motor on its way out, even with no other symptoms yet. Dale opted to replace the pump proactively for $2,950 rather than wait for it to fail during harvest irrigation, when losing water for even a day would have cost him more than the pump itself.
+Say a summer power bill jumps and the pressure seems a touch weaker than normal, nothing dramatic enough to worry about on its own. A clamp on the feed wire finds the motor pulling 19 amps against a 13.2 nameplate rating, about 44 percent over spec. That pattern often means a motor on its way out, even with no other symptoms yet. Replacing the pump proactively at $2,950 can beat waiting for it to fail during harvest irrigation, when losing water for even a day could cost more than the pump itself.
 
 High amp draw is also the mechanism behind a lot of breaker trips. A motor straining hard enough eventually crosses the breaker's rated threshold and shuts itself down. We cover that specific failure pattern, along with six other causes of a tripping breaker, in our guide to [a well pump tripping the breaker](/blog/well-pump-tripping-breaker/), which is worth reading if your panel is the thing actually flipping.
 
@@ -63,9 +63,9 @@ A reading sitting below nameplate sounds like good news, and sometimes it is not
 - **A pump running dry**, spinning with no water to move, which removes the resistance water normally provides against the impellers.
 - **A failing start or run capacitor** that lets the motor spin but never lets it reach full working speed or torque.
 
-Priya, out toward Leavenworth, called us when her pressure dropped to almost nothing but the pump still sounded like it was running normally, no unusual noise, no tripped breaker. An amp draw test read 4.8 amps against an 11-amp nameplate rating, well under half of what the motor should have been pulling. That reading told our tech the problem was mechanical before the pump ever came out of the ground, and sure enough, the shaft coupling had sheared.
+Picture a pump where pressure drops to almost nothing but the pump still sounds like it's running normally, no unusual noise, no tripped breaker. An amp draw test reads 4.8 amps against an 11-amp nameplate rating, well under half of what the motor should be pulling. That reading says the problem is mechanical before the pump ever comes out of the ground, and a sheared shaft coupling is a likely culprit.
 
-Repair ran $1,650, a straightforward fix once the actual fault was identified, instead of the guesswork that can burn a service visit chasing the wrong part.
+Repair at $1,650 is a straightforward fix once the actual fault is identified, instead of the guesswork that can burn a service visit chasing the wrong part.
 
 ## Reading Well Pump Amp Draw Numbers at a Glance
 
@@ -87,7 +87,7 @@ Everything above explains what a reading means once it's in hand. Getting that r
 
 A well pump circuit runs on 230 volts, and testing it live means the panel is open, the wiring is exposed, and the meter is clamped around a conductor while current is flowing. That's a different risk category than checking a breaker or listening for a hum from a safe distance. A slip with a clamp meter near a live 230-volt connection, especially in a damp pump house, can be fatal.
 
-Walt, who irrigates a few acres near Quincy, wanted to save the service call and borrow a clamp meter from a friend at work. His pump house sits at the edge of an irrigation line, and the concrete floor was still wet from a line that had been running that morning. Our dispatcher talked him out of it on the phone before he opened the panel, since a wet floor and a live 230-volt circuit is exactly the combination that turns a $150 service call into an emergency room visit. He waited the extra day for a tech to do it safely, and the test found a bad start capacitor, a $260 fix.
+Here's a tempting scenario: you want to save the service call and borrow a clamp meter from a friend at work. The pump house sits at the edge of an irrigation line, and the concrete floor is still wet from a line that ran that morning. A wet floor and a live 230-volt circuit is exactly the combination that turns a $150 service call into an emergency room visit. Waiting an extra day for a tech to do it safely is the better call, and the test might turn up something as simple as a bad start capacitor, a $260 fix.
 
 A few specific reasons this test stays off the DIY list:
 
@@ -96,7 +96,7 @@ A few specific reasons this test stays off the DIY list:
 - **Misreading a number leads to the wrong fix.** Swapping a capacitor when the real problem is a sheared coupling wastes money and delays the actual repair.
 - **Any work on the wiring going down into the well itself is well past amp testing**, and firmly a licensed job.
 
-The EPA's guidance for private well owners is direct about leaving well system electrical work to licensed professionals, and that's the standard we hold ourselves to on every call: [epa.gov/privatewells](https://www.epa.gov/privatewells). If you want the reading without the risk, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) carries the meters and the training to take it safely and tell you what it means the same visit.
+The EPA's guidance for private well owners is direct about leaving well system electrical work to licensed professionals, and that's the standard we hold ourselves to on every call: [epa.gov/privatewells](https://www.epa.gov/privatewells). If you want the reading without the risk, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can take the reading safely and tell you what it means the same visit.
 
 ## What Happens After the Test
 
@@ -123,4 +123,3 @@ No. High amp draw can mean early motor wear that's still repairable, low supply 
 ### Why would a well pump have lower amp draw than the nameplate says it should?
 
 Low amp draw usually means the motor is spinning without a normal load attached to it, most often because a coupling has sheared, an impeller has worn away, or the pump is running dry. The motor sounds like it's working, but it isn't doing the job of moving water, so it pulls less current than it would under a proper load.
-</content>

@@ -23,7 +23,7 @@ An uninsulated pump house in the Wenatchee Valley can drop below freezing in und
 
 If you live on a private well out here, you already know our winters don't mess around. Cashmere hit 9 below in the December 2022 cold snap. Quincy and Moses Lake sit out on open flats where the wind strips heat off a small building fast. The good news is that pump house insulation is one of the cheapest, highest-payoff projects a well owner can do. Most setups can be properly insulated for $150 to $600 in materials, and a weekend of work.
 
-This guide covers what your pump house actually needs to stay above freezing, which insulation materials work best, when insulation alone isn't enough, what it all costs, and the mistakes we see every winter that undo good work. If your gear already froze and you're standing in a cold pump house right now, skip the reading and [call us at (509) 300-5151](tel:+15093005151). We run 24/7 emergency well service across Chelan, Douglas, and Grant counties.
+This guide covers what your pump house actually needs to stay above freezing, which insulation materials work best, when insulation alone isn't enough, what it all costs, and the mistakes that undo good work. If your gear already froze and you're standing in a cold pump house right now, skip the reading and [call us at (509) 300-5151](tel:+15093005151). We run 24/7 emergency well service across Chelan, Douglas, and Grant counties.
 
 ## Why Pump Houses Freeze in North Central Washington
 
@@ -89,7 +89,7 @@ In a typical Wenatchee or East Wenatchee winter, a tight, well-insulated pump ho
 
 **The classic heat lamp.** A 250-watt heat lamp works, and half the pump houses in the valley have one. The problem is the single point of failure. Here's how that goes wrong.
 
-Ray, who runs a small orchard outside Quincy, had a heat lamp that had kept his pump house safe for 11 winters. The bulb burned out on January 14th. He didn't know until January 16th, when his pressure gauge, switch, and 4 feet of one-inch pipe had all split. The repair came to $1,180, plus two days hauling water for his house and shop. A $35 thermostat heater with a pilot light he could see from the kitchen window now backs up the lamp.
+A heat lamp can keep a pump house safe for years and then fail silently: the bulb burns out, nobody notices for two days, and by then the pressure gauge, the switch, and a few feet of pipe have split. A $35 thermostat heater with a pilot light you can see from the house is cheap insurance as a backup.
 
 If you do use a lamp, use two bulbs on separate fixtures, or add a remote thermometer that alerts your phone. A $25 WiFi sensor is the cheapest well insurance you'll ever buy.
 
@@ -109,23 +109,23 @@ Here's the math that should settle any hesitation. Compare prevention against wh
 | Replace freeze-cracked pressure tank | $800 - $2,000 |
 | Burst pipe floods pump house, pump motor damage | $1,500 - $4,000+ |
 
-A full freeze event commonly hits two or three of those bottom lines at once. We've written up freeze-damaged systems over $5,000 when a split line ran all night and drowned the electrical. Meanwhile the entire prevention package, insulation, heat, and monitoring, usually lands under $600 if you do the labor yourself.
+A full freeze event commonly hits two or three of those bottom lines at once. Freeze-damaged systems can run over $5,000 when a split line runs all night and drowns the electrical. Meanwhile the entire prevention package, insulation, heat, and monitoring, usually lands under $600 if you do the labor yourself.
 
-Marcy in Leavenworth learned the price difference the hard way two winters ago. Her pump house looked insulated, old fiberglass batts stapled up in the 80s. Mice had hollowed out the bottom two feet of every wall cavity. When it hit minus 8 over Christmas, her pressure tank tee and switch froze and cracked. Total bill: $1,420, on a holiday emergency rate. The following spring she spent $380 on foam board and a small heater. Last winter, the remote sensor in her pump house never read below 38.
+Picture a pump house that looks insulated, with old fiberglass batts stapled up in the 80s. Mice have hollowed out the bottom two feet of every wall cavity. When it hits minus 8 over Christmas, the pressure tank tee and switch freeze and crack, and the bill is $1,420 on a holiday emergency rate. The following spring, $380 on foam board and a small heater fixes the cause, and a remote sensor in the pump house never reads below 38 the next winter.
 
 Already past prevention and into damage? Our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) handles freeze damage all winter, and if the tank took the hit, we do [pressure tank replacement](/pressure-tank-replacement-wenatchee/) too, usually same-day. Frozen solid right now with no water? [Call (509) 300-5151](tel:+15093005151), we answer around the clock.
 
 ## Five Mistakes That Undo Good Pump House Insulation
 
-We inspect a lot of pump houses between October and March. The same five problems show up over and over.
+The same five problems show up over and over in pump houses between October and March.
 
 **1. Insulating the walls and skipping the roof.** Warm air rises and leaves through an uninsulated roof like a chimney. If you only have budget for one surface, do the ceiling.
 
 **2. Sealing the building so tight the equipment can't breathe, in summer.** A pump house needs to be tight in winter but ventilated in summer, or condensation rusts your tank and fittings. Install a closable vent. Shut it in November, open it in April. Put it on your fall list along with the rest of our [well winterization checklist](/blog/winterize-well-pump/).
 
-**3. Ignoring rodents.** Mice destroy fiberglass, chew heat tape, and pack nesting material against heat lamps. Carl in East Wenatchee found that out when his heat tape failed in February. Mice had stripped the jacket off an 8-inch section. Steel wool and foam in every gap, and check inside twice a winter.
+**3. Ignoring rodents.** Mice destroy fiberglass, chew heat tape, and pack nesting material against heat lamps. A heat tape that fails mid-winter often turns out to have a section where mice stripped the jacket. Steel wool and foam in every gap, and check inside twice a winter.
 
-**4. Leaving the door loose.** Weatherstrip it, insulate it, latch it. A door that blows open on a windy night defeats the whole building. We've seen exactly that cause a freeze-up on a property near Chelan where everything else was done right.
+**4. Leaving the door loose.** Weatherstrip it, insulate it, latch it. A door that blows open on a windy night defeats the whole building. That alone can cause a freeze-up even where everything else was done right.
 
 **5. No monitoring.** You can't see cold. A $25 wireless thermometer on a shelf in the pump house tells you the system is working, and warns you the night it isn't. Pair it with a phone alert set at 36 degrees and you'll always have a few hours to react.
 

@@ -35,7 +35,7 @@ A few local patterns show up again and again:
 - **Orchard country wells** near Cashmere and Quincy can see manganese levels shift with the season as irrigation draws down the water table and pulls from different zones of the aquifer.
 - **Older wells with degrading casings** can pick up extra manganese and iron together as steel corrodes.
 
-Ed and Priscilla in Leavenworth called us because their coffee maker had turned black inside within a year of installation, and their white bathtub had a gray-black ring no cleaner would touch. A lab panel showed 0.38 ppm manganese, well above the 0.05 ppm staining threshold. Nothing was wrong with their well or pump. It was simply their aquifer. An air-injection filter solved it for $2,600 installed, and their coffee maker has stayed clean since.
+A common pattern: a coffee maker turns black inside within a year of installation, and a white bathtub has a gray-black ring no cleaner will touch. A lab panel shows 0.38 ppm manganese, well above the 0.05 ppm staining threshold. Nothing is wrong with the well or pump. It is simply the aquifer. An air-injection filter solves it for $2,600 installed, and the coffee maker stays clean.
 
 ## Manganese vs. Iron in Well Water: Telling the Two Apart
 
@@ -61,7 +61,7 @@ The Washington Department of Health tracks private well water quality guidance a
 
 Manganese treatment systems are sized around your actual numbers: manganese concentration, pH, hardness, and whether iron or sulfur is riding along. Guessing wastes money fast.
 
-Theresa in Chelan bought a $350 online water softener after noticing black rings in her sinks, assuming "softener fixes everything." It didn't touch the problem, because her manganese was at 0.6 ppm, too high for a softener to handle reliably before the resin fouls. A $175 lab panel finally told her what she needed to know: manganese and moderate hardness both present, calling for a dedicated oxidizing filter ahead of her softener. The correct system ran $2,900 installed, and it's worked ever since. Had she tested first, she'd have saved the $350 detour entirely.
+Say you notice black rings in your sinks, buy a $350 online water softener, and assume "softener fixes everything." It won't touch the problem if your manganese is at 0.6 ppm, too high for a softener to handle reliably before the resin fouls. A $175 lab panel would have told you what you needed to know: manganese and moderate hardness both present, calling for a dedicated oxidizing filter ahead of the softener. The correct system runs $2,900 installed. Test first and you skip the $350 detour entirely.
 
 A proper lab panel for manganese should also check iron, hardness, pH, and total dissolved solids, since treatment for one mineral often needs to account for the others. If your water has ever smelled off along with the staining, read our post on [why well water smells like rotten eggs](/blog/well-water-smells-rotten-eggs/), since sulfur bacteria sometimes tag along with manganese in the same wells.
 
@@ -69,7 +69,7 @@ Not sure where to start? [Call us at (509) 300-5151](tel:+15093005151) and we'll
 
 ## Manganese Treatment Options and What They Cost
 
-Once you know your numbers, treatment for manganese in well water follows a predictable path. Here's what we're installing across Chelan, Douglas, and Grant counties in 2026, along with rough cost ranges.
+Once you know your numbers, treatment for manganese in well water follows a predictable path. Here are the common options across Chelan, Douglas, and Grant counties in 2026, along with rough cost ranges.
 
 | Treatment | Best For | Manganese Range | Installed Cost | Annual Upkeep |
 |---|---|---|---|---|
@@ -79,7 +79,7 @@ Once you know your numbers, treatment for manganese in well water follows a pred
 | Chlorination plus filtration | High manganese or bacterial buildup | 3+ ppm | $3,200 to $5,500 | $150 to $300 |
 | Reverse osmosis (point of use) | Drinking/cooking water only | Any, at the tap | $800 to $1,800 | $100 to $150 in filters |
 
-A few notes from jobs we've run:
+A few notes on those options:
 
 **Softeners help a little, not much.** They can pull out small amounts of manganese along with hardness, but manganese fouls the resin faster than calcium does. If your test shows more than about 0.1 to 0.2 ppm, plan on a dedicated filter ahead of the softener.
 
@@ -102,7 +102,7 @@ Watch for these combinations:
 - **Staining plus dropping pressure or a pump that runs longer than it used to.** Mineral scale can build up inside a pump or foul a pressure tank's bladder over time. Our [pressure tank replacement service](/pressure-tank-replacement-wenatchee/) team can tell you whether scale is the culprit.
 - **Any of the above plus a pump that's tripping breakers or humming without starting.** That's an electrical or mechanical issue, not a water chemistry one, and it needs a licensed hand.
 
-Randy in Moses Lake ignored black rings in his tub for the better part of a year, chalking it up to "just the well water out here." When his pressure started dropping too, we pulled the pump and found manganese scale caked around the intake screen, choking flow and forcing the motor to work overtime. A $2,400 iron-manganese filter installed six months earlier would have prevented it. Instead he paid for that filter plus a $1,900 pump repair on the same visit, because he let staining and pressure loss sit side by side without connecting the dots.
+Say you ignore black rings in your tub for the better part of a year, chalking it up to "just the well water out here." Then pressure starts dropping too. Pulling the pump could reveal manganese scale caked around the intake screen, choking flow and forcing the motor to work overtime. A $2,400 iron-manganese filter installed earlier might have prevented it. Instead you pay for that filter plus a $1,900 pump repair, because staining and pressure loss sat side by side without anyone connecting the dots.
 
 That's the pattern worth remembering: manganese staining by itself is rarely an emergency, but ignored long enough, it can quietly wear down pumps and tanks until it becomes one. If your pump's behavior has started to change, our guide on [signs a well pump is failing](/blog/signs-well-pump-failing/) is worth a read before it turns into a Saturday morning no-water call. And a safety reminder: checking a breaker or looking at a stained fixture is fine DIY territory, but anything involving the pressure switch wiring, control box, or wellhead itself should go to a licensed well professional. Those circuits carry 240 volts and don't leave room for guesswork.
 

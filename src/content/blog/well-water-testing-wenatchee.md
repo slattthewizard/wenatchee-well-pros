@@ -47,7 +47,7 @@ This is the number one test, every year, no exceptions. Total coliform bacteria 
 
 ### Nitrates
 
-The EPA limit is 10 milligrams per liter. High nitrates are especially dangerous for infants and pregnant women, and you can't taste them at any level. If you live near active farmland, an old orchard, or you're on a smaller lot with neighboring septic systems, test annually. Karen in Cashmere learned this the hard way. Her well sat downhill from a fertilized pear block, and her first-ever nitrate test came back at 12 mg/L after 9 years of drinking the water. A reverse osmosis unit at the kitchen sink fixed the drinking water side for about $450 installed.
+The EPA limit is 10 milligrams per liter. High nitrates are especially dangerous for infants and pregnant women, and you can't taste them at any level. If you live near active farmland, an old orchard, or you're on a smaller lot with neighboring septic systems, test annually. Picture a well downhill from a fertilized pear block, where the first-ever nitrate test comes back at 12 mg/L after 9 years of drinking the water. A reverse osmosis unit at the kitchen sink can fix the drinking water side for about $450 installed.
 
 ### Arsenic
 
@@ -86,7 +86,7 @@ Most well owners around Wenatchee test once, when they buy the house, and never 
 
 One more habit worth building: keep your results. Write the date on every lab report and stick them all in one folder. A single test tells you where you stand today, but five years of results tell you which direction your water is heading. A nitrate level creeping from 3 to 6 to 8 mg/L is still legal the whole time, but the trend says you've got a problem coming, and catching it early gives you cheap options.
 
-Spring runoff deserves special mention here. Dale out in Quincy had perfect bacteria tests for 6 straight years. Then a wet March in 2024 pushed snowmelt right over his low wellhead, and his April sample came back positive for coliform. One round of shock chlorination and a raised, sealed well cap solved it, and his retest 10 days later was clean. If that ever happens to you, our guide to [shock chlorinating a well](/blog/well-chlorination-shock/) walks through the whole process.
+Spring runoff deserves special mention here. Say a well has perfect bacteria tests for 6 straight years. Then a wet March pushes snowmelt right over a low wellhead, and the April sample comes back positive for coliform. One round of shock chlorination and a raised, sealed well cap can solve it, with a clean retest 10 days later. If that ever happens to you, our guide to [shock chlorinating a well](/blog/well-chlorination-shock/) walks through the whole process.
 
 The takeaway: bacteria results aren't permanent. A clean test is a snapshot, which is exactly why the annual schedule matters. Got a result you don't understand, or water that suddenly seems off? Call us at [(509) 300-5151](tel:+15093005151) and we'll talk it through, no charge.
 
@@ -117,7 +117,7 @@ First, don't panic, and don't immediately buy a $3,000 treatment system from who
 
 **Step three: match the treatment to the contaminant.** Nitrates and arsenic don't boil out. In fact, boiling concentrates them. Nitrates typically call for reverse osmosis at the tap, around $300 to $600 installed. Arsenic needs RO or a specialized adsorption media system, roughly $400 to $2,500 depending on whether you treat one tap or the whole house. Bacteria that keeps coming back may call for UV disinfection, usually $800 to $1,500 installed.
 
-Marcus in East Wenatchee ran into this during a home purchase last fall. The lender-required panel on a 1970s home above the old orchard benches came back at 15 ppb arsenic, 5 over the EPA limit. Instead of walking away, he negotiated a $1,800 credit at closing and installed a whole-house arsenic system for $2,200. Water now tests at under 2 ppb. If you're well shopping, our [well inspection guide for home buyers](/blog/well-inspection-buying-home/) covers what to check before you sign anything.
+This can come up during a home purchase. Say the lender-required panel on a 1970s home above the old orchard benches comes back at 15 ppb arsenic, 5 over the EPA limit. Instead of walking away, a buyer can negotiate a $1,800 credit at closing and install a whole-house arsenic system for $2,200. If you're well shopping, our [well inspection guide for home buyers](/blog/well-inspection-buying-home/) covers what to check before you sign anything.
 
 The EPA's private well pages at [epa.gov/privatewells](https://www.epa.gov/privatewells) are a good neutral reference for contaminant limits and treatment options.
 
@@ -127,7 +127,7 @@ Here's something most testing guides skip: your water quality and your well hard
 
 Sudden sand or grit in a sample often isn't a water problem at all. It can mean a failing pump riding low in the well, a worn pump screen, or a casing breach letting sediment in. That same grit then sandblasts your pump impellers and shortens pump life by years. If your water turned gritty or cloudy recently, get the [well pump checked out](/well-pump-repair-wenatchee/) before the abrasion does real damage.
 
-Water chemistry works on your equipment too. Hard, iron-heavy water scales up pressure tank fittings, pressure switches, and check valves. Acidic water corrodes them. We replace a lot of 8-year-old components in this valley that should've lasted 15. If your tank is short cycling or waterlogged on top of a water quality issue, our [pressure tank service](/pressure-tank-replacement-wenatchee/) page covers what replacement involves.
+Water chemistry works on your equipment too. Hard, iron-heavy water scales up pressure tank fittings, pressure switches, and check valves. Acidic water corrodes them. Components in this valley can fail at 8 years when they should've lasted 15. If your tank is short cycling or waterlogged on top of a water quality issue, our [pressure tank service](/pressure-tank-replacement-wenatchee/) page covers what replacement involves.
 
 That's why we recommend pairing your annual water test with a quick equipment once-over. Takes an hour, catches small problems while they're still cheap. Want both knocked out in one visit? [Schedule a free estimate](/#contact) and we'll set it up.
 

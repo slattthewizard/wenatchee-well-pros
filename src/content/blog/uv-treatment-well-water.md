@@ -31,9 +31,9 @@ Private wells in Chelan, Douglas, and Grant counties deal with a specific set of
 
 The result is predictable. A well that tests clean in February can test positive for total coliform in May. The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water) recommends testing private wells for bacteria at least once a year, and after any flooding or work on the well. Most folks don't.
 
-Marcy in Cashmere learned this the hard way. She bought a 1970s orchard house in 2024 and the well tested positive for total coliform that first spring. She shock chlorinated it herself, about $40 in supplies and a full weekend of work. The retest came back clean. Then the August test came back positive again. After the second shock treatment failed to hold through fall, she had us install a UV system for $1,450. Every test since has been clean.
+Here's how it often goes. Say you buy a 1970s orchard house and the well tests positive for total coliform that first spring. You shock chlorinate it yourself, about $40 in supplies and a full weekend of work. The retest comes back clean. Then the August test comes back positive again. After a second shock treatment fails to hold through fall, a UV system at around $1,450 ends the cycle.
 
-That's the pattern we see constantly. Shock chlorination kills what's in the well today. It does nothing about what seeps in next week. UV treats every gallon, every day.
+That's a common pattern. Shock chlorination kills what's in the well today. It does nothing about what seeps in next week. UV treats every gallon, every day.
 
 If your well has already tested positive and you're not sure what to do next, [call us at (509) 300-5151](tel:+15093005151). We'll talk you through your options for free, no pressure.
 
@@ -100,7 +100,7 @@ Compare that to the alternatives. Shock chlorination runs $200 to $400 per profe
 
 Here's the dirty secret of UV treatment. The light has to actually reach the organisms. If your water carries sediment, iron staining, or cloudiness, particles shadow the bacteria and the UV passes right by them. The industry calls this UV transmittance, and it's the single biggest reason UV systems fail in the field.
 
-The Hendersons in Quincy found this out four months after installing a UV unit themselves. They skipped the sediment prefilter to save $200. Fine silt from their well coated the quartz sleeve in a gray film, and the lamp behind it might as well have been off. Their follow-up bacteria test came back positive even though the system showed green lights across the board. We pulled the sleeve, cleaned it, added a 5-micron prefilter ahead of the unit, and the next test was clean. Total fix: $180 service call plus $260 for the filter setup.
+A typical failure looks like this. Say you install a UV unit yourself and skip the sediment prefilter to save $200. Four months later, fine silt from the well has coated the quartz sleeve in a gray film, and the lamp behind it might as well be off. A follow-up bacteria test comes back positive even though the system shows green lights across the board. The fix is to clean the sleeve and add a 5-micron prefilter ahead of the unit, about $180 for a service call plus $260 for the filter setup.
 
 The rule of thumb for water entering a UV chamber:
 
@@ -121,7 +121,7 @@ Shock chlorination is a one-time event. You flood the well and plumbing with a s
 
 UV is continuous protection. It's the right move when contamination keeps coming back, when the source of bacteria can't be fixed, or when you simply want every gallon disinfected without thinking about it.
 
-A quick story that shows the difference. Gary has a cabin near Leavenworth on a shallow 60-foot well, maybe 200 yards from a seasonal creek. Every June, snowmelt raised the water table and his well tested positive like clockwork. He shocked it three years running, about $250 a year paying someone to do it, and it never held past mid-summer. The geology was the problem, and you can't chlorinate geology. A $1,600 UV system with prefilter ended the cycle. Three clean Junes since.
+A quick scenario that shows the difference. Picture a cabin on a shallow 60-foot well, maybe 200 yards from a seasonal creek. Every June, snowmelt raises the water table and the well tests positive like clockwork. Shocking it three years running, about $250 a year to have someone do it, never holds past mid-summer. The geology is the problem, and you can't chlorinate geology. A $1,600 UV system with prefilter ends the cycle.
 
 The decision tree is honestly pretty simple:
 
@@ -135,7 +135,7 @@ That third one isn't a wait-a-week situation. If you've got E. coli or you've su
 
 Good news first. UV is about the lowest-maintenance treatment equipment you can own. There's no salt to haul, no media to replace, no chemicals to mix. The full annual routine takes most people under an hour.
 
-Here's the yearly checklist we give customers:
+Here's the yearly checklist:
 
 - **Replace the lamp every 12 months.** Even if it still lights up. Write the date on the unit with a marker.
 - **Clean the quartz sleeve when you change the lamp.** A soft cloth and a little vinegar removes mineral film. Handle it with gloves, skin oils etch into hot quartz.
@@ -147,7 +147,7 @@ Two warnings worth repeating. First, UV systems need constant power. If your pum
 
 One safety note since these units are hardwired or plugged in near water: lamp and sleeve swaps are fine for a homeowner with the power off. Anything involving the wiring, the solenoid valve, or plumbing modifications belongs to a pro. The repair bill for a flooded pump house wipes out years of DIY savings.
 
-If you're weighing UV against other options, or your bacteria problem might really be a well construction problem, we're happy to look at your test results and shoot straight with you. [Set up a free consult](/#contact), or just call. We've installed these systems from Cashmere to Moses Lake and we know what works in this valley's water.
+If you're weighing UV against other options, or your bacteria problem might really be a well construction problem, we're happy to look at your test results and shoot straight with you. [Set up a free consult](/#contact), or just call.
 
 ## Frequently Asked Questions
 

@@ -17,17 +17,17 @@ faq:
   - question: "Will a whole-house filter solve my sediment problem?"
     answer: "It will keep grit out of your fixtures and appliances, and for light silt that's often enough. But the filter sits in your house, downstream of the pump, so it does nothing to protect the pump itself. If sand is coming in heavy, you need to fix the source in the well first and use the filter as backup."
   - question: "How much does it cost to fix sediment in well water?"
-    answer: "It ranges from about $150 for a simple spin-down filter to $8,000 or more for a well liner, which is why diagnosis matters so much. The most common fixes we do locally, raising a pump or adding filtration, land between $400 and $900. A proper diagnosis with a water level check tells you which end of that range you're on before you spend anything."
+    answer: "It ranges from about $150 for a simple spin-down filter to $8,000 or more for a well liner, which is why diagnosis matters so much. The most common fixes, raising a pump or adding filtration, land between $400 and $900. A proper diagnosis with a water level check tells you which end of that range you're on before you spend anything."
 ---
 Lift the lid on your toilet tank. If there's a layer of sand or brown sludge sitting on the bottom, your well just sent you a message, and it's worth listening to.
 
-Sediment in well water is one of the most common calls we get in the Wenatchee Valley, and almost nobody's first guess about the cause turns out to be right. The good news is that grit in your water always has a findable source. It might be a worn pump, a dropping water table, a failing well screen, or just a pump that's hung too low in the casing. Each one has a different fix, and the price difference between them is huge.
+Sediment in well water is one of the most common well problems in the Wenatchee Valley, and almost nobody's first guess about the cause turns out to be right. The good news is that grit in your water always has a findable source. It might be a worn pump, a dropping water table, a failing well screen, or just a pump that's hung too low in the casing. Each one has a different fix, and the price difference between them is huge.
 
 In this guide we'll walk through where the sediment actually comes from, how to narrow down the source from your kitchen sink, what it's quietly doing to your pump and appliances, and what each fix costs in North Central Washington. By the end you'll know whether you're looking at a $200 filter or a real well problem.
 
 ## Where Sediment in Well Water Comes From
 
-Every well pulls water out of the ground, and the ground around here is full of sand, silt, and glacial gravel. A healthy well system keeps almost all of it out. When sediment shows up at your faucets, one of the barriers has failed. Here are the usual suspects, roughly in the order we find them.
+Every well pulls water out of the ground, and the ground around here is full of sand, silt, and glacial gravel. A healthy well system keeps almost all of it out. When sediment shows up at your faucets, one of the barriers has failed. Here are the usual suspects.
 
 ### The pump is sitting too close to the bottom
 
@@ -71,7 +71,7 @@ Here's the part most homeowners underestimate. Sediment isn't just ugly. It's an
 
 Sand acts like liquid sandpaper inside a submersible pump. It wears the impellers, scores the shaft seal, and shortens the motor's life. A pump that should run 15 years can die in 4 or 5 when it's pumping sand. It also packs into pressure tank fittings, jams pressure switch ports, clogs faucet aerators, and shreds the guts of your dishwasher and washing machine valves.
 
-Marcy in Quincy is the example we use most. She noticed grit in her bathtub in March and figured she'd deal with it after harvest. By September her pump was short cycling, and by October it was dead. The sand had chewed through the impellers and the worn pump overheated. A $35 jar test and a $450 pump raise in the spring turned into a $3,100 pump replacement in the fall. The sand also took out her pressure switch on the way, which is a classic combination we see constantly. If your system is already clicking on and off rapidly, read up on [well pump short cycling](/blog/well-pump-short-cycling/) because the two problems feed each other.
+A common pattern: you notice grit in the bathtub in March and figure you'll deal with it after harvest. By September the pump is short cycling, and by October it's dead. The sand has chewed through the impellers and the worn pump overheated. A $35 jar test and a $450 pump raise in the spring turn into a $3,100 pump replacement in the fall. The sand can take out the pressure switch on the way, too. If your system is already clicking on and off rapidly, read up on [well pump short cycling](/blog/well-pump-short-cycling/) because the two problems feed each other.
 
 The lesson is simple. Sediment problems get more expensive the longer they run. Catch it early and you're usually fixing a placement or filtration issue. Catch it late and you're buying a pump.
 
@@ -96,7 +96,7 @@ A few notes on those options.
 
 **Filters treat the symptom, not the cause.** A spin-down filter ahead of your pressure tank is a great tool, and for light silt it may be all you ever need. But a filter can't protect the pump, because the pump sits upstream of it, down in the well. If sand is coming in heavy, filtering at the house just means you're changing cartridges every two weeks while the pump grinds itself down. We compare the options in our guide to [well water filtration systems](/blog/well-water-filtration-systems/).
 
-**Raising the pump is the unsung hero.** Glenn, up the Icicle outside Leavenworth, had a 240-foot well with the pump set at 232 feet. Forty years of silt had built the bottom up to around 225. His pump was literally hanging in the mud. We raised it 20 feet, flushed the system, and his water cleared in two days. Total bill: $640. He'd been quoted a new well by someone who never measured the water level.
+**Raising the pump is the unsung hero.** Picture a 240-foot well with the pump set at 232 feet. Forty years of silt have built the bottom up to around 225, so the pump is literally hanging in the mud. Raising it 20 feet and flushing the system can clear the water in a couple of days, for around $640. Compare that to a new-well quote from someone who never measured the water level.
 
 **Pump replacement makes sense when the pump caused the problem.** If the sediment is metal from worn impellers, or the pump is past 12 to 15 years old and struggling, replacing it fixes the grit and the looming failure in one visit. See our [well pump replacement service](/well-pump-replacement-wenatchee/) for what's included, and check current pricing on our [well pump cost page](/well-pump-cost/).
 
@@ -114,7 +114,7 @@ Keep a log. Write down the date any time the water looks, smells, or tastes diff
 
 And if you have a sediment filter, actually change it. A loaded filter drops your pressure, strains the pump, and can split and dump everything it caught back into your pipes.
 
-Last fall, Dave and Carrie in East Wenatchee bought a 1990s home on a private well. Their inspection had skipped the well entirely. Six weeks in, sediment showed up, and a camera inspection found a corroded screen section. The repair ran $4,200, money they could have negotiated off the purchase price if anyone had looked. If you're buying rural property, our post on [well inspections when buying a home](/blog/well-inspection-buying-home/) could save you that exact headache.
+Say you buy a 1990s home on a private well and the inspection skips the well entirely. Six weeks in, sediment shows up, and a camera inspection finds a corroded screen section. The repair runs $4,200, money you could have negotiated off the purchase price if anyone had looked. If you're buying rural property, our post on [well inspections when buying a home](/blog/well-inspection-buying-home/) could save you that exact headache.
 
 Cloudy water doesn't fix itself, and every day of sand through the pump is wear you can't undo. [Get a free diagnosis on your sediment problem](/#contact), or call [(509) 300-5151](tel:+15093005151). We serve Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake, and we'll give you straight answers and real numbers before any work starts.
 
@@ -134,4 +134,4 @@ It will keep grit out of your fixtures and appliances, and for light silt that's
 
 ### How much does it cost to fix sediment in well water?
 
-It ranges from about $150 for a simple spin-down filter to $8,000 or more for a well liner, which is why diagnosis matters so much. The most common fixes we do locally, raising a pump or adding filtration, land between $400 and $900. A proper diagnosis with a water level check tells you which end of that range you're on before you spend anything.
+It ranges from about $150 for a simple spin-down filter to $8,000 or more for a well liner, which is why diagnosis matters so much. The most common fixes, raising a pump or adding filtration, land between $400 and $900. A proper diagnosis with a water level check tells you which end of that range you're on before you spend anything.

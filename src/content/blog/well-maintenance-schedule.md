@@ -7,7 +7,7 @@ primaryKeyword: "well maintenance schedule"
 secondaryKeywords: "well maintenance checklist, annual well inspection, well pump maintenance, private well maintenance, how often to service a well"
 publishedDate: "2026-07-04"
 tag: "Maintenance"
-subtitle: "Last winter we ran 41 emergency no-water calls between Thanksgiving and Valentine's Day. By our count, at least 30 of them were preventable. Nobody wakes up thinking about their well."
+subtitle: "Most winter no-water emergencies trace back to a problem a simple check would have caught. Nobody wakes up thinking about their well."
 canonical: "https://wenatcheewellpros.com/blog/well-maintenance-schedule/"
 faq:
   - question: "How often should a private well be professionally inspected?"
@@ -19,7 +19,7 @@ faq:
   - question: "Will regular maintenance really make my well pump last longer?"
     answer: "Yes, and the effect is bigger than most owners expect. The top pump killers, short cycling from a waterlogged tank, running dry, and sediment wear, all show warning signs months in advance. A pump that might die at year 8 in a neglected system routinely reaches 15 years in a maintained one. You're not babying the pump, you're just removing the things that kill it early."
 ---
-Last winter we ran 41 emergency no-water calls between Thanksgiving and Valentine's Day. By our count, at least 30 of them were preventable.
+Most winter no-water emergencies trace back to a problem a simple check would have caught.
 
 Nobody wakes up thinking about their well. It sits out there in the pump house doing its job, year after year, and that's exactly why it gets ignored. But a simple well maintenance schedule, the kind you can tape to the inside of a kitchen cabinet, catches almost every major well problem while it's still a $200 fix instead of a $4,000 replacement.
 
@@ -27,11 +27,11 @@ This guide lays out the whole thing. You'll get a five-minute monthly walk-throu
 
 ## Why a Well Maintenance Schedule Beats an Emergency Call Every Time
 
-Here's the math that convinces most of our customers. An annual professional well checkup in the Wenatchee area runs $150 to $300. A new submersible pump, installed, runs $2,500 to $5,500 depending on depth and horsepower. Most of the pumps we replace didn't die of old age. They died of a problem that ran unchecked for months.
+Here's the math that convinces most well owners. An annual professional well checkup in the Wenatchee area runs $150 to $300. A new submersible pump, installed, runs $2,500 to $5,500 depending on depth and horsepower. Many pumps that fail early didn't die of old age. They died of a problem that ran unchecked for months.
 
 A waterlogged pressure tank is the classic example. The tank loses its air charge, the pump starts kicking on every time someone rinses a coffee cup, and that short cycling burns up the motor in a season or two. The tank problem costs $600 to $1,200 to fix. The pump it kills costs three to five times that, plus you're out of water while you wait.
 
-Dale in Cashmere learned this one the hard way. His pressure switch started clicking every 30 seconds, and he figured he'd get to it after harvest. Two weeks later his 1.5 horsepower submersible quit at 6 a.m. on a Sunday with his in-laws visiting. The switch and tank work would've been about $900. The emergency pump replacement, with weekend service, came to $4,300. He keeps a maintenance log now.
+Say your pressure switch starts clicking every 30 seconds, and you figure you'll get to it after harvest. Two weeks later the 1.5 horsepower submersible quits at 6 a.m. on a Sunday with in-laws visiting. The switch and tank work would've been about $900. The emergency pump replacement, with weekend service, comes to $4,300.
 
 The other reason a schedule matters: water quality. The EPA recommends private well owners [test their water at least once a year](https://www.epa.gov/privatewells), because contamination problems like coliform bacteria and nitrates have no taste, no smell, and no warning. In orchard country, with fertilizer and irrigation all around us, that annual test isn't optional. It's the whole ballgame for your family's health.
 
@@ -41,7 +41,7 @@ If you can't remember the last time anyone looked at your well system, that's yo
 
 Once a month, walk out to your wellhead and pump house and run through this list. It takes five minutes. Pick a day you'll remember, like the first of the month or the day you pay the power bill.
 
-**Listen to the pump cycle.** Open a hose bib and let it run until the pump kicks on, then off. You want one smooth cycle, on at around 40 psi, off at around 60. If the pump clicks on and off rapidly, that's short cycling, and it's the number one pump killer we see. Our post on [well pump short cycling](/blog/well-pump-short-cycling/) covers what causes it.
+**Listen to the pump cycle.** Open a hose bib and let it run until the pump kicks on, then off. You want one smooth cycle, on at around 40 psi, off at around 60. If the pump clicks on and off rapidly, that's short cycling, and it's the number one pump killer. Our post on [well pump short cycling](/blog/well-pump-short-cycling/) covers what causes it.
 
 **Check the pressure gauge.** Note the cut-in and cut-out pressures. Write them down. A gauge that's drifting from last month's numbers is telling you something, usually about the pressure switch or the tank's air charge.
 
@@ -73,9 +73,9 @@ Check your pump house ventilation too. Pressure switches and control boxes don't
 
 ### Fall (September to October): Winterize
 
-Before the first hard freeze, insulate exposed pipes, check the pump house heat source, and seal up drafts. A frozen pipe in a pump house is one of the most common emergency calls we run every December, and almost every one traces back to a missing heat lamp bulb or a door that wouldn't latch. Our [guide to winterizing your well pump](/blog/winterize-well-pump/) covers the full fall checklist.
+Before the first hard freeze, insulate exposed pipes, check the pump house heat source, and seal up drafts. A frozen pipe in a pump house is one of the most common winter emergencies, and many trace back to a burned-out heat lamp bulb or a door that won't latch. Our [guide to winterizing your well pump](/blog/winterize-well-pump/) covers the full fall checklist.
 
-Marie in Quincy skipped this step in 2024. A $9 heat lamp bulb had burned out in her pump house sometime in November, and nobody noticed until the pipes froze solid during the December cold snap. The thaw split a fitting, flooded the pump house, and shorted her pressure switch. Total bill: $1,640. The bulb was on the shelf at the hardware store the whole time.
+Say you skip this step. A $9 heat lamp bulb burns out in the pump house sometime in November, and nobody notices until the pipes freeze solid during a December cold snap. The thaw splits a fitting, floods the pump house, and shorts the pressure switch. Total bill: $1,640. The bulb was on the shelf at the hardware store the whole time.
 
 ### Winter (November to February): Monitor
 
@@ -112,7 +112,7 @@ A maintenance schedule isn't just tasks. It's also knowing where every major com
 
 Keep a simple log: install dates, service dates, pressure readings, test results. When something acts up, that log turns guesswork into a fast diagnosis, and it's gold when you sell the property.
 
-Hector, who runs a small orchard outside Chelan, is our favorite example of the log paying off. His monthly notes showed cut-out pressure slipping from 60 to 52 psi over three months in 2025. That pattern pointed us straight to a worn pressure switch and a small bladder leak. Total fix: $480, scheduled on a Tuesday. Without the log, the next chapter of that story is a dead pump during August irrigation, and on an orchard that's not just a repair bill, it's fruit on the line.
+Here's the log paying off. Say your monthly notes show cut-out pressure slipping from 60 to 52 psi over three months. That pattern points straight to a worn pressure switch and a small bladder leak. Total fix: $480, scheduled on a Tuesday. Without the log, the next chapter is a dead pump during August irrigation, and on an orchard that's not just a repair bill, it's fruit on the line.
 
 ## When to Stop and Call a Pro
 
@@ -126,7 +126,7 @@ Call a professional when:
 - The well casing or cap is damaged. That's your aquifer's last line of defense, and Washington has rules about well construction and repair through the [Department of Ecology](https://ecology.wa.gov/water-shorelines/water-supply/wells).
 - You've lost water entirely. Diagnosing no-water situations means working through power, switch, tank, pump, and well in order, and a pro does it in an hour.
 
-There's no shame in the phone call. The most expensive repairs we see are the ones where somebody almost fixed it themselves.
+There's no shame in the phone call. The most expensive repairs are often the ones where somebody almost fixed it themselves.
 
 We handle [well pump repair across the Wenatchee valley](/well-pump-repair-wenatchee/) and [pressure tank replacement](/pressure-tank-replacement-wenatchee/), and we answer the phone 24/7 when the water stops. If your system hasn't had a professional once-over in the last year, [request your free estimate today](/#contact) and start your maintenance schedule with a clean baseline.
 

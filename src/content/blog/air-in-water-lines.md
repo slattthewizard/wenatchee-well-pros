@@ -53,7 +53,7 @@ A worn submersible pump with damaged impellers can cavitate, which means it's li
 
 If the sputtering only happens on hot taps, your well is innocent. A water heater that's overheating or has a failing dip tube can put air, actually steam and dissolved gas, into the hot lines only. Quick test: run cold water at the same faucet. Solid cold flow plus sputtering hot flow means call a plumber, not a well company.
 
-If you're not sure which bucket you're in, that's literally what we do all day. [Give us a ring at (509) 300-5151](tel:+15093005151) and describe what the faucet is doing. We can usually tell you over the phone whether it sounds like a $30 fix or a pump problem.
+If you're not sure which bucket you're in, that's what a call is for. [Give us a ring at (509) 300-5151](tel:+15093005151) and describe what the faucet is doing. We can usually tell you over the phone whether it sounds like a $30 fix or a pump problem.
 
 ## How to Pin Down Where the Air Is Coming From
 
@@ -69,7 +69,7 @@ You don't need tools for most of this. You need a glass, a faucet, and a few min
 
 **Test 5: Time of day and season.** Worst in the evening after irrigation? Worst in late summer? That pattern follows the water table, not your equipment.
 
-Rob in East Wenatchee ran exactly these tests last June. His faucets sputtered nonstop and his pressure switch was clicking like a metronome, about every 12 seconds. He thumped the side of his pressure tank and it sounded full of water top to bottom, no hollow ring. Bad bladder. We swapped the tank in one morning for $740 installed. If he'd kept running it that way, the short cycling would've taken out his $2,800 pump within months. He'd already burned through one start capacitor by the time he called.
+Say your faucets sputter nonstop and your pressure switch is clicking like a metronome, about every 12 seconds. You thump the side of the pressure tank and it sounds full of water top to bottom, no hollow ring. That's a bad bladder, and swapping the tank is a morning's work for $740 installed. Keep running it that way and the short cycling can take out a $2,800 pump within months, often after burning through a start capacitor first.
 
 ## When Sputtering Faucets Mean a Dying Pump or a Dropping Well
 
@@ -81,7 +81,7 @@ Static water levels move. Orchard irrigation, new neighbors on the same aquifer,
 
 You can look up your well's original depth and water level for free. The Washington Department of Ecology keeps well construction reports for nearly every well in the state at [ecology.wa.gov](https://ecology.wa.gov/water-shorelines/water-supply/wells). Pull your well log, note the original static level and pump setting, and you'll know how much room you've got.
 
-Carla, who runs a small orchard property outside Cashmere, started getting air every evening last July. Her well log showed a 1989 static level of 110 feet with the pump set at 200 feet. We measured her current static level at 168 feet, and drawdown during pumping was putting the water right at her pump intake. We dropped the pump to 260 feet for about $1,900. No air since, and no $30,000 new well.
+A common pattern: a small orchard property starts getting air every evening in midsummer. The well log shows a static level of 110 feet with the pump set at 200 feet, but the current static level has crept down to 168 feet, and drawdown during pumping puts the water right at the pump intake. Dropping the pump to 260 feet for about $1,900 ends the air without a $30,000 new well.
 
 ### The dying pump problem
 
@@ -124,7 +124,7 @@ There's real DIY territory here, and there's territory that hurts people. Stay o
 - Water looks dirty or smells different along with the air. Air can stir up a well and it can also signal a casing problem letting surface water in. The EPA recommends private well owners test annually anyway, and any sudden change in water character is a test-now situation. Their private well guidance at [epa.gov/privatewells](https://www.epa.gov/privatewells) is worth a bookmark.
 - You've lost water entirely. That's an emergency call, not a weekend project.
 
-One more cautionary tale. Dale up the Chumstick north of Leavenworth had sputtering taps for about three weeks last fall and figured it would sort itself out. The real problem was a failed check valve, maybe a $500 fix. The constant backspin and restart cycling finished off his 14-year-old pump on a Friday night in November, with guests arriving and the temperature dropping to 18 degrees. The emergency pump replacement ran $3,400. The sputtering was the system asking for help. It always is.
+One more cautionary pattern. Say your taps sputter for three weeks and you figure it will sort itself out. The real problem is a failed check valve, maybe a $500 fix. The constant backspin and restart cycling can finish off an older pump on a Friday night in November, with guests arriving and the temperature dropping, and the emergency replacement runs $3,400. The sputtering was the system asking for help. It always is.
 
 If your faucets are coughing right now, don't wait for the Friday night version. [Call (509) 300-5151](tel:+15093005151), day or night, and we'll get a tech headed your way. We cover Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake, and estimates are free.
 

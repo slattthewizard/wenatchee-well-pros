@@ -31,13 +31,13 @@ A circuit breaker trips when the pump circuit pulls more current than the wire i
 
 So a tripping breaker is almost never a breaker problem. It's a symptom. Something downstream, the motor, the wiring, the pressure switch, the control box, is pulling too much current or shorting out. Resetting the breaker over and over doesn't fix that. It just forces a struggling motor to keep cooking itself.
 
-Marcy in East Wenatchee learned that one the expensive way. Her pump breaker started tripping every two or three days last fall. She reset it for three weeks straight, figuring it was a fluke. By the time she called us, the motor windings in her 280-foot submersible had shorted completely. What started as a $320 capacitor swap ended as a $3,400 pump replacement. The pump was only nine years old.
+A common pattern: the pump breaker starts tripping every two or three days. It gets reset for three weeks straight, on the theory that it's a fluke. By the time anyone investigates, the motor windings in a 280-foot submersible have shorted completely. What started as a $320 capacitor swap ends as a $3,400 pump replacement, on a pump only nine years old.
 
 If your breaker has tripped more than twice in a month, stop resetting and start diagnosing. You can [call us at (509) 300-5151](tel:+15093005151) and we'll talk through the symptoms over the phone for free, day or night.
 
 ## 7 Reasons a Well Pump Keeps Tripping the Breaker
 
-Here's what we find on real service calls across Chelan, Douglas, and Grant counties, roughly in order of how often we see it.
+Here are the usual causes across Chelan, Douglas, and Grant counties, roughly in order of how often they come up.
 
 ### 1. A failing pump motor
 
@@ -63,7 +63,7 @@ The pressure switch tells your pump when to start and stop. When the contacts pi
 
 When a pressure tank loses its air charge, the pump kicks on every time someone opens a tap, sometimes six or eight times an hour. Every motor start is a current spike and a heat event. Enough of them back to back and the breaker trips, or worse, the motor burns up. If your pump clicks on and off constantly, read up on [well pump short cycling](/blog/well-pump-short-cycling/) because fixing the tank may fix the breaker.
 
-Rob, who runs five acres of orchard near Quincy, hit this one last July. His pump breaker tripped every afternoon during that 100-degree stretch, always when irrigation demand peaked. The culprit was a waterlogged pressure tank making the pump start 70-plus times a day. An $850 tank replacement ended the tripping and probably saved a $4,000 pump.
+Say you run five acres of orchard and your pump breaker trips every afternoon during a 100-degree stretch, always when irrigation demand peaks. The culprit is a waterlogged pressure tank making the pump start 70-plus times a day. An $850 tank replacement ends the tripping and probably saves a $4,000 pump.
 
 ### 7. The breaker itself
 
@@ -81,7 +81,7 @@ There's a hard line here. Breaker panel resets and observation are fine. Anythin
 
 **Check for the obvious.** Walk the pump house. Look for scorch marks, melted insulation, chewed wires, water dripping on electrical parts, or a control box that smells burnt. Look, don't touch.
 
-**Then stop.** If the breaker trips a second time, leave it off. Every additional restart on a faulted circuit risks turning a $300 repair into a $3,500 replacement, exactly what happened to Marcy. The EPA's [private well owner resources](https://www.epa.gov/privatewells) are great for water quality and maintenance basics, but electrical pump faults are firmly licensed-pro territory.
+**Then stop.** If the breaker trips a second time, leave it off. Every additional restart on a faulted circuit risks turning a $300 repair into a $3,500 replacement, exactly the pattern described above. The EPA's [private well owner resources](https://www.epa.gov/privatewells) are great for water quality and maintenance basics, but electrical pump faults are firmly licensed-pro territory.
 
 This is the point where it pays to [schedule a free diagnostic visit](/#contact). We'll find the actual fault instead of guessing, and you'll get a straight number before any work starts.
 
@@ -113,7 +113,7 @@ Sometimes the breaker is the last chapter, not the first warning. Here's when we
 
 **You've already paid for two repairs in a year.** At that point repair money is replacement money on layaway.
 
-The Hendersons up the Chumstick north of Leavenworth went through this last winter. Their 1998-vintage pump started tripping the breaker in December, and the first visit found a corroded splice 180 feet down. We repaired it for $700 and were honest with them: the motor's amp draw was 15 percent over nameplate, and it wouldn't last. They budgeted, and when it finally quit in March they had us out the next morning for a planned $3,100 replacement instead of a panicked no-water emergency during a freeze.
+Here is how a planned replacement goes. A 1998-vintage pump starts tripping the breaker in December, and the first visit finds a corroded splice 180 feet down. The repair runs $700, with an honest warning: the motor's amp draw is 15 percent over nameplate, and it won't last. The owner budgets, and when it finally quits in March, a planned $3,100 replacement beats a panicked no-water emergency during a freeze.
 
 One more note for our area. The Washington State Department of Health publishes solid guidance for private well owners at [doh.wa.gov](https://doh.wa.gov/community-and-environment/drinking-water), including maintenance and water quality info worth bookmarking, since a pump that's been overheating or sitting dead can stir up sediment and bacteria concerns when it comes back online.
 
@@ -129,7 +129,7 @@ Once the fault is fixed, a little prevention keeps you off this merry-go-round.
 
 **Get the system looked at every couple of years.** A 30-minute checkup that catches a pitted pressure switch or a soft capacitor costs a fraction of a burned motor.
 
-And if the breaker is tripping right now and you're out of water, don't wait for business hours. Our crew answers [the emergency line at (509) 300-5151](tel:+15093005151) 24/7, and we cover the whole valley from Leavenworth to Moses Lake. You can also start with our [well pump repair page](/well-pump-repair-wenatchee/) to see how a diagnostic visit works. Estimates are always free, and we're licensed and insured in Washington.
+And if the breaker is tripping right now and you're out of water, don't wait for business hours. We answer [the emergency line at (509) 300-5151](tel:+15093005151) 24/7, and we cover the whole valley from Leavenworth to Moses Lake. You can also start with our [well pump repair page](/well-pump-repair-wenatchee/) to see how a diagnostic visit works. Estimates are always free.
 
 ## Frequently Asked Questions
 

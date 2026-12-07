@@ -55,7 +55,7 @@ Washington doesn't regulate radon in private well water either, though the [Wash
 
 For comparison, indoor air radon is measured in picocuries per liter of air, and the EPA's action level there is 4 pCi/L, a completely different scale than the water numbers above. Don't mix up the two units when you're reading a lab report.
 
-Priya and Dave in Leavenworth ran into that confusion firsthand. They'd tested their home's indoor air two years earlier after an inspector's canister test came back at 5.2 pCi/L, just over the EPA action level, and they'd installed a soil depressurization system to fix it. What they hadn't done was test their well water. When they finally did, mostly out of curiosity, their water came back at 6,800 pCi/L, well into the range where treatment is typically recommended. The two problems turned out to be connected, since their granite-country well was likely feeding radon into the air on top of the soil gas they'd already dealt with.
+Here's how that confusion plays out. Say a household tested its indoor air after an inspector's canister test came back at 5.2 pCi/L, just over the EPA action level, and installed a soil depressurization system to fix it. What they never did was test the well water. When they finally do, mostly out of curiosity, it comes back at 6,800 pCi/L, well into the range where treatment is typically recommended. The two problems can be connected, since a granite-country well may be feeding radon into the air on top of the soil gas already dealt with.
 
 ## How to Test for Radon in Well Water
 
@@ -91,11 +91,11 @@ Aeration systems involve electrical fan wiring, venting that has to be routed co
 | GAC tank system, installed | $800 - $2,000 | Lower upfront cost, with a radioactive buildup tradeoff on high-radon wells |
 | Annual system check and retest | $100 - $200 | Fan, tank, and water retest combined |
 
-Tom in Cashmere is a good example of the low-cost outcome. His property sits on the valley floor, well outside granite country, but he wanted peace of mind after a neighbor's radon scare made the rounds. His full water panel, radon included, cost $220 total, and it came back under 200 pCi/L. No treatment needed, and he's got a baseline on file if anything ever changes.
+The low-cost outcome looks like this: a property on the valley floor, well outside granite country, tested for peace of mind. A full water panel, radon included, costs $220 total and comes back under 200 pCi/L. No treatment needed, and there's a baseline on file if anything ever changes.
 
-Sarah's story in Chelan went differently. She was under contract on a lake-view property with an older well, and her inspector flagged that the home sat near known granite outcrops. Her water test came back at 5,400 pCi/L. Rather than walk away from the deal, she negotiated a $2,500 credit at closing and used it to install an aeration system with a little left over. Her retest came back under 100 pCi/L within a week of the install.
+It can also go differently. Say you're under contract on a lake-view property with an older well, and the inspector flags that the home sits near known granite outcrops. The water test comes back at 5,400 pCi/L. Rather than walk away from the deal, you negotiate a $2,500 credit at closing and use it to install an aeration system. A retest after the install should show a large drop, and the system's job is to take it well under 300 pCi/L.
 
-While a technician is already at your property running water tests or installing treatment, it's a smart time to have your whole well system checked. Aging pumps and worn pressure tanks often get caught during the same visit instead of turning into a surprise emergency call later. Our team handles [well pump repair throughout Wenatchee](/well-pump-repair-wenatchee/) and [pressure tank replacement in Wenatchee](/pressure-tank-replacement-wenatchee/), and we can fold a water quality check into either visit. If your treatment technician also spots [signs your well pump is failing](/blog/signs-well-pump-failing/), get that looked at by someone licensed rather than layering more DIY work on top of a radon system.
+While a technician is already at your property running water tests or installing treatment, it's a smart time to have your whole well system checked. Aging pumps and worn pressure tanks often get caught during the same visit instead of turning into a surprise emergency call later. See our pages on [well pump repair throughout Wenatchee](/well-pump-repair-wenatchee/) and [pressure tank replacement in Wenatchee](/pressure-tank-replacement-wenatchee/). If your treatment technician also spots [signs your well pump is failing](/blog/signs-well-pump-failing/), get that looked at by someone licensed rather than layering more DIY work on top of a radon system.
 
 ## What to Do This Week
 
@@ -108,8 +108,7 @@ Keep it simple:
 5. Over 300 pCi/L, especially if your indoor air is also elevated: get quotes on aeration treatment.
 6. Whatever your results, keep the paperwork. Future buyers, insurers, and your own peace of mind will thank you.
 
-Radon isn't something to panic over, but it's also not something to guess about. If you want help reading a lab report, deciding between aeration and GAC, or just want a straight answer about whether your part of the valley runs higher in radon, [reach out for a free estimate](/#contact). We're licensed and insured in Washington, and we test and treat wells from Leavenworth granite country down to the basalt flats near Moses Lake.
-
+Radon isn't something to panic over, but it's also not something to guess about. If you want help reading a lab report, deciding between aeration and GAC, or just want a straight answer about whether your part of the valley runs higher in radon, [reach out for a free estimate](/#contact).
 ## Frequently Asked Questions
 
 ### Is radon in well water actually dangerous?

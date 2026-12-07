@@ -58,11 +58,11 @@ Both systems deliver water. The difference is how steady that water feels and wh
 
 Notice that last row. Neither system pumps water without electricity. If outages are your worry, you want our article on [backup generators for well pumps](/blog/generator-for-well-pump/), not a constant pressure upgrade.
 
-The soft-start advantage deserves a second look, though. Every hard start on a standard pump sends a jolt of current through the motor and a torque snap through the whole assembly. Over 15 years, that's tens of thousands of jolts. VFDs ramp up gently, which is one reason manufacturers claim longer motor life. In our experience that claim holds up, with one big caveat we'll get to in the downsides section.
+The soft-start advantage deserves a second look, though. Every hard start on a standard pump sends a jolt of current through the motor and a torque snap through the whole assembly. Over 15 years, that's tens of thousands of jolts. VFDs ramp up gently, which is one reason manufacturers claim longer motor life. That claim is plausible, with one big caveat we'll get to in the downsides section.
 
 ## What a Constant Pressure Well System Costs in the Wenatchee Valley
 
-Real numbers from real jobs in Chelan, Douglas, and Grant counties:
+Typical numbers for Chelan, Douglas, and Grant counties:
 
 **Retrofit with a VFD controller on your existing pump: $2,000 to $3,200.** This works when your current submersible pump is healthy, properly sized, and compatible with a drive. We test the pump first. Putting a $1,800 controller on a 14-year-old pump is throwing good money after bad.
 
@@ -70,7 +70,7 @@ Real numbers from real jobs in Chelan, Douglas, and Grant counties:
 
 **Compare that to the alternative.** A new standard pressure tank installed runs $800 to $1,800 in most cases. So the real question isn't "what does constant pressure cost," it's "what does the extra $1,500 to $4,000 buy me?"
 
-Here's a story that shows when the answer is "a lot." Marta runs a six-bedroom vacation rental outside Leavenworth, three bathrooms, guests who all shower between 7 and 9 a.m. Her old 40/60 system meant the third shower of the morning was lukewarm and weak, and she had two reviews that said so. She spent $4,100 on a full constant pressure package in 2024. Every fixture now holds 65 psi during peak use. She figures the system paid for itself in one summer of better reviews and zero pressure complaints.
+Here's a scenario that shows when the answer is "a lot." Picture a six-bedroom vacation rental with three bathrooms and guests who all shower between 7 and 9 a.m. On an old 40/60 system, the third shower of the morning runs lukewarm and weak, and guests mention it in reviews. A constant pressure package holds steady pressure at every fixture during peak use, and the complaints stop.
 
 If you're weighing the numbers for your own place, [call us at (509) 300-5151](tel:+15093005151) and we'll price both options against your actual well. The estimate's free either way.
 
@@ -96,7 +96,7 @@ Tankless water heaters, reverse osmosis systems, and some water treatment gear a
 
 ### Who can skip it
 
-One or two people in the house, a strong well, and no irrigation? A properly sized standard tank will serve you fine for a fraction of the cost. Take Dale in East Wenatchee. He called us last spring convinced he needed a $4,000 constant pressure system because his pressure had gotten "surgy and weird." Turned out his bladder tank was waterlogged, the air charge was gone, and his pump was short cycling every 30 seconds. We replaced the tank for $1,050 and his pressure problems vanished. A [waterlogged pressure tank](/blog/pressure-tank-waterlogged/) mimics a lot of expensive-sounding problems, which is why we diagnose before we quote.
+One or two people in the house, a strong well, and no irrigation? A properly sized standard tank will serve you fine for a fraction of the cost. Say your pressure has gotten "surgy and weird" and you're convinced you need a $4,000 constant pressure system. A common pattern: the bladder tank is waterlogged, the air charge is gone, and the pump is short cycling every 30 seconds. Replacing the tank fixes it for a fraction of the price. A [waterlogged pressure tank](/blog/pressure-tank-waterlogged/) mimics a lot of expensive-sounding problems, which is why we diagnose before we quote.
 
 ## The Downsides Nobody Puts in the Brochure
 
@@ -112,11 +112,11 @@ We install these systems and we like them. But you should hear the trade-offs fr
 
 **They don't fix a bad well or a worn pump.** If your static water level is dropping or your pump is at the end of its life, constant pressure electronics just regulate the decline more smoothly. Know the [signs of a failing well pump](/blog/signs-well-pump-failing/) before you invest, because pairing a new controller with a dying pump is the most common way homeowners waste money on these systems.
 
-One more story, because this mistake is expensive. Ray, up near Chelan, bought a VFD controller online for $1,400 and had a handyman wire it to his 16-year-old pump. The pump's worn motor drew erratic current, the drive kept faulting, and within four months both the pump and the controller were dead. His total cost to do it twice, the right way the second time, came to almost $7,000. A pump test before installation would have cost him nothing and saved him about $2,500. Please don't DIY the electrical side of these systems. Resetting a breaker is fine. Wiring a 230-volt drive is not a weekend project.
+One more scenario, because this mistake is expensive. Say you buy a VFD controller online for $1,400 and have a handyman wire it to a 16-year-old pump. The pump's worn motor draws erratic current, the drive keeps faulting, and within months both the pump and the controller are dead. Doing it twice costs far more than doing it right once, and a pump test before installation would have caught the problem. Please don't DIY the electrical side of these systems. Resetting a breaker is fine. Wiring a 230-volt drive is not a weekend project.
 
 ## So, Is a Constant Pressure Well System Worth It?
 
-Here's our plain answer after installing these across the valley for years.
+Here's the plain answer.
 
 **Worth it:** big households, vacation rentals, homes with irrigation on the domestic well, low-yield wells that benefit from gentle pumping, and anyone running a tankless water heater who's tired of temperature swings. If you're already replacing a dead pump, the upgrade premium shrinks to $1,000 to $2,000 over a standard replacement, and that math gets easy. See our [well pump replacement service page](/well-pump-replacement-wenatchee/) for what a standard replacement involves.
 
@@ -124,7 +124,7 @@ Here's our plain answer after installing these across the valley for years.
 
 Whatever you choose, keep your well water itself in mind too. The Washington State Department of Health recommends private well owners test their water at least once a year for bacteria and nitrates, and the [EPA's private well program](https://www.epa.gov/privatewells) has solid guidance on what to test and when. New pressure equipment is a great excuse to get current on testing, since the [Department of Health's well owner resources](https://doh.wa.gov/community-and-environment/drinking-water) make it straightforward to find a certified lab.
 
-If you want a straight answer about your specific setup, [request a free estimate](/#contact) and we'll test your pump, check your well yield, and quote you both options side by side. No pressure, pun intended. We're licensed and insured in Washington, and we've been keeping water flowing from Leavenworth to Moses Lake long enough to know when the cheaper fix is the right one.
+If you want a straight answer about your specific setup, [request a free estimate](/#contact) and we'll test your pump, check your well yield, and quote you both options side by side. No pressure, pun intended.
 
 ## Frequently Asked Questions
 

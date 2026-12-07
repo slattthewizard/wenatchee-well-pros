@@ -7,7 +7,7 @@ primaryKeyword: "signs of a failing well pump"
 secondaryKeywords: "well pump failure symptoms, well pump going bad, how to tell if well pump is failing, well pump warning signs, failing well pump"
 publishedDate: "2026-06-10"
 tag: "Well Care"
-subtitle: "A well pump almost never dies without warning. In our experience around Wenatchee, most pumps give homeowners two to four weeks of hints before they quit, and most folks miss every single one."
+subtitle: "A well pump almost never dies without warning. Most pumps give homeowners weeks of hints before they quit, and most folks miss every single one."
 canonical: "https://wenatcheewellpros.com/blog/signs-well-pump-failing/"
 faq:
   - question: "How long does a well pump usually last?"
@@ -19,13 +19,13 @@ faq:
   - question: "What does it cost to replace a well pump in the Wenatchee area?"
     answer: "Most submersible pump replacements in Chelan, Douglas, and Grant counties run $1,800 to $3,500 installed, depending on well depth, pump size, and wire condition. Deep wells past 300 feet or constant pressure systems cost more. We give free, no-obligation estimates at (509) 300-5151 before any work starts."
 ---
-A well pump almost never dies without warning. In our experience around Wenatchee, most pumps give homeowners two to four weeks of hints before they quit, and most folks miss every single one.
+A well pump almost never dies without warning. Most pumps give homeowners weeks of hints before they quit, and most folks miss every single one.
 
 That's a problem, because out here in North Central Washington there's no city water main to fall back on. When your pump goes, your house goes dry. No showers, no laundry, no water for the garden in the middle of a 100 degree July.
 
 The good news? The signs of a failing well pump are easy to spot once you know what to look for. Catch them early and you're often looking at a few hundred dollars for a repair. Miss them and you're looking at a full replacement, sometimes at 9 pm on a Saturday with emergency rates on top.
 
-This guide walks you through the seven warning signs we see most often in Chelan, Douglas, and Grant counties, what each one usually means, what it costs to fix early versus late, and what you can safely check yourself before you pick up the phone.
+This guide walks you through the seven most common warning signs in Chelan, Douglas, and Grant counties, what each one usually means, what it costs to fix early versus late, and what you can safely check yourself before you pick up the phone.
 
 ## Why Pumps Almost Never Die Without Warning
 
@@ -47,7 +47,7 @@ Turn on the kitchen faucet and it coughs, spits, and blasts air before the water
 
 The usual suspects: a drop pipe leak, a failing check valve, or a water table that's dropped below the pump intake so the pump is gulping air. That last one matters a lot around here. Our hot, dry summers pull hard on the aquifer, especially in orchard country where irrigation wells are running flat out.
 
-Marlene, who lives above Lake Chelan near Manson, noticed her taps sputtering every morning in August. She figured it was "just summer." Three weeks later her pump burned out from running dry. Lowering the pump and replacing it cost her $3,400. Caught early, lowering the existing pump would have run about $1,100.
+Say the taps sputter every morning in August and you write it off as "just summer." Weeks later the pump burns out from running dry. Lowering the pump and replacing it can cost $3,400. Caught early, lowering the existing pump would run about $1,100.
 
 ### 2. Water pressure that keeps dropping
 
@@ -59,9 +59,9 @@ Gradual pressure loss usually means worn impellers inside the pump, a clogged in
 
 Stand near your pressure tank and listen. If you hear a click every few seconds while water is running, your system is short cycling, meaning the pump is switching on and off way too fast.
 
-Short cycling is the number one pump killer we see. Every start draws a surge of current and heats the motor. A pump that should start a few thousand times a year starts a few hundred thousand instead. Often the root cause isn't even the pump. It's a waterlogged pressure tank that's lost its air charge. We cover the mechanics in our post on [why a well pump short cycles](/blog/well-pump-short-cycling/).
+Short cycling is one of the biggest pump killers. Every start draws a surge of current and heats the motor. A pump that should start a few thousand times a year starts a few hundred thousand instead. Often the root cause isn't even the pump. It's a waterlogged pressure tank that's lost its air charge. We cover the mechanics in our post on [why a well pump short cycles](/blog/well-pump-short-cycling/).
 
-Dale in Cashmere heard the clicking for two weeks and ignored it. The fix at that point was a $700 pressure tank swap. By the time he called, the constant cycling had cooked his pump motor, and the bill was $3,100 for a new submersible plus the tank. Same root problem, four times the cost.
+Say your pressure switch has been clicking for two weeks and you ignore it. The fix at that point is a $700 pressure tank swap. Wait too long and the constant cycling cooks the pump motor, and the bill becomes $3,100 for a new submersible plus the tank. Same root problem, four times the cost.
 
 ### 4. The pump never shuts off
 
@@ -79,7 +79,7 @@ Cloudy water that clears after a minute can also point to air in the system, whi
 
 This one hides in plain sight. A struggling pump draws more current to do the same job. Worn bearings, eroded impellers, partial clogs, and short cycling all show up on your utility bill before they show up at your faucet.
 
-Rick, who runs a small place outside Quincy, watched his power bill climb about $65 a month over one winter with no change in usage. The culprit was a 14 year old pump with worn impellers running nearly triple its normal hours. He replaced it on his schedule, at normal rates, before it ever left him without water. That's the goal.
+Say your power bill climbs about $65 a month over one winter with no change in usage. The culprit can be a 14 year old pump with worn impellers running nearly triple its normal hours. Replace it on your schedule, at normal rates, before it ever leaves you without water. That's the goal.
 
 ### 7. Strange noises or a breaker that keeps tripping
 
@@ -99,7 +99,7 @@ Not sure how old your pump is? Check the well report that came with your house, 
 
 ## What Ignoring a Failing Well Pump Really Costs
 
-We pulled typical numbers from jobs around Wenatchee, East Wenatchee, Cashmere, and Leavenworth over the past couple of years. The pattern is blunt: every one of these problems gets more expensive the longer it runs.
+Here are typical numbers for the Wenatchee, East Wenatchee, Cashmere, and Leavenworth area. The pattern is blunt: every one of these problems gets more expensive the longer it runs.
 
 | Warning sign | Likely fix if caught early | Typical early cost | What it becomes if ignored | Typical late cost |
 |---|---|---|---|---|
@@ -127,8 +127,7 @@ Before you call anyone, here's a quick homeowner checklist. None of this require
 
 **Note when symptoms happen.** Worse in late summer? That can point to a dropping water table rather than the pump itself, which is its own problem. Groundwater levels across parts of the Columbia Basin have declined in recent decades, so late-season symptoms are worth taking seriously. Our post on [what to do when a well starts running dry](/blog/well-running-dry/) covers the options.
 
-That's where the DIY list ends. Pulling a pump means lifting a few hundred pounds of pipe, wire, and pump from a couple hundred feet down without dropping any of it into your well. Dropped pumps and botched wiring turn a $2,500 job into a $6,000 one. We've fished enough hardware out of wells to say that with confidence.
-
+That's where the DIY list ends. Pulling a pump means lifting a few hundred pounds of pipe, wire, and pump from a couple hundred feet down without dropping any of it into your well. Dropped pumps and botched wiring turn a $2,500 job into a $6,000 one.
 Worried about what you're hearing or seeing at your place? [Book a free pump checkup](/#contact) and we'll put a gauge on the system, check the tank charge, and give you an honest read on how much life your pump has left.
 
 ## Frequently Asked Questions

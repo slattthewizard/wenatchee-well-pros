@@ -15,13 +15,13 @@ faq:
   - question: "Can a well run out of water and then come back?"
     answer: "Yes. Shallow wells in North Central Washington often recover overnight after heavy summer use draws the water level down. If water returns after the system rests but quits again under load, the fix is usually lowering the pump or reducing demand, not drilling a new well."
   - question: "How much does it cost to fix a well with no water?"
-    answer: "Simple fixes like a pressure switch run $150 to $350. Pressure tanks run $600 to $1,500 installed. A full submersible pump replacement typically lands between $1,800 and $4,500 depending on depth and pump size. About a third of no-water calls turn out to be inexpensive electrical or switch repairs."
+    answer: "Simple fixes like a pressure switch run $150 to $350. Pressure tanks run $600 to $1,500 installed. A full submersible pump replacement typically lands between $1,800 and $4,500 depending on depth and pump size. Many no-water problems turn out to be inexpensive electrical or switch repairs."
   - question: "Should I keep resetting the breaker for my well pump?"
     answer: "Reset it once. If it trips again, leave it off and call a professional. A repeatedly tripping breaker points to a shorted motor, damaged wiring, or a seized pump, and forcing power through the circuit can destroy a motor that might have been repairable, or start a fire."
 ---
 You turn the faucet and nothing comes out. Not a trickle, not a sputter, just dead silence and a sinking feeling in your stomach.
 
-Here's the part nobody tells you. When there's suddenly no water from your well, the cause is something cheap and simple more often than not. A tripped breaker. A stuck pressure switch. A power blip from last night's wind. We've answered thousands of no-water calls across Wenatchee, Cashmere, Leavenworth, and the Chelan valley, and a good chunk of them got fixed in under an hour for less than $300.
+Here's the part nobody tells you. When there's suddenly no water from your well, the cause is something cheap and simple more often than not. A tripped breaker. A stuck pressure switch. A power blip from last night's wind. Plenty of no-water problems around Wenatchee, Cashmere, Leavenworth, and the Chelan valley get fixed in under an hour for less than $300.
 
 So before you assume your well went dry or your pump died, work through the checks below. They take about 15 minutes, they don't require any special tools, and they'll either get your water back or tell you exactly what to say when you call for help. Either way, you come out ahead.
 
@@ -75,7 +75,7 @@ Once the quick checks are done, it helps to understand what's actually going on 
 
 **Broken or frozen pipe.** A split drop pipe inside the well, a leak in the buried line to the house, or a freeze at the wellhead. The pump may run constantly while no water arrives, which is its own warning sign.
 
-Here's a real one. Dale in Cashmere heard his pressure switch clicking like a telegraph for two weeks and figured it would sort itself out. It didn't. The rapid cycling burned out his 1.5 hp submersible, and a $40 switch problem turned into a $1,850 pump replacement. The lesson is simple. Weird noises from well equipment are the system asking for help. Answer early and you'll spend a fraction of what Dale did.
+Say your pressure switch has been clicking like a telegraph for two weeks and you figure it will sort itself out. It won't. The rapid cycling can burn out a 1.5 hp submersible, and a $40 switch problem turns into a $1,850 pump replacement. The lesson is simple. Weird noises from well equipment are the system asking for help. Answer early and you'll spend a fraction of that.
 
 ## Is It the Pump, the Pressure Tank, or the Well Itself?
 
@@ -87,7 +87,7 @@ You don't need to diagnose this perfectly, but narrowing it down helps you under
 
 **Signs it's the well.** Water sputters back after the system rests for a few hours, then dies again with heavy use. You're getting air, sediment, or cloudy water before the failure. Your well is shallow and it's August. Wells around Wenatchee range from under 100 feet near the river to 400+ feet on the benches, and the shallow ones are the first to struggle in a dry year.
 
-Marcia, who runs a small orchard outside Quincy, lost water last August right in the middle of irrigation season. Her first thought was a dead pump. The actual problem was a dropped water table. Her pump sat at 120 feet in a 260-foot well, and the summer drawdown left it sucking air. We lowered the pump 60 feet in a single afternoon for $1,100, no new pump needed, and she finished the season without another hiccup.
+Say you lose water in the middle of August irrigation season on a small orchard. Your first thought is a dead pump. The actual problem can be a dropped water table. If the pump sits at 120 feet in a 260-foot well, summer drawdown can leave it sucking air. Lowering the pump 60 feet can be done in a single afternoon for around $1,100, no new pump needed.
 
 If you'd rather skip the guesswork entirely, [request a free estimate](/#contact) and we'll diagnose it on site. The diagnosis is part of the visit, not an extra line item.
 
@@ -107,11 +107,11 @@ Nobody likes calling for service blind, so here are honest numbers for our area.
 
 Depth drives the big swings. Pulling a pump from a 400-foot well on the Waterville plateau is a different job than a 90-foot well in the valley. For the full breakdown of pump pricing, our [well pump replacement cost guide](/well-pump-cost/) walks through every variable.
 
-One number worth highlighting. Roughly a third of our emergency no-water calls land in that top row or the pressure switch row. Cheap fixes. That's why the 15 minutes of checks at the top of this article are worth your time before you assume the worst.
+Many no-water causes land in that top row or the pressure switch row. Cheap fixes. That's why the 15 minutes of checks at the top of this article are worth your time before you assume the worst.
 
 ## When to Stop Troubleshooting and Call a Pro
 
-We're big fans of homeowners who handle the simple stuff. We're also the people who get called after a DIY repair goes sideways, so here's where the line sits.
+Handling the simple stuff yourself is fine. DIY repairs that go sideways get expensive fast, so here's where the line sits.
 
 **Stop if the breaker trips more than once.** Repeated trips mean a short or an overloaded motor. Forcing it risks fire and a dead pump.
 
@@ -121,7 +121,7 @@ We're big fans of homeowners who handle the simple stuff. We're also the people 
 
 **Stop if you've been without water for more than a few hours.** Households need water for drinking, sanitation, and in summer out here, keeping animals and gardens alive. The EPA's [private well resources](https://www.epa.gov/privatewells) put the responsibility for water supply squarely on the well owner, which is exactly why having a local pro on call matters.
 
-Last January, Rob in Leavenworth went without water for three days trying to thaw what he thought was a frozen pipe with a space heater in his pump house. The actual problem was a cracked fitting at the pitless adapter, four feet underground. One phone call on day one would've had him back in service that afternoon. Instead his family hauled jugs from town through a holiday weekend.
+Say you go without water for three days trying to thaw what you think is a frozen pipe with a space heater in the pump house. The actual problem is a cracked fitting at the pitless adapter, four feet underground. One phone call on day one could have had you back in service that afternoon. Instead your family hauls jugs from town through a holiday weekend.
 
 When you're past the simple checks, that's what our [emergency well service](/emergency-well-service-wenatchee/) is for. Nights, weekends, holidays. A no-water call gets a same-day response because we know what dry taps mean on a rural property.
 
@@ -149,7 +149,7 @@ Yes. Shallow wells in North Central Washington often recover overnight after hea
 
 ### How much does it cost to fix a well with no water?
 
-Simple fixes like a pressure switch run $150 to $350. Pressure tanks run $600 to $1,500 installed. A full submersible pump replacement typically lands between $1,800 and $4,500 depending on depth and pump size. About a third of no-water calls turn out to be inexpensive electrical or switch repairs.
+Simple fixes like a pressure switch run $150 to $350. Pressure tanks run $600 to $1,500 installed. A full submersible pump replacement typically lands between $1,800 and $4,500 depending on depth and pump size. Many no-water problems turn out to be inexpensive electrical or switch repairs.
 
 ### Should I keep resetting the breaker for my well pump?
 

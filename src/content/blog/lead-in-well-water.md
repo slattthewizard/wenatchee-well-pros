@@ -63,7 +63,7 @@ A few things worth knowing:
 
 The [Washington State Department of Health](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/lead) recommends private well owners with pre-1986 plumbing, or homes on former orchard land, test for lead specifically rather than assuming a general well panel covers it well enough.
 
-Tom and Dana learned this the hard way at their place outside Wenatchee. Their farmhouse was plumbed in 1974, original solder still in place. A basic well panel they ran two years ago came back clean because the sample was drawn after the tap had been running for the morning coffee. A first-draw retest this spring, taken after the house sat empty over a weekend, came back at 22 ppb. They spent $1,200 replacing the worst solder joints under the kitchen and installing an under-sink RO system, and their first-draw numbers dropped below detection.
+Here's how it can go wrong. Say a farmhouse was plumbed in 1974, original solder still in place. A basic well panel comes back clean because the sample was drawn after the tap had been running for the morning coffee. A first-draw retest, taken after the house sat empty over a weekend, comes back at 22 ppb. Spending $1,200 to replace the worst solder joints under the kitchen and install an under-sink RO system can bring first-draw numbers down below detection.
 
 ## How to Test Your Well Water for Lead
 
@@ -91,7 +91,7 @@ If your water is naturally soft and low-pH, a whole-house calcite or corrosite n
 
 ### Point-of-use filtration
 
-**Reverse osmosis (RO)** under the kitchen sink removes 95 percent or more of lead along with nitrates, arsenic, and most dissolved solids. This is the most common fix we install for lead, because it treats the water you actually drink and cook with at a lower cost than whole-house equipment.
+**Reverse osmosis (RO)** under the kitchen sink removes 95 percent or more of lead along with nitrates, arsenic, and most dissolved solids. This is the most common fix for lead, because it treats the water you actually drink and cook with at a lower cost than whole-house equipment.
 
 **NSF/ANSI 53 certified lead-reduction filters**, whether faucet-mount, pitcher, or under-sink cartridge, are also effective and cheaper up front. The certification matters here. Not every filter marketed for "water quality" is tested and certified for lead specifically, so check the NSF label before you buy.
 
@@ -106,7 +106,7 @@ For a broader look at how filtration technologies match up against different wel
 
 ## What Lead Treatment Costs in the Wenatchee Valley
 
-Real installed numbers we see across Chelan, Douglas, and Grant counties:
+Typical installed numbers across Chelan, Douglas, and Grant counties:
 
 | Fix | Installed cost | Annual upkeep | Best for |
 |---|---|---|---|
@@ -119,9 +119,9 @@ Real installed numbers we see across Chelan, Douglas, and Grant counties:
 
 Most families don't need the top end of that table. Lead exposure that matters comes almost entirely from drinking and cooking water, so an under-sink RO system paired with fixing the worst plumbing near the kitchen usually solves the problem for well under $2,000.
 
-Priya's case in Cashmere is a good example of finding the real source before spending money. Her well panel flagged lead at 9 ppb, and she was ready to sign a contract for a $4,000 whole-house treatment system. Before that, we checked her well components and found the pitless adapter was an older leaded-brass part from before the 2014 lead-free rule. Swapping it cost $380. Her retest came back below detection, no whole-house system needed.
+Finding the real source before spending money matters. Say a well panel flags lead at 9 ppb and you're ready to sign a contract for a $4,000 whole-house treatment system. Before that, check the well components: the pitless adapter may be an older leaded-brass part from before the 2014 lead-free rule. Swapping it costs $380, and a retest can come back below detection with no whole-house system needed.
 
-The Fletcher family in Chelan had the opposite situation. Their flushed samples were fine, but first-draw samples kept coming back around 12 ppb no matter what they replaced near the tap. Their water turned out to be naturally soft and corrosive enough to keep leaching lead from solder throughout the house. A whole-house calcite neutralizer at $1,900 fixed it at the root instead of chasing individual fittings one at a time.
+The opposite situation happens too. Flushed samples are fine, but first-draw samples keep coming back around 12 ppb no matter what gets replaced near the tap. The water turns out to be naturally soft and corrosive enough to keep leaching lead from solder throughout the house. A whole-house calcite neutralizer at $1,900 fixes it at the root instead of chasing individual fittings one at a time.
 
 While a technician is out for water quality work, it's worth having them glance at the rest of your system. A tired pump or a waterlogged pressure tank often surfaces during the same visit. If you've also noticed pressure problems, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can look at both issues in one trip, and if a fitting swap turns into a bigger job, our [well pump replacement](/well-pump-replacement-wenatchee/) crew handles that too.
 
@@ -138,7 +138,7 @@ Keep it simple and don't overthink the order:
 
 If your property was orchard land before 1950, treat that as a reason to test both lead and arsenic together rather than assuming one clean panel from years ago still applies.
 
-Not sure what your test results mean or where to start? [Reach out for a free estimate](/#contact). We're licensed and insured in Washington, we work wells from Leavenworth to Moses Lake every week, and we'll tell you straight whether you need a $380 fitting swap or something bigger.
+Not sure what your test results mean or where to start? [Reach out for a free estimate](/#contact). We'll tell you straight whether you need a $380 fitting swap or something bigger.
 
 ## Frequently Asked Questions
 

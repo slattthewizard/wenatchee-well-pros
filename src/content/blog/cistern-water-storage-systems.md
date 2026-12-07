@@ -2,7 +2,7 @@
 title: "Cistern Water Storage Systems for Low-Yield Wells: Sizing, Costs, and Booster Pumps"
 navTitle: "Cistern Water Storage Systems"
 metaTitle: "Cistern Water Storage for Low-Yield Wells: Sizing & Costs"
-metaDescription: "Struggling with a weak well? See how cistern water storage systems work, what tank size you need, real installation costs, and booster pump options. Wenatchee Well Pros, (509) 300-5151."
+metaDescription: "Weak well? How cistern water storage systems work, what tank size you need, installation costs, and booster pump options near Wenatchee. (509) 300-5151."
 primaryKeyword: "cistern water storage well"
 secondaryKeywords: "cistern for well water, water storage tank for well, low yield well storage, booster pump well system, well storage tank sizing"
 publishedDate: "2026-07-16"
@@ -52,7 +52,7 @@ A cistern water storage setup has four parts working together, and understanding
 
 **Controls and protection.** A quality installation includes low-level shutoff so the booster pump never runs the cistern dry, plus dry-run protection on the well pump itself. These two safeguards are what separate a system that runs trouble-free for fifteen years from one that burns out a pump in its first summer.
 
-Teresa, who owns a small hobby farm outside Chelan, called us in the spring of 2025 after her well tested at 1.8 GPM, barely enough for her house let alone her chickens and a vegetable garden. We installed a 2,000-gallon buried cistern with a constant-pressure booster for $6,400. Her well now fills the tank continuously in the background, and she waters the garden every evening without a second thought about running dry.
+Picture a small hobby farm where the well tests at 1.8 GPM, barely enough for the house, let alone chickens and a vegetable garden. A buried cistern with a constant-pressure booster changes that. The well fills the tank continuously in the background, and the garden gets watered every evening without a second thought about running dry.
 
 ## Sizing a Cistern for Your Well and Household
 
@@ -60,7 +60,7 @@ Getting the size right matters more than most homeowners expect. Too small, and 
 
 The starting point is your well's yield, not your household usage. A well producing 1 GPM adds 60 gallons an hour, 1,440 gallons a day, whether anyone is home or not. Your cistern needs to bridge the gap between that steady trickle and your peak-hour demand.
 
-A rough rule we use in the field: size the cistern to cover 1 to 2 days of household use, plus a buffer for the lowest-yield week of late summer. For most families that lands between 1,500 and 3,000 gallons. Larger properties with irrigation, livestock, or guest capacity often go to 3,000 to 5,000 gallons.
+A rough rule of thumb: size the cistern to cover 1 to 2 days of household use, plus a buffer for the lowest-yield week of late summer. For most families that lands between 1,500 and 3,000 gallons. Larger properties with irrigation, livestock, or guest capacity often go to 3,000 to 5,000 gallons.
 
 | Well Yield | Household Type | Recommended Cistern Size |
 |---|---|---|
@@ -87,8 +87,6 @@ Costs vary with tank size, burial depth, and how far the cistern sits from both 
 
 A full turnkey system, tank, booster, controls, and installation, usually lands between $3,500 and $9,000 for most homes, with larger farm-scale setups running higher. Compare that to hydrofracturing at $5,000 to $10,000 with variable results, or a new well that commonly runs $25,000 to $50,000 or more in our region. For a well that's simply slow rather than dead, storage is usually the better dollar-for-dollar fix.
 
-Hank runs a small orchard block near Quincy and was quoted $34,000 for a new well after his old one tested at 2 GPM during peak irrigation season. Instead, we installed a 4,000-gallon cistern with a booster pump and separate irrigation feed for $10,800. Two seasons in, his orchard rows and his kitchen faucet have never competed for water again.
-
 If your well tested low and you want real numbers for your property instead of a national average, [get a free written estimate](/#contact). We'll look at your yield, your usage, and your site before recommending a size.
 
 ## Booster Pumps: Turning Trickle Flow Into Real House Pressure
@@ -99,7 +97,7 @@ A booster pump sits between the cistern and your house plumbing, usually alongsi
 
 Most residential booster setups fall into the same price range as a standard well pump repair, with the pump itself running $1,200 to $2,500 installed. Ongoing service is similar to any pressure system: common part repairs run $150 to $450, and if something fails outright, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) treats a booster pump the same as a well pump for diagnosis and parts.
 
-The Reyes family in Cashmere had lived with a weak, sputtering shower for three summers before calling us. Their well tested at 2.2 GPM, workable but not enough for their household's morning routine. We added a 1,800-gallon cistern and a constant-pressure booster for $5,900. Their water pressure now reads steady at 55 PSI whether it's one tap running or three, something their old direct-well setup never managed even in April.
+A common pattern: a household lives with a weak, sputtering shower for summer after summer. The well tests at 2.2 GPM, workable but not enough for the morning routine. Add a cistern and a constant-pressure booster and the pressure holds steady whether one tap is running or three, something a direct-well setup struggles to do.
 
 One thing to plan for: booster pumps are electrical equipment, same as your well pump, and they need a dedicated circuit and correct wiring. Never wire one yourself. If you're not confident around electrical panels or well controls, that's exactly the kind of work to leave to a licensed pro, and it's a place where a mistake can be dangerous, not just expensive.
 

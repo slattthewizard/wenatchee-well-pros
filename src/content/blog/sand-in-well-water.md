@@ -7,7 +7,7 @@ primaryKeyword: "sand in well water"
 secondaryKeywords: "sandy well water, well screen failure, sediment in well water, gritty well water, sand in water from well"
 publishedDate: "2026-06-23"
 tag: "Well Care"
-subtitle: "A teaspoon of sand can destroy a $2,500 pump in under a year. That's not a scare line, it's what we see on service calls across the Wenatchee Valley every single month."
+subtitle: "A teaspoon of sand can destroy a $2,500 pump in under a year. That's not a scare line, it's what sandblasting does to pump impellers in the Wenatchee Valley."
 canonical: "https://wenatcheewellpros.com/blog/sand-in-well-water/"
 faq:
   - question: "Is sand in well water dangerous to drink?"
@@ -19,7 +19,7 @@ faq:
   - question: "Why did sand suddenly appear after years of clean water?"
     answer: "Screen corrosion builds invisibly for years, then crosses a threshold where openings get big enough to pass sand. Sudden sand can also follow a pump replacement (if the new pump is oversized or set lower), a drop in the water table during a dry summer, or physical damage to the casing. The timing of when sand appears, and what changed right before, is the biggest diagnostic clue."
 ---
-A teaspoon of sand can destroy a $2,500 pump in under a year. That's not a scare line, it's what we see on service calls across the Wenatchee Valley every single month.
+A teaspoon of sand can destroy a $2,500 pump in under a year. That's not a scare line, it's what sandblasting does to pump impellers in the Wenatchee Valley.
 
 If you've noticed grit at the bottom of your glass, a sandpaper feel in the toilet tank, or faucet aerators clogging every few weeks, you're right to be concerned. Sand in well water is never normal, and it never fixes itself. The good news is that every cause has a known solution, and most of them cost far less than the pump replacement you're headed for if you wait.
 
@@ -55,7 +55,7 @@ A few patterns point to screen failure rather than a pump or casing issue:
 - Your well is 20+ years old, or it was drilled with a steel screen
 - Sand grains are coarse and uniform, not fine silt or surface soil
 
-Marlene in East Wenatchee called us last spring after finding a quarter inch of sand in her toilet tank. Her well was drilled in 1989 with a mild steel screen. When we pulled the pump, the impellers were worn nearly smooth, and a camera inspection showed two corroded holes in the screen the size of dimes. She'd been sanding down her own pump for at least a year without knowing it. The fix was a stainless liner and a new pump, about $6,200 total. Catching it a year earlier would have saved her the pump.
+A common pattern: you find a quarter inch of sand in the toilet tank of a house on an older well drilled with a mild steel screen. When the pump is pulled, the impellers are worn nearly smooth, and a camera inspection shows corroded holes in the screen. You've been sanding down your own pump for a year or more without knowing it. The fix is a stainless liner and a new pump. Catching it a year earlier could have saved the pump.
 
 ### What fixes a failed screen
 
@@ -69,7 +69,7 @@ Screen and casing work overlaps a lot. If the camera shows damage above the scre
 
 ## Other Causes Worth Ruling Out First
 
-Before anyone quotes you a liner job, make sure the problem is actually the screen. We see plenty of "screen failures" that turn out to be a pump hung three feet too low.
+Before anyone quotes you a liner job, make sure the problem is actually the screen. Plenty of suspected "screen failures" turn out to be a pump hung three feet too low.
 
 ### Pump set too deep
 
@@ -83,7 +83,7 @@ A pump that moves more water than the well can comfortably supply creates high v
 
 If what you're seeing is fine soil, silt, or sediment that spikes after rain or snowmelt, the problem may be up top, not down at the screen. A cracked casing or a loose, degraded well cap lets surface material wash in. That's more than a grit problem. Surface water carries bacteria, nitrates, and whatever's running off nearby orchards. The EPA recommends private well owners [test annually and inspect the wellhead regularly](https://www.epa.gov/privatewells) for exactly this reason. If your sediment comes with a change in taste or smell, get the water tested before anything else.
 
-Rick, who runs a small orchard outside Quincy, learned this the hard way in 2024. His irrigation well started spitting sand mid-season and he figured the screen was gone. Turned out a tractor had clipped the casing two years earlier, leaving a crack just below grade. Every irrigation cycle pulled soil through it. A casing patch and new seal ran him $1,850, a fraction of the liner job he was bracing for. The lesson: diagnose first, then spend.
+Say your irrigation well starts spitting sand mid-season and you figure the screen is gone. It turns out a tractor clipped the casing years earlier, leaving a crack just below grade, and every irrigation cycle pulls soil through it. A casing patch and new seal costs a fraction of the liner job you were bracing for. The lesson: diagnose first, then spend.
 
 Not sure which cause fits your situation? [Request a free estimate](/#contact) and we'll camera the well, check the pump depth, and give you a straight answer before you commit to anything.
 
@@ -127,7 +127,7 @@ The standard fix for a failed screen. A properly sized stainless screen and line
 
 ### 5. Replace the pump with sand-resistant equipment
 
-If your pump has been eating sand, it's likely on borrowed time even after the source is fixed. When replacement day comes, there are submersibles built with harder impellers and sand-shedding designs that handle our valley's geology far better than the bargain units. Our [well pump replacement](/well-pump-replacement-wenatchee/) crew installs them regularly in sandy wells around Quincy and Moses Lake.
+If your pump has been eating sand, it's likely on borrowed time even after the source is fixed. When replacement day comes, there are submersibles built with harder impellers and sand-shedding designs that handle our valley's geology far better than the bargain units. Our [well pump replacement](/well-pump-replacement-wenatchee/) service covers sandy wells around Quincy and Moses Lake.
 
 ### 6. Drill a new well
 
@@ -143,7 +143,7 @@ Maybe you can't schedule the repair this week. Fair enough. A few moves will lim
 - **Clean aerators and check valves.** Clogged screens at fixtures make the pump work harder against restriction.
 - **Listen to the pump.** A sand-worn pump often gets louder or starts short cycling. New noises mean you're closer to failure than you think.
 
-One more from the field. Dale in Cashmere noticed grit in his water in June 2025 and decided he'd deal with it after harvest. By October, his pump was drawing 30 percent more amps and the pressure tank had a half inch of sand packed in the bottom. The screen liner he eventually needed was always going to cost about $4,500. The pump, the tank bladder, and the emergency weekend call were another $3,900 he didn't have to spend. Sand problems are patient. Your equipment isn't.
+One more pattern to avoid. Say you notice grit in your water in June and decide to deal with it after harvest. By October the pump is drawing noticeably more amps and the pressure tank has sand packed in the bottom. The screen liner was always going to be needed, but now the pump, the tank bladder, and an emergency weekend call get added to the bill. Sand problems are patient. Your equipment isn't.
 
 If you're seeing sand today, the smart move is a camera inspection and a pump check before anything else fails. Our [well pump repair](/well-pump-repair-wenatchee/) team runs diagnostics across Wenatchee, Leavenworth, Chelan, and the whole valley, and estimates are always free. Call [(509) 300-5151](tel:+15093005151) and we'll get eyes on it, usually within a day or two.
 

@@ -21,7 +21,7 @@ faq:
 ---
 A lot of the wells serving homes around Wenatchee, Cashmere, and Chelan were drilled in the 70s and 80s. The pumps and tanks bolted to them? Many haven't been touched since the Reagan administration. If that sounds like your place, you're not running a well system. You're running an experiment.
 
-Here's the thing, though. You almost never need to replace everything at once. That's the mistake we see most often with an old well system upgrade: homeowners either ignore the whole thing until it dies on a Friday night, or they panic and pay for a full teardown they didn't need.
+Here's the thing, though. You almost never need to replace everything at once. That's the common mistake with an old well system upgrade: homeowners either ignore the whole thing until it dies on a Friday night, or they panic and pay for a full teardown they didn't need.
 
 There's a smarter middle path. Some parts of an aging well system fail early and take other parts down with them. Other parts can soldier on for decades. In this guide, we'll walk through the order that actually makes sense, what each piece costs here in North Central Washington, and which upgrades are worth adding while the system's already open.
 
@@ -47,11 +47,11 @@ When budget is tight, and it usually is, replace in the order that protects the 
 
 ### First: the pressure tank
 
-This surprises people. The tank seems like the boring part. But a failed pressure tank is the number one pump killer we see in Chelan and Douglas counties.
+This surprises people. The tank seems like the boring part. But a failed pressure tank is one of the biggest pump killers in Chelan and Douglas counties.
 
 Here's why. The tank's air bladder stores pressurized water so your pump doesn't have to start for every glass of water. When the bladder fails, the tank waterlogs and the pump starts cycling constantly. Every start is a surge of heat and torque on the motor. A pump that should start 40 times a day starts 300 times. It cooks itself.
 
-Dale in Cashmere learned this the expensive way. His pump was clicking on every 40 seconds, and he figured he'd deal with it after harvest. Two weeks later the pump motor burned out 180 feet down. Instead of a $1,400 [pressure tank replacement](/pressure-tank-replacement-wenatchee/), he paid $3,800 to pull and replace the pump, plus the tank he still needed anyway.
+Here's how it goes wrong. Say your pump is clicking on every 40 seconds, and you figure you'll deal with it after harvest. Two weeks later the pump motor burns out 180 feet down. Instead of a $1,400 [pressure tank replacement](/pressure-tank-replacement-wenatchee/), you pay $3,800 to pull and replace the pump, plus the tank you still needed anyway.
 
 If your tank is original to the house, replace it first. Full stop.
 
@@ -73,7 +73,7 @@ One honest caveat: if your pump is under 10 years old and testing strong, leave 
 
 Whenever the pump comes up, inspect what it hangs from. Galvanized drop pipe from the 70s and 80s corrodes and develops pinhole leaks, which means the pump runs constantly trying to maintain pressure it's leaking back down the well.
 
-Marie, on a 1987 system outside Leavenworth, called us about an electric bill that had crept up $90 a month. Her pump was fine. The galvanized drop pipe had three pinhole leaks, so the pump was running 14 hours a day to keep up. New poly drop pipe and wire cost her about $1,600 and paid for itself in 18 months of power savings.
+A common pattern: an electric bill on a 1987 system creeps up $90 a month. The pump is fine, but the galvanized drop pipe has three pinhole leaks, so the pump runs 14 hours a day to keep up. New poly drop pipe and wire at about $1,600 can pay for itself in 18 months of power savings.
 
 Old submerged wiring with cracked insulation is also a common cause of nuisance breaker trips. Replace pipe and wire while the pump's out of the hole. Pulling everything twice doubles the labor.
 
@@ -116,7 +116,7 @@ Power outages here come with windstorms in fall and ice in winter. No power mean
 
 Single-digit January nights in the valley split pipes and crack pressure switches every year. If your pump house insulation is original, upgrade it during the project, not after the first freeze warning.
 
-The Kowalskis bought a place near Quincy in 2024 with an untouched 1979 well system. We staged their upgrade: tank and switch that fall for $1,900, then pump, poly drop pipe, and a constant pressure controller the next spring for $6,200. Total was about $8,100 over 18 months, no emergencies, no dry days, and their summer pressure went from 38 PSI swings to a steady 58.
+Here's what a staged upgrade can look like on an untouched 1979 well system: tank and switch one fall for $1,900, then pump, poly drop pipe, and a constant pressure controller the next spring for $6,200. Total is about $8,100 over 18 months, with no emergencies and no dry days, and summer pressure goes from wide swings to a steady 58 PSI.
 
 ## Where to Stop: What's Not a DIY Job
 

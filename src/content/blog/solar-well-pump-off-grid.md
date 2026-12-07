@@ -21,7 +21,7 @@ faq:
 ---
 The quote to run power to the well is $34,000. The well itself is already drilled. There is water down there, the parcel is beautiful, and the only thing standing between you and using it is a utility line that has to cross half a mile of somebody else's ground.
 
-This is a conversation we have several times a year, on grazing ground out toward Moses Lake, on remote parcels above Chelan, and on orchard blocks where a corner of the property is nowhere near existing service. In most of those cases, a solar well pump costs less than the power line and solves the problem permanently.
+It's a common situation on grazing ground out toward Moses Lake, on remote parcels above Chelan, and on orchard blocks where a corner of the property is nowhere near existing service. In many of those cases, a solar well pump costs less than the power line and solves the problem permanently.
 
 It is not a drop-in replacement for a conventional pump, though, and the places where it disappoints people are predictable. This guide covers what solar pumping does well, where it falls short, what a real system costs, and how to tell which category your property falls into. If you have a well with no power to it, [call us at (509) 300-5151](tel:+15093005151) and we can tell you fairly quickly whether this is a fit.
 

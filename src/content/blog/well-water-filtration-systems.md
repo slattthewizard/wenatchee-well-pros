@@ -7,7 +7,7 @@ primaryKeyword: "well water filtration system"
 secondaryKeywords: "well water filter, whole house filtration for well water, well water treatment system, iron filter for well water, UV filter for well water"
 publishedDate: "2026-07-11"
 tag: "Well Care"
-subtitle: "Here's an uncomfortable number. About half the water treatment equipment we see installed on wells around Wenatchee is treating a problem the water never had."
+subtitle: "Here's an uncomfortable truth. Plenty of water treatment equipment installed on wells around Wenatchee is treating a problem the water never had."
 canonical: "https://wenatcheewellpros.com/blog/well-water-filtration-systems/"
 faq:
   - question: "What's the best well water filtration system for this area?"
@@ -19,7 +19,7 @@ faq:
   - question: "Will a water softener remove iron from my well water?"
     answer: "Only a little. Softeners handle dissolved iron up to about 2 to 3 ppm, and higher levels foul the resin and ruin the unit. If you've got visible orange staining, get the iron tested, because you likely need a dedicated air injection iron filter instead of, or in addition to, a softener."
 ---
-Here's an uncomfortable number. About half the water treatment equipment we see installed on wells around Wenatchee is treating a problem the water never had. Somebody paid $3,000 for a softener when the real issue was iron. Or bought a fancy carbon system for water that just needed a $40 sediment cartridge.
+Here's an uncomfortable truth. Plenty of water treatment equipment installed on wells around Wenatchee is treating a problem the water never had. Somebody pays $3,000 for a softener when the real issue is iron. Or buys a fancy carbon system for water that just needs a $40 sediment cartridge.
 
 You're on a well, so clean water is your job, not the city's. Fair enough. The good news is that a well water filtration system doesn't have to be complicated or expensive once you know what's actually in your water. Most homes in Chelan, Douglas, and Grant counties need one or two pieces of equipment, not the five-stage monster some salesman wants to bolt to your wall.
 
@@ -77,19 +77,19 @@ A properly sized ion-exchange softener fixes scale, soap scum, and the early dea
 
 For real iron problems, an air injection oxidizing filter (often sold as AIO or Katalox systems) is the local standard. It oxidizes the iron, traps it in the media bed, and backwashes it out. Installed cost is $1,800 to $3,200, and a good one handles iron levels that would destroy a softener.
 
-Dale up in Cashmere is a good example. He'd replaced two softeners in six years trying to kill the orange staining in his bathrooms. His iron tested at 6 ppm, double what any softener can survive. One air injection filter, $2,400 installed, and three years later his toilets are still white. He spent $5,000 on the wrong equipment before spending $2,400 on the right one.
+Here's a common pattern. Say you replace two softeners in six years trying to kill the orange staining in your bathrooms. Then the iron tests at 6 ppm, double what a softener can handle. One air injection filter sized for that iron is the right equipment, and the money spent on the wrong equipment first is the real loss.
 
 ### UV systems: the bacteria insurance policy
 
 An ultraviolet disinfection system kills bacteria and viruses as water passes a UV lamp. Installed cost runs $800 to $1,500, plus a $100 to $150 lamp every year. UV needs clear water to work, so it usually sits downstream of a sediment filter.
 
-Rita near Leavenworth got a coliform-positive test when she sold her cabin in 2024. The buyer's lender wouldn't close without clean water. We shocked the well, fixed a cracked well cap that was letting surface water in, and installed a UV unit for $1,100. Retest came back clean nine days later and the sale closed on schedule. The UV system now protects the new owners every time spring runoff gets aggressive.
+Say you're selling a cabin and the test comes back coliform-positive, and the buyer's lender won't close without clean water. The fix is to shock the well, repair a cracked well cap that's letting surface water in, and add a UV unit. A clean retest follows, and the sale can close. The UV system then keeps protecting the property every time spring runoff gets aggressive.
 
 ### Reverse osmosis: for the stuff you drink
 
 An under-sink RO unit strips nitrates, arsenic, lead, and most dissolved contaminants from your drinking and cooking water. Installed cost is $400 to $900, with $100 a year in filters. Whole-house RO exists but it's overkill for almost everyone, wasting water and money to purify what you flush down the toilet.
 
-Marie outside Quincy tested her well after her daughter got pregnant. Nitrates came back at 12 mg/L, over the EPA limit. A whole-house nitrate system would've run her north of $6,000. Instead she put a $550 RO unit under the kitchen sink for drinking and cooking water, then retested to confirm output at under 1 mg/L. Right-sized fix, one-tenth the price.
+Say you test your well after someone in the house becomes pregnant, and nitrates come back at 12 mg/L, over the EPA limit. A whole-house nitrate system would run north of $6,000. Instead, an under-sink RO unit for drinking and cooking water, followed by a retest to confirm the output, is a right-sized fix at a fraction of the price.
 
 ### Carbon filters: taste and smell
 
@@ -97,7 +97,7 @@ Whole-house carbon systems ($1,200 to $2,500 installed) remove chlorine taste af
 
 ## What a Well Water Filtration System Costs Around Wenatchee
 
-Here's the local pricing picture in one table, based on what we see installed in Chelan, Douglas, and Grant counties.
+Here's the local pricing picture in one table, for Chelan, Douglas, and Grant counties.
 
 | System | Fixes | Installed Cost | Annual Upkeep |
 |---|---|---|---|
@@ -128,7 +128,7 @@ The [EPA's private well resources](https://www.epa.gov/privatewells) are a solid
 
 ## Filtration Won't Fix a Failing Well System
 
-One thing we see constantly. A homeowner blames the water when the real problem is the equipment pulling it.
+A common mistake: a homeowner blames the water when the real problem is the equipment pulling it.
 
 Cloudy water that clears when it sits is usually air, not contamination. Sudden sand can mean a dropping water table or a worn pump, which is a [well pump repair](/well-pump-repair-wenatchee/) call, not a filter purchase. Rusty water that shows up only first thing in the morning often points to a corroding pressure tank or old galvanized pipe, and a [pressure tank replacement](/pressure-tank-replacement-wenatchee/) solves what no filter can.
 

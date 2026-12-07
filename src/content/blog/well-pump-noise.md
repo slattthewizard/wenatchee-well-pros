@@ -23,7 +23,7 @@ A healthy well pump is one you never hear. So if you're standing in your pump ho
 
 Here's the good news. A well pump making noise is almost always trying to tell you exactly what's wrong, and most of the time the fix is a lot cheaper than a new pump. The trick is knowing which sounds mean "fix it this week" and which ones mean "shut it off right now."
 
-We've pulled pumps from Leavenworth to Moses Lake for years, and the same handful of noises come up over and over. In this guide we'll break down what clicking, grinding, humming, and a few other sounds actually mean, what each repair typically costs in North Central Washington, and the point where you should put the tools down and pick up the phone.
+The same handful of noises come up over and over on wells from Leavenworth to Moses Lake. In this guide we'll break down what clicking, grinding, humming, and a few other sounds actually mean, what each repair typically costs in North Central Washington, and the point where you should put the tools down and pick up the phone.
 
 ## First, Figure Out Where the Noise Is Coming From
 
@@ -35,7 +35,7 @@ Before you can decode the sound, you need to know what's making it. Most well sy
 
 **The pipes.** Banging, gurgling, and vibration often come from the plumbing, not the pump. Air in the lines and water hammer are the usual suspects here.
 
-Quick test: stand by the pressure tank with a faucet running and just listen for two minutes. Note when the sound happens. Constant? Only when the pump kicks on? Every 20 to 40 seconds in a loop? That timing matters more than the sound itself, and it's the first thing our techs will ask about. If you'd rather have a pro listen instead, [call us at (509) 300-5151](tel:+15093005151) and we'll talk it through before anyone rolls a truck.
+Quick test: stand by the pressure tank with a faucet running and just listen for two minutes. Note when the sound happens. Constant? Only when the pump kicks on? Every 20 to 40 seconds in a loop? That timing matters more than the sound itself, and it's the first thing a tech will ask about. If you'd rather have a pro listen instead, [call us at (509) 300-5151](tel:+15093005151) and we'll talk it through before anyone rolls a truck.
 
 ## Clicking: The Most Common Well Pump Noise (and Often the Cheapest Fix)
 
@@ -45,11 +45,11 @@ One solid click when the pump starts and one when it stops is just your pressure
 
 This is the classic sign of short cycling. The pump turns on, hits pressure fast, shuts off, pressure drops fast, and it starts again. Round and round. Nine times out of ten the cause is a waterlogged pressure tank. The air charge inside the tank is gone, so there's no cushion, and the pump cycles constantly. We covered the full diagnosis in our post on [well pump short cycling](/blog/well-pump-short-cycling/), but the short version is this: every unnecessary start shaves life off your pump motor.
 
-Dale in Cashmere heard his pressure switch start clicking every half minute in March and figured it could wait until after harvest prep. Two weeks later the pump motor burned out from the constant starts. Instead of a roughly $750 [pressure tank replacement](/pressure-tank-replacement-wenatchee/), he was looking at $2,400 to pull and replace a submersible pump at 220 feet. The clicking was the warning. The dead pump was the bill.
+Say your pressure switch starts clicking every half minute and you figure it can wait until after harvest prep. Two weeks later the pump motor burns out from the constant starts. Instead of a [pressure tank replacement](/pressure-tank-replacement-wenatchee/), you're looking at the cost of pulling and replacing a submersible pump at 220 feet. The clicking was the warning. The dead pump was the bill.
 
 ### Rapid chattering or buzzing clicks
 
-A machine-gun chatter from the switch usually means burned or pitted contacts inside the pressure switch itself. Switches run $25 to $50 in parts and they're a common service call for us, usually $150 to $350 installed. Our guide to [pressure switch problems](/blog/pressure-switch-problems/) walks through what fails and why. One safety note: the switch has live 240-volt wiring inside. Looking is fine. Poking with a screwdriver is not.
+A machine-gun chatter from the switch usually means burned or pitted contacts inside the pressure switch itself. Switches run $25 to $50 in parts and they're a common repair, usually $150 to $350 installed. Our guide to [pressure switch problems](/blog/pressure-switch-problems/) walks through what fails and why. One safety note: the switch has live 240-volt wiring inside. Looking is fine. Poking with a screwdriver is not.
 
 ## Grinding or Rattling: Shut the Pump Off Now
 
@@ -61,7 +61,7 @@ The usual causes:
 - **Sand or sediment in the pump.** Common around here, especially in wells near the Columbia and Wenatchee rivers and in heavily pumped irrigation areas. Sand chews through impellers like sandpaper.
 - **A damaged or loose impeller.** Broken impeller pieces rattle around inside the pump housing. You'll often see reduced pressure along with the noise.
 
-Rob runs a small orchard property outside Quincy with a 280-foot irrigation well. Last July he noticed a faint grinding at the wellhead but kept watering through a heat stretch. By August the pump was moving half its normal flow. When we pulled it, the impellers were worn paper thin from sand. The repair ran $1,900. Pulling it at the first grind would have meant new impellers and a screen fix for about half that.
+Say you run a small orchard property with a 280-foot irrigation well. You notice a faint grinding at the wellhead but keep watering through a heat stretch. A month later the pump is moving half its normal flow, and when it's pulled the impellers are worn paper thin from sand. Pulling it at the first grind would likely have meant new impellers and a screen fix for much less.
 
 If you hear grinding, flip the pump breaker off and leave it off. Then [request a free estimate](/#contact) and we'll get a tech out, usually same day in the Wenatchee Valley. A grinding pump that keeps running rarely survives the week.
 
@@ -75,7 +75,7 @@ Three common causes:
 2. **A seized or stuck impeller.** Sediment, scale, or a small rock can jam the impeller so the motor can't turn it.
 3. **A motor that's seizing.** Worn bearings eventually lock the shaft entirely. At that point you're shopping for a pump.
 
-Marlene in East Wenatchee did this one exactly right. Her pump hummed one morning with no water at the tap, she shut the breaker off, and she called us before lunch. It was a $325 capacitor and control box repair, done that afternoon. If she'd left the breaker on, the thermal overload would have tripped repeatedly until the windings failed, and a comparable pump replacement in her area runs $2,000 to $3,500. Same noise, two very different bills, and the only difference was the breaker.
+Here's the right way to handle it. Say your pump hums one morning with no water at the tap. You shut the breaker off and call a pro before lunch, and it turns out to be a capacitor and control box repair. If you'd left the breaker on, the thermal overload would have tripped repeatedly until the windings failed, and a pump replacement runs $2,000 to $3,500. Same noise, two very different bills, and the only difference is the breaker.
 
 A humming pump sometimes trips the breaker on its own. If yours does, don't keep resetting it. Repeated tripping means a real electrical fault, and forcing the breaker over and over is the most expensive habit a well owner can have.
 
@@ -83,7 +83,7 @@ A humming pump sometimes trips the breaker on its own. If yours does, don't keep
 
 Not every sound is a clicking, grinding, or humming problem. A few more you might hear around a North Central Washington well system:
 
-**Gurgling or sputtering.** Air is getting into the system. Sometimes it's a small leak in the drop pipe or a bad check valve. In dry years, it can mean the water level has dropped near the pump intake, which matters in our climate. After a low-snowpack winter, we see this from Chelan down to Moses Lake by late summer. Sputtering faucets plus a hot summer is worth a water level check.
+**Gurgling or sputtering.** Air is getting into the system. Sometimes it's a small leak in the drop pipe or a bad check valve. In dry years, it can mean the water level has dropped near the pump intake, which matters in our climate. After a low-snowpack winter, this can show up from Chelan down to Moses Lake by late summer. Sputtering faucets plus a hot summer is worth a water level check.
 
 **Banging or knocking pipes.** Usually water hammer, where fast-closing valves slam moving water to a stop. Annoying, hard on fittings, and fixable with arrestors or pressure adjustments. A failing check valve can also bang once each time the pump shuts off.
 
@@ -108,7 +108,7 @@ Here's what these repairs typically run in Chelan, Douglas, and Grant counties. 
 
 Two patterns jump out of that table. First, the noises people ignore longest (clicking) have the cheapest fixes. Second, the price of waiting is steep. A $300 switch problem left alone becomes a $2,500 pump problem, because every symptom on this list puts extra wear on the motor.
 
-Age matters too. If your pump is past 12 to 15 years old and making noise, putting repair money into it may not pencil out. We'll tell you straight either way. Our [well pump repair](/well-pump-repair-wenatchee/) techs carry the parts to fix most noise problems in one visit, and if replacement really is the smarter move, you'll get real numbers, not a sales pitch. Estimates are free, so [get yours scheduled here](/#contact) or call [(509) 300-5151](tel:+15093005151). We answer 24/7, because no-water emergencies don't keep business hours.
+Age matters too. If your pump is past 12 to 15 years old and making noise, putting repair money into it may not pencil out. We'll tell you straight either way. Our [well pump repair](/well-pump-repair-wenatchee/) service covers noise problems, and if replacement really is the smarter move, you'll get real numbers, not a sales pitch. Estimates are free, so [get yours scheduled here](/#contact) or call [(509) 300-5151](tel:+15093005151). We answer 24/7, because no-water emergencies don't keep business hours.
 
 One more thing worth doing while a tech is on site: if your system has been sucking air or pumping sediment, have the water checked. The Washington State Department of Health recommends private well owners [test their water at least once a year](https://doh.wa.gov/community-and-environment/drinking-water/contaminants/testing-your-water), and a disturbed well is exactly when contamination sneaks in.
 

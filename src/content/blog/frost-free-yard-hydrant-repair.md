@@ -17,11 +17,11 @@ faq:
   - question: "Can I leave a hose attached to a frost-free yard hydrant?"
     answer: "Not through freezing weather, unless the hydrant has a specific drainable backflow assembly rated for a permanent connection. A hose left on the spout blocks the air path the riser needs to drain, which is exactly how stock tank hydrants on ranch properties end up freezing and splitting underground every winter. Disconnect hoses before the first hard freeze or have a proper drainable fitting installed."
   - question: "How deep does a frost-free yard hydrant need to be buried in the Wenatchee area?"
-    answer: "Frost in North Central Washington typically penetrates about 24 inches, and hydrants sold for this climate are usually rated for a 3 to 4 foot bury depth on the buried valve, well below that line. If your hydrant is an older or shallower installation, or you're not sure how deep it was set, that's worth confirming before you count on it through a hard winter. --- Wenatchee Well Pros services wells, pumps, pressure systems, and yard hydrants for orchard, ranch, and homestead properties throughout Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Licensed and insured in Washington. Free estimates, straight answers, and 24/7 emergency well service when something splits in the cold."
+    answer: "Frost in North Central Washington typically penetrates about 24 inches, and hydrants sold for this climate are usually rated for a 3 to 4 foot bury depth on the buried valve, well below that line. If your hydrant is an older or shallower installation, or you're not sure how deep it was set, that's worth confirming before you count on it through a hard winter."
 ---
 You push the handle all the way down, walk away, and come back to find water still dribbling out of the spout. Or you had zero trouble all summer, then the first hard freeze of the year splits the riser open underground where you can't even see it happen.
 
-Both complaints land on the same call sheet, frost-free yard hydrant repair. They sound like different problems, but on almost every property we visit around Wenatchee, they trace back to the same two parts, a worn plunger seal at the bottom of the hydrant and a weep hole that isn't draining like it's supposed to. Get either one wrong and you're looking at a cracked riser, a wasted winter's worth of water, or a hydrant that has to be dug up and replaced instead of rebuilt for a fraction of the cost.
+Both complaints land on the same call sheet, frost-free yard hydrant repair. They sound like different problems, but on most properties around Wenatchee, they trace back to the same two parts, a worn plunger seal at the bottom of the hydrant and a weep hole that isn't draining like it's supposed to. Get either one wrong and you're looking at a cracked riser, a wasted winter's worth of water, or a hydrant that has to be dug up and replaced instead of rebuilt for a fraction of the cost.
 
 This guide walks through how a frost-free hydrant actually shuts off below the frost line, why the weep hole matters more than most people realize, and the specific failures that show up on orchard and livestock properties more than anywhere else. If your hydrant is dripping right now or already frozen solid, [call us at (509) 300-5151](tel:+15093005151) and we'll get you a straight answer on repair versus replacement before you start digging.
 
@@ -49,7 +49,7 @@ Backflow prevention isn't just about freeze protection either. The EPA's [privat
 
 A hydrant that keeps dripping after you've shut it off almost always comes down to the buried valve itself. The rubber washer or seal on the plunger wears out over years of use, mineral buildup pits the metal seat it presses against, or the connecting rod slips out of adjustment so the plunger never fully seats even though the handle looks like it's all the way down.
 
-Roy Tillman grows cherries and apples on a family orchard outside Quincy, and one of his yard hydrants had been dribbling for weeks by the time he called us. He'd assumed it was just old and past saving. It turned out the plunger washer had perished, a common failure on a hydrant that's seen fifteen-plus seasons of hard water. We pulled the stem, replaced the rebuild kit, and had it sealing tight again for $310, parts and labor included.
+A common pattern: an orchard yard hydrant dribbles for weeks, and the owner assumes it's just old and past saving. Often the plunger washer has perished, a typical failure on a hydrant that's seen fifteen-plus seasons of hard water. Replacing the rebuild kit gets it sealing tight again for around $310, parts and labor included.
 
 A hydrant that won't fully shut off wastes real water over a season, an issue any orchard operation running drip lines or micro-sprinklers off the same supply feels directly. It also means the riser above the valve never fully drains, since water is still trickling up through a valve that hasn't sealed, which sets up the exact freeze risk described above even on a hydrant that was working fine the year before.
 
@@ -57,11 +57,11 @@ A hydrant that won't fully shut off wastes real water over a season, an issue an
 
 The second failure mode is the opposite complaint. The handle shuts off cleanly, water stops at the spout, but the riser stays full because nothing is draining out the bottom.
 
-The Voss family runs cattle and a few horses on their place outside Moses Lake, with a yard hydrant feeding a float-valve stock tank through a hose left connected most of the year for convenience. That hose blocked the air path at the spout all winter without anyone realizing it. The riser froze solid in a January cold snap, and the housing split about two feet underground, invisible until spring thaw brought a wet, muddy patch to the surface. By the time we dug it up, the whole unit needed replacing rather than a simple rebuild, which ran $980 including the excavation.
+Picture a place with cattle and a few horses, where a yard hydrant feeds a float-valve stock tank through a hose left connected most of the year for convenience. That hose blocks the air path at the spout all winter without anyone realizing it. The riser freezes solid in a January cold snap, and the housing splits about two feet underground, invisible until spring thaw brings a wet, muddy patch to the surface. By then the whole unit needs replacing rather than a simple rebuild, which can run $980 including the excavation.
 
-Denise Okafor in Cashmere ran into the same drainage failure from a different cause. She'd had a backflow preventer added to her yard hydrant to keep well water from siphoning back into the supply line, good instinct, wrong device. The one installed wasn't a drainable type built for freeze climates, so it sealed the top just like a forgotten hose would. Her hydrant cracked two winters in a row before we diagnosed the real cause and swapped in a code-compliant, drainable backflow assembly along with a fresh plunger kit, for $340.
+The same drainage failure can come from a different cause. Say a backflow preventer was added to a yard hydrant to keep well water from siphoning back into the supply line, good instinct, wrong device. If it isn't a drainable type built for freeze climates, it seals the top just like a forgotten hose would, and the hydrant can crack winter after winter. The fix is a code-compliant, drainable backflow assembly along with a fresh plunger kit, for around $340.
 
-Both cases point to the same lesson. A frost-free hydrant only works if the whole system, valve, rod, weep hole, and whatever's attached to the spout, stays open to drain every single time it's shut off.
+Both scenarios point to the same lesson. A frost-free hydrant only works if the whole system, valve, rod, weep hole, and whatever's attached to the spout, stays open to drain every single time it's shut off.
 
 ## Frost-Free Hydrant Repair Costs: Rebuild, Replace, or Just Adjust
 
@@ -84,7 +84,7 @@ Orchard and livestock operations run yard hydrants harder and longer than a typi
 
 Drip irrigation and micro-sprinkler systems in orchard blocks around Quincy and the Columbia River valley often tap a yard hydrant as the fill point, with hoses or quick-connect fittings left attached for most of the growing season. Frost protection is its own complication here too. Orchards running overhead sprinklers on blossom-frost nights in April lean on the exact same hydrants, cycling them on and off through freezing overnight temperatures at the worst possible time for a worn seal to fail.
 
-Livestock properties add a second layer, since stock tanks with float valves are often plumbed to stay connected to a yard hydrant year-round rather than seasonally, the way the Voss place was set up outside Moses Lake. That's convenient in July and a freeze risk every single winter unless someone remembers to disconnect it or the hydrant has a properly draining backflow setup that can handle a permanent hose connection.
+Livestock properties add a second layer, since stock tanks with float valves are often plumbed to stay connected to a yard hydrant year-round rather than seasonally. That's convenient in July and a freeze risk every single winter unless someone remembers to disconnect it or the hydrant has a properly draining backflow setup that can handle a permanent hose connection.
 
 If your property falls into either category, a fall inspection is worth the $150 to $250 service call. We check the plunger seal, confirm the weep hole is actually draining, and look at whatever's connected to the spout before the first hard freeze rather than after.
 
@@ -121,4 +121,4 @@ Frost in North Central Washington typically penetrates about 24 inches, and hydr
 
 ---
 
-*Wenatchee Well Pros services wells, pumps, pressure systems, and yard hydrants for orchard, ranch, and homestead properties throughout Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Licensed and insured in Washington. Free estimates, straight answers, and [24/7 emergency well service](/emergency-well-service-wenatchee/) when something splits in the cold.*
+*Wenatchee Well Pros services wells, pumps, pressure systems, and yard hydrants for orchard, ranch, and homestead properties throughout Wenatchee, East Wenatchee, Cashmere, Leavenworth, Chelan, Quincy, and Moses Lake. Free estimates, straight answers, and [24/7 emergency well service](/emergency-well-service-wenatchee/) when something splits in the cold.*

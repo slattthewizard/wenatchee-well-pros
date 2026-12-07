@@ -67,7 +67,7 @@ The U.S. Geological Survey has a good plain-language overview of [how groundwate
 
 ## Submersible vs Jet Pumps: How Each Type of Well Pump Works
 
-Around here, roughly 9 out of 10 homes we service run submersible pumps. But jet pumps still show up, especially on older Cashmere and Leavenworth properties with shallow wells near the creeks.
+Around here, most homes run submersible pumps. But jet pumps still show up, especially on older Cashmere and Leavenworth properties with shallow wells near the creeks.
 
 **Submersible pumps** sit underwater near the bottom of the well and push water up. Pushing is efficient. Water can be pushed almost any practical distance, which is why submersibles handle the deep wells common on the benches above East Wenatchee and out toward Quincy.
 
@@ -87,7 +87,7 @@ Here's how they stack up:
 
 If you're weighing the two for a replacement, our full [submersible vs jet pump comparison](/blog/submersible-vs-jet-pump/) goes deeper on which makes sense for your well depth and budget.
 
-Quick local story. Marv, who runs a small orchard property outside Cashmere, had a 1980s deep-well jet pump that lost prime every few weeks. He'd been re-priming it himself for three years, sometimes at 6 a.m. before irrigation. His well was 85 feet with a static water level at 40. We swapped him to a half-horse submersible for $3,200, and his power bill dropped about $14 a month because the submersible doesn't fight suction losses. He told us the best part was never opening that priming plug again.
+Picture an older orchard property with a deep-well jet pump that loses prime every few weeks, so the owner is re-priming it by hand, sometimes at 6 a.m. before irrigation. Swapping to a half-horse submersible for $3,200 can end that routine, and it can trim the power bill about $14 a month because the submersible doesn't fight suction losses. The best part for the owner is never opening that priming plug again.
 
 ## The Pressure Tank and Switch: Small Parts, Big Job
 
@@ -107,7 +107,7 @@ The switch is just a spring-loaded set of electrical contacts that respond to wa
 
 The good news: a switch is a $150 to $350 service call, not a pump replacement. The bad news: a bad switch can mimic a dead pump perfectly. That's why we always tell people not to assume the worst when the water stops.
 
-Karen, up on the south shore of Lake Chelan, called us last August convinced her pump was dead. No water, mid-heat-wave, house full of weekend guests. She'd already gotten a $5,800 replacement quote over the phone from an outfit that never came out. Our tech found a pressure switch with burned contacts and a sediment-plugged nipple. Total bill: $240. She had water again 40 minutes after we pulled in the driveway. Not every call ends that cheap, but plenty do, which is why a real diagnosis beats a phone quote every time. If you want eyes on your system, [schedule a free estimate](/#contact) and we'll come take a look.
+Say you have no water, it's mid-heat-wave, and the house is full of weekend guests. You've already gotten a $5,800 replacement quote over the phone from an outfit that never came out. Then someone actually looks and finds a pressure switch with burned contacts and a sediment-plugged nipple, a $240 fix. Not every call ends that cheap, but plenty do, which is why a real diagnosis beats a phone quote every time. If you want eyes on your system, [schedule a free estimate](/#contact) and we'll come take a look.
 
 ## What This Means for Wells Around Wenatchee
 
@@ -115,13 +115,13 @@ The basics of how a well pump works are the same everywhere. The local condition
 
 **Deep wells work harder.** A pump lifting from 400 feet on a bench above East Wenatchee runs at higher pressure and draws more current than the same pump at 100 feet in the valley. Pump sizing matters more here, and an undersized pump dies young.
 
-**Our water is hard and often sandy.** Mineral scale builds up on impellers and check valves, and fine sediment wears pump internals like liquid sandpaper. It also clogs pressure switch sensing tubes, which is the Karen scenario above.
+**Our water is hard and often sandy.** Mineral scale builds up on impellers and check valves, and fine sediment wears pump internals like liquid sandpaper. It also clogs pressure switch sensing tubes, which is the burned-contacts scenario above.
 
 **Winters bite.** The pump itself sits below the frost line and never freezes, but pressure tanks, switches, and above-ground piping in unheated pump houses absolutely do. One hard cold snap in January keeps our emergency line busy for a week straight. Insulating the pump house before November is cheap insurance.
 
 **Irrigation doubles the workload.** Lots of properties here run sprinklers or drip off the same well that feeds the house. Summer duty cycles in Quincy and Moses Lake can be brutal, with pumps running hours at a stretch through 100-degree weeks.
 
-One more story on that last point. Teresa, outside Moses Lake, watered two acres of pasture off her domestic well every summer. Her 18-year-old pump finally quit on a Friday evening in July, no water for the house or the horses. Our on-call tech pulled the old pump that night and had a new three-quarter-horse unit set by 1 a.m. The pump had lasted 18 years, well past the average, but the lesson stuck: she now keeps our number on the pump house door. The full breakdown of what a job like that costs is on our [well pump replacement page](/well-pump-replacement-wenatchee/).
+One more scenario on that last point. Say you water two acres of pasture off your domestic well every summer, and your 18-year-old pump finally quits on a Friday evening in July, with no water for the house or the horses. That pump lasted well past the average, but the lesson is to keep a service number handy before you need it. The full breakdown of what a job like that costs is on our [well pump replacement page](/well-pump-replacement-wenatchee/).
 
 ## Signs Your Pump Is Struggling, and When to Stop DIY
 
@@ -137,7 +137,7 @@ Any of these getting worse week over week is your cue to act, not wait.
 
 Here's the safety line, and we mean it. Checking your breaker panel and looking at the pressure gauge is homeowner territory. Opening the pressure switch cover, pulling a pump, or working on the wiring is not. Pressure switches carry 240 volts on exposed contacts, and wells plus electricity plus water is a combination that hurts people every year. The EPA's [private well owner resources](https://www.epa.gov/privatewells) are worth bookmarking for the maintenance side, but leave the live electrical work to a licensed tech.
 
-When you hit that line, that's our job. Wenatchee Well Pros handles [well pump repair across the Wenatchee valley](/well-pump-repair-wenatchee/) and everywhere from Leavenworth to Moses Lake, with 24/7 emergency response when the water just stops. Estimates are free and we're licensed and insured in Washington. Call [(509) 300-5151](tel:+15093005151) day or night, or shoot a note to info@wenatcheewellpros.com if it can wait until morning.
+When you hit that line, that's our job. Wenatchee Well Pros handles [well pump repair across the Wenatchee valley](/well-pump-repair-wenatchee/) and everywhere from Leavenworth to Moses Lake, with 24/7 emergency response when the water just stops. Estimates are free. Call [(509) 300-5151](tel:+15093005151) day or night.
 
 ## Frequently Asked Questions
 

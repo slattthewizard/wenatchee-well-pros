@@ -7,7 +7,7 @@ primaryKeyword: "well pump sizing"
 secondaryKeywords: "what size well pump do I need, well pump GPM, well pump horsepower, sizing a submersible well pump, well pump depth chart"
 publishedDate: "2026-07-09"
 tag: "Wells 101"
-subtitle: "Here's a number that surprises almost every homeowner we meet: a well pump that's too big often dies faster than one that's too small. Not a little faster."
+subtitle: "Here's a fact that surprises almost every homeowner: a well pump that's too big often dies faster than one that's too small. Not a little faster."
 canonical: "https://wenatcheewellpros.com/blog/well-pump-sizing/"
 faq:
   - question: "What size well pump do I need for a 3 bedroom house?"
@@ -19,7 +19,7 @@ faq:
   - question: "Can one pump handle both my house and irrigation?"
     answer: "Sometimes, if the well yields enough and the pump is sized for the combined peak demand. On low-yield wells, a better setup is a small pump filling a storage tank with a separate booster for pressure, which protects the well and still delivers strong irrigation flow. For serious acreage, a dedicated irrigation pump usually pays for itself in pump life alone."
 ---
-Here's a number that surprises almost every homeowner we meet: a well pump that's too big often dies faster than one that's too small. Not a little faster. We've seen oversized pumps burn out in 3 years when the right size would've run 15.
+Here's a fact that surprises almost every homeowner: a well pump that's too big often dies faster than one that's too small. Not a little faster. An oversized pump can burn out in 3 years when the right size would've run 15.
 
 It feels backwards. More horsepower should mean more muscle and a longer life, right? That's how trucks work. It's not how pumps work, and the difference costs Wenatchee Valley homeowners thousands every year.
 
@@ -29,13 +29,13 @@ In this guide we'll walk through each number, show you how to estimate your own 
 
 ## Why Well Pump Sizing Matters More Than the Brand on the Box
 
-Folks ask us all the time which pump brand is best. Honest answer? A correctly sized mid-range pump will outlast a premium pump that's the wrong size, almost every time.
+Folks often ask which pump brand is best. Honest answer? A correctly sized mid-range pump will outlast a premium pump that's the wrong size, almost every time.
 
 Here's why. A pump that's oversized for your well and household does one of two things. Either it short cycles, kicking on and off dozens of times an hour because it fills the pressure tank too fast, or it pumps the well down faster than the aquifer can refill it and starts sucking air and sand. Both kill motors. We've covered the short cycling problem in detail in our post on [why well pumps short cycle](/blog/well-pump-short-cycling/), and bad sizing is one of the top causes.
 
 An undersized pump has the opposite problem. It runs constantly trying to keep up, never gets a rest, and overheats. You also live with weak pressure the whole time, which is its own daily frustration.
 
-Gary, up off Nahahum Canyon Road in Cashmere, learned this the expensive way. His old 1/2 HP pump died after 16 good years. The replacement, installed by a handyman buddy, was a 1.5 HP unit because "bigger is better." That pump emptied his low-yield well in about 20 minutes of irrigation, ran dry repeatedly, and seized in 26 months. The correct 1/2 HP replacement we installed cost him $2,900 all in. The wrong pump had cost him $3,400 and lasted barely two years.
+Here's how it plays out. An old 1/2 HP pump dies after 16 good years. The replacement is a 1.5 HP unit because "bigger is better." That pump empties a low-yield well in about 20 minutes of irrigation, runs dry repeatedly, and seizes in 26 months. The correct 1/2 HP replacement costs $2,900 all in. The wrong pump cost $3,400 and lasted barely two years.
 
 ## Step One in Well Pump Sizing: Figure Out Your GPM Demand
 
@@ -69,7 +69,7 @@ Add those up and you have the head the pump must overcome at your target GPM. Th
 
 This is why depth drives horsepower. Around our valley, water levels vary wildly. Homes near the Columbia in East Wenatchee might hit water at 60 feet, while benches above Leavenworth or out in the Quincy basin can run 300 to 500 feet. We break down typical depths by area in [how deep wells run around Wenatchee](/blog/how-deep-are-wells-wenatchee/).
 
-The Hendersons, on a bench property outside Leavenworth, are a good example. Their well is 460 feet deep with a pumping level around 380 feet. The previous owner's 3/4 HP pump technically worked, but it was operating at the ragged edge of its curve, delivering a miserable 4 GPM at the tank. Showers were weak and the motor ran hot. We replaced it with a properly curved 1.5 HP, 10 GPM submersible. Same well, same depth, but now 10 honest GPM at 60 psi, and the motor runs at a comfortable point on its curve instead of redlining.
+A bench property outside Leavenworth is a good example. Say the well is 460 feet deep with a pumping level around 380 feet. A 3/4 HP pump might technically work, but it would be operating at the ragged edge of its curve, delivering a miserable 4 GPM at the tank. Showers are weak and the motor runs hot. Swap in a properly curved 1.5 HP, 10 GPM submersible and the same well, at the same depth, gives 10 honest GPM at 60 psi, with the motor at a comfortable point on its curve instead of redlining.
 
 ## Well Pump Sizing Chart: GPM, Horsepower, and Depth Together
 
@@ -93,13 +93,13 @@ The pump and the pressure tank are a team, and sizing one without the other is a
 
 The rule of thumb: a pump should run at least 1 minute per cycle, and most submersible manufacturers want a minimum of 1 to 2 minutes to cool the motor. That means tank drawdown (the usable water between cut-in and cutoff) should at least equal your pump's GPM. A 12 GPM pump wants 12 plus gallons of drawdown, which usually means a tank with a total volume in the 40 to 80 gallon range.
 
-Put a big pump on a small tank and you've built a short cycling machine. We see it constantly: a homeowner upgrades the pump, keeps the old 20 gallon tank, and six months later the pressure switch contacts are pitted and the motor is wearing out. If your tank is more than 10 years old or undersized for a new pump, it's worth handling both at once. Our [pressure tank replacement service](/pressure-tank-replacement-wenatchee/) pairs tank and pump sizing so the whole system cycles correctly.
+Put a big pump on a small tank and you've built a short cycling machine. It's a common mistake: a homeowner upgrades the pump, keeps the old 20 gallon tank, and six months later the pressure switch contacts are pitted and the motor is wearing out. If your tank is more than 10 years old or undersized for a new pump, it's worth handling both at once. Our [pressure tank replacement service](/pressure-tank-replacement-wenatchee/) pairs tank and pump sizing so the whole system cycles correctly.
 
-For low-yield wells, there's another tool: oversized storage. Marta runs a small market garden south of Quincy on a well that yields just 4 GPM. Instead of an oversized pump that would suck the well dry, we set a 4 GPM pump feeding a 1,500 gallon cistern, with a separate booster pump pressurizing the house and drip lines. Her well pumps gently 24/7, the cistern absorbs the peaks, and her irrigation runs 15 GPM when she needs it. Total system cost was about $7,800, and the well has never run dry since.
+For low-yield wells, there's another tool: oversized storage. Picture a small market garden on a well that yields just 4 GPM. Instead of an oversized pump that would suck the well dry, use a 4 GPM pump feeding a 1,500 gallon cistern, with a separate booster pump pressurizing the house and drip lines. The well pumps gently 24/7, the cistern absorbs the peaks, and irrigation can run 15 GPM when needed. Total system cost might be about $7,800.
 
 ## Sizing Mistakes That Wreck Pumps (and Wallets)
 
-After a couple decades of pulling dead pumps across Chelan, Douglas, and Grant counties, the same sizing errors show up over and over:
+The same sizing errors show up over and over:
 
 **Sizing the pump bigger than the well yield.** The number one killer of pumps on low-yield wells in our foothill areas. The pump out-runs the aquifer, runs dry, and burns up. Dry-run protection helps, but right-sizing prevents the problem instead of just surviving it.
 
@@ -121,7 +121,7 @@ It also lasts. Properly sized submersibles in our area routinely hit 12 to 18 ye
 
 When we size a system, the process looks like this: measure static and pumping water levels, run a flow test on the well, count fixtures and ask about irrigation plans, calculate total dynamic head including elevation and friction, then match a pump curve so your target GPM lands in the middle of the curve, not the edge. It takes about an hour on site. Compare that to replacing a $3,500 pump twice in six years.
 
-Whether your current pump is dying or you're planning a new build outside Chelan or Manson, we'll size it right the first time. Free estimates, licensed and insured in Washington, and we answer the phone around the clock at (509) 300-5151.
+Whether your current pump is dying or you're planning a new build outside Chelan or Manson, we'll size it right the first time. Free estimates, and we answer the phone around the clock at (509) 300-5151.
 
 ## Frequently Asked Questions
 

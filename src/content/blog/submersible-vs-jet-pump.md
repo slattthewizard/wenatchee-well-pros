@@ -7,7 +7,7 @@ primaryKeyword: "submersible vs jet pump"
 secondaryKeywords: "submersible pump vs jet pump, jet pump vs submersible pump, difference between submersible and jet pump, best well pump for deep wells, shallow well jet pump"
 publishedDate: "2026-06-25"
 tag: "Well Care"
-subtitle: "About nine out of ten pumps we pull in the Wenatchee Valley are submersibles. So why does every supply house in town still stock jet pumps? Because for the right well, a jet pump costs half as much..."
+subtitle: "Most pumps in the Wenatchee Valley are submersibles. So why does every supply house in town still stock jet pumps? Because for the right well, a jet pump costs half as much..."
 canonical: "https://wenatcheewellpros.com/blog/submersible-vs-jet-pump/"
 faq:
   - question: "Is a submersible pump better than a jet pump?"
@@ -19,9 +19,9 @@ faq:
   - question: "How do I know which type of pump my well has?"
     answer: "Look and listen. If there's a motor you can see and hear above ground in a pump house, pit, or basement, it's a jet pump. If your well cap just has wires and a pipe disappearing down the casing and you never hear the pump run, it's a submersible. Your pressure tank looks the same either way, so the tank won't tell you anything."
 ---
-About nine out of ten pumps we pull in the Wenatchee Valley are submersibles. So why does every supply house in town still stock jet pumps? Because for the right well, a jet pump costs half as much up front and does the job just fine.
+Most pumps in the Wenatchee Valley are submersibles. So why does every supply house in town still stock jet pumps? Because for the right well, a jet pump costs half as much up front and does the job just fine.
 
-If you've been researching the submersible vs jet pump question, you've probably noticed the advice online contradicts itself. One site says jet pumps are obsolete. Another says they're the budget hero. Here's the honest version from a crew that works on both every week, from orchard wells in Cashmere to lake homes above Chelan. By the end of this article you'll know how each pump works, where the hard depth limits sit, what each one really costs installed, and which one makes sense for a North Central Washington well. In most cases, your well's depth makes the decision for you.
+If you've been researching the submersible vs jet pump question, you've probably noticed the advice online contradicts itself. One site says jet pumps are obsolete. Another says they're the budget hero. Here's the honest version, covering everything from orchard wells in Cashmere to lake homes above Chelan. By the end of this article you'll know how each pump works, where the hard depth limits sit, what each one really costs installed, and which one makes sense for a North Central Washington well. In most cases, your well's depth makes the decision for you.
 
 If you'd rather skip the homework and just get an answer for your specific well, [call us at (509) 300-5151](tel:+15093005151) and we'll talk it through. Free estimates, no pressure.
 
@@ -57,11 +57,11 @@ Now the local reality. Most drilled wells around Wenatchee, East Wenatchee, and 
 
 So where do jet pumps still earn their keep here? Shallow dug wells and sand points near the Wenatchee and Columbia rivers, older homesteads in the valley bottoms in Cashmere and Monitor, and some irrigation setups pulling from shallow water. If your pump is bolted to the wall of a pump house and you can hear it run, you've got a jet pump.
 
-Marv, who has a place near the river in Cashmere, found this out the right way. His 1960s dug well holds water at 14 feet. When his old jet pump died last spring, another outfit quoted him $4,800 to convert to a submersible setup. We replaced his shallow well jet pump for $1,350, and it'll serve that well fine for the next 10 to 15 years. A submersible would've worked too. It just would've been $3,400 of overkill.
+Picture a 1960s dug well near the river in Cashmere that holds water at 14 feet. When the old jet pump dies, converting to a submersible setup might be quoted at $4,800, while replacing the shallow well jet pump runs $1,350 and serves that well fine for the next 10 to 15 years. A submersible would work too. It just would be $3,400 of overkill.
 
 ## Jet Pump vs Submersible Cost: What You'll Pay Installed
 
-Sticker price is only part of the story. Here's what we actually see on invoices in Chelan, Douglas, and Grant counties, including labor:
+Sticker price is only part of the story. Here's what installs typically run in Chelan, Douglas, and Grant counties, including labor:
 
 | | Shallow well jet pump | Deep well jet pump | Submersible pump |
 |---|---|---|---|
@@ -86,7 +86,7 @@ On paper the lifespans look close. In practice, around here, submersibles win on
 
 ### The freeze factor
 
-Our valley winters drop below zero most years, and a jet pump full of water sits above ground waiting for it. Teresa, outside Leavenworth off the Chumstick, learned that one in January. Her pump house heat lamp bulb burned out during a cold snap that bottomed at minus 4. Three days later the jet pump housing cracked, and she was hauling water for her horses until we got there. Total damage: $2,100 for a new pump, fittings, and pipe repair, plus a properly insulated pump house this time.
+Our valley winters drop below zero most years, and a jet pump full of water sits above ground waiting for it. Say the heat lamp bulb in your pump house burns out during a cold snap that bottoms out at minus 4. Three days later the jet pump housing cracks, and you're hauling water until it's fixed. Repair means a new pump, fittings, and pipe work, plus a properly insulated pump house.
 
 A submersible spends its whole life 100-plus feet down where the ground stays around 52 degrees year round. The pump itself essentially cannot freeze. Your pipes and pressure tank still can, so the pump house still matters, but you've removed the most expensive component from the danger zone. Insulate the pump house either way, because frozen pipes don't care what kind of pump you own.
 
@@ -100,7 +100,7 @@ One more local wrinkle: sand and grit. Some wells around Quincy and Moses Lake p
 
 ## Which Pump Makes Sense for Your North Central Washington Well
 
-Here's how we'd call it, scenario by scenario:
+Here's how it breaks down, scenario by scenario:
 
 - **Drilled well, water below 90 feet (most of you):** submersible. It's not a preference, it's the only tool that works well at that depth.
 - **Drilled well, water at 30 to 80 feet:** submersible, in almost every case. The deep well jet pump exists for this range, but the submersible gives you stronger pressure, lower power bills, and a longer life for $800 to $1,500 more installed.
@@ -108,7 +108,7 @@ Here's how we'd call it, scenario by scenario:
 - **Cabin or seasonal place near Chelan:** lean submersible. Seasonal properties are exactly where jet pumps freeze, lose prime, and fail while nobody's watching.
 - **Irrigation from a shallow source:** jet pumps and above-ground centrifugals still earn their keep here, sized to the job.
 
-One pattern we see a lot: a home with a tired deep well jet pump straining at 70 or 80 feet. Gary in East Wenatchee had exactly that, a 1990s deep well jet pulling from 75 feet, with 30 psi on a good day and a power bill he blamed on his shop heater. We converted him to a 3/4 hp submersible for $3,600. His pressure now holds at 55 psi, his pump is silent, and his summer power bill dropped about $22 a month. The conversion pays for itself slowly, but the showers got better immediately.
+One common pattern: a home with a tired deep well jet pump straining at 70 or 80 feet, delivering 30 psi on a good day with a power bill nobody can explain. Converting to a 3/4 hp submersible, around $3,600, brings steadier pressure and a silent pump. The conversion pays for itself slowly through lower power use, but the showers get better immediately.
 
 Whatever you install, make sure it's sized and set up legally. Washington has real rules on well construction and pump installation, and the [Department of Ecology's well program](https://ecology.wa.gov/water-shorelines/water-supply/wells) is the authority on what's required. A licensed installer handles that paperwork and the electrical, which is not a place to improvise. Wiring a 230-volt pump circuit wrong can kill the pump, or you.
 

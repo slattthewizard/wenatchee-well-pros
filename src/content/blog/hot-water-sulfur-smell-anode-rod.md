@@ -21,7 +21,7 @@ faq:
 ---
 Fill a glass from the cold tap and it smells like nothing. Run the shower ten feet away and the whole bathroom smells like a dozen bad eggs. If that's your house, the good news is loud and clear: your well is almost certainly fine.
 
-A hot water sulfur smell that never shows up in cold water points straight at your water heater, specifically a small sacrificial part inside the tank called the anode rod. We field this call several times a month around Wenatchee, usually from someone who's already priced out a whole-house filtration system before realizing the fix might cost them less than a dinner out.
+A hot water sulfur smell that never shows up in cold water points straight at your water heater, specifically a small sacrificial part inside the tank called the anode rod. Well owners in this spot often price out a whole-house filtration system before realizing the fix might cost them less than a dinner out.
 
 This guide walks through exactly why a magnesium anode rod reacts with sulfate in your water to produce that rotten egg smell, how to confirm in ten minutes that the rod (not your well) is the culprit, what it costs to fix with an aluminum, zinc, or powered anode rod, and the handful of situations where the smell really does mean something bigger going on down the well. If you'd rather skip straight to an answer, [call us at (509) 300-5151](tel:+15093005151) and we'll help you figure out which situation you're in before you spend a dime on the wrong fix.
 
@@ -31,7 +31,7 @@ This is a different problem than the whole-house sulfur smell we cover in our gu
 
 The pattern is specific enough to diagnose over the phone most of the time. Cold water from the kitchen sink smells clean. A shower, a bath, or hot water run at the same sink smells like sulfur, sometimes faint, sometimes strong enough to notice from the hallway. If that's what you're dealing with, the part responsible is sitting inside your water heater tank right now, and it's not expensive to replace.
 
-Danielle, who lives outside Cashmere with a five-year-old water heater, called us convinced she needed a whole-house treatment system after a plumber mentioned "sulfur bacteria" in passing. Her cold water had never smelled like anything. We asked her to run the hot tap for thirty seconds and describe it, confirmed the cold side was clean, and had a good idea of the cause before we ever drove out. The fix ended up costing her $195, not the $2,000-plus system she'd been bracing for.
+Say you have a five-year-old water heater and a plumber mentions "sulfur bacteria" in passing, and now you're convinced you need a whole-house treatment system. But your cold water has never smelled like anything. Run the hot tap for thirty seconds, confirm the cold side is clean, and you already have a good idea of the cause. The fix can come in around $195, not the $2,000-plus system you were bracing for.
 
 ## The Chemistry: How a Magnesium Anode Rod Creates a Hot Water Sulfur Smell
 
@@ -65,7 +65,7 @@ Once you've confirmed the pattern, you've got three real options, in order of co
 
 **Flush the tank with a diluted hydrogen peroxide or chlorine solution.** This knocks back bacteria already established in the tank sediment and is worth doing at the same time as a rod swap, especially on a heater that's had the smell for months. On its own it's a temporary fix; pair it with a new rod for a lasting result.
 
-The Ibarra family in East Wenatchee tried the aluminum-zinc swap first, and it worked for about eight months before the smell crept back. Their well water runs unusually high in sulfate, enough that even the lower-reactivity rod still fed the bacteria over time. We installed a powered anode rod for $340, and they haven't smelled a thing in over a year. For most homes the aluminum swap is the right first move. For water chemistry like theirs, the powered rod is worth the extra cost up front.
+A common pattern: a household tries the aluminum-zinc swap first, and it works for several months before the smell creeps back. Their well water runs unusually high in sulfate, enough that even the lower-reactivity rod still feeds the bacteria over time. A powered anode rod at around $340 removes the mechanism entirely. For most homes the aluminum swap is the right first move. For water chemistry like that, the powered rod is worth the extra cost up front.
 
 Want a second opinion before you buy a part online and hope for the best? [Request a free estimate here](/#contact) and we'll help you match the fix to what's actually happening in your tank.
 
@@ -80,7 +80,7 @@ Here's what these repairs typically run in the Wenatchee Valley. Your number dep
 | Tank flush (peroxide or chlorine) | $100 - $250 | Add-on to a rod swap, established smell | Repeat if done alone |
 | Whole-house sulfur treatment system | $800 - $3,500 | Cold water also smells; well-wide sulfide | Ongoing, minimal maintenance |
 
-That last row only applies if your cold water smells too. If it doesn't, you almost certainly don't need it, and buying one anyway is the single most common overspend we see on this issue.
+That last row only applies if your cold water smells too. If it doesn't, you almost certainly don't need it, and buying one anyway is the single most common overspend on this issue.
 
 ## When It's Not the Anode Rod: Ruling Out a Whole-Well Sulfur Problem
 
@@ -92,7 +92,7 @@ Every so often the ten-minute test doesn't give a clean answer, or a homeowner s
 
 **You've replaced the rod, even with a powered version, and the smell persists.** At that point the source likely isn't the tank at all, and testing your water for sulfate and hydrogen sulfide levels is the next right step, not another rod.
 
-Denise, who has a place on the hillside above Chelan, had already been quoted $2,400 for a whole-house aeration system by another company before she called us. Her cold water smelled completely clean, which the other company never actually asked about. We ran the same test described above, confirmed it was hot-side only, and replaced her anode rod for $210. If your cold water is clean, don't let anyone sell you equipment sized for a well-wide problem you don't have. A $150 to $400 water test, covered in our guide to [well water testing in Wenatchee](/blog/well-water-testing-wenatchee/), settles the question for good if you want documented proof either way.
+Picture a homeowner quoted $2,400 for a whole-house aeration system when the cold water smells completely clean, a question the quote never asked about. Running the same test described above would confirm the smell is hot-side only, and a rod replacement around $210 would be the fix. If your cold water is clean, don't let anyone sell you equipment sized for a well-wide problem you don't have. A $150 to $400 water test, covered in our guide to [well water testing in Wenatchee](/blog/well-water-testing-wenatchee/), settles the question for good if you want documented proof either way.
 
 ## When to Call a Professional Instead of DIY
 

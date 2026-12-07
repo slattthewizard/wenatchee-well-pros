@@ -55,7 +55,7 @@ A few things worth knowing about that number:
 
 The [Washington State Department of Health](https://doh.wa.gov/you-and-your-family/arsenic-and-your-private-well) recommends every private well owner test for arsenic at least once, and retest if anything about the well changes.
 
-Marcus and Jenna found this out the practical way. They were buying a 1970s house on two acres outside Leavenworth last spring, on land that was orchard a lifetime ago. Their lender didn't require an arsenic test, but their inspector suggested one. It came back at 14 ppb. They negotiated a $2,000 credit at closing and installed treatment for less than that. Without the test, they'd have been drinking that water for years without a clue. If you're in that situation, our guide to [well inspections when buying a home](/blog/well-inspection-buying-home/) covers what else to check.
+Here's how that plays out in practice. Say you're buying a 1970s house on two acres outside Leavenworth, on land that was orchard a lifetime ago. Your lender doesn't require an arsenic test, but your inspector suggests one. It comes back at 14 ppb. That result gives you room to negotiate a $2,000 credit at closing, and treatment can cost less than that. Without the test, you'd be drinking that water for years without a clue. If you're in that situation, our guide to [well inspections when buying a home](/blog/well-inspection-buying-home/) covers what else to check.
 
 ## How to Test Your Well Water for Arsenic
 
@@ -109,9 +109,9 @@ Real numbers, installed, for our service area:
 
 A note on whole-house versus point-of-use. Arsenic risk comes almost entirely from drinking and cooking. Showering and laundry in arsenic water is not a meaningful exposure at typical well levels. That's why most families do fine with an under-sink RO at the kitchen tap for under $1,500, instead of treating every gallon that runs through the house.
 
-Rita's place in Cashmere is a good example. Her property is old orchard ground, and her shallow 1960s well tested at 18 ppb. She'd been quoted $6,800 for a whole-house system by an out-of-town outfit. We ran a speciation test, found mostly arsenic 5, and installed an under-sink RO for $1,100 with about $150 a year in filters. Her treated water now tests below 2 ppb. Same protection, a fifth of the price.
+Picture a shallow 1960s well on old orchard ground that tests at 18 ppb. A whole-house system might be quoted at $6,800. But if a speciation test shows mostly arsenic 5, an under-sink RO at $1,100 with about $150 a year in filters can bring the drinking water well below the limit. Same protection, a fifth of the price.
 
-And in Quincy, Dale learned the maintenance lesson. He installed an RO unit himself in 2019, then never changed the membrane. When he finally retested in 2025, his "treated" water was at 11 ppb because the membrane was shot. Treatment isn't install-and-forget. Test the treated water once a year, every year. It's a $30 check on a system protecting your family.
+Maintenance is the other lesson. Imagine an RO unit installed and then never serviced, with the membrane never changed. When the owner finally retests years later, the "treated" water is at 11 ppb because the membrane is shot. Treatment isn't install-and-forget. Test the treated water once a year, every year. It's a $30 check on a system protecting your family.
 
 While we're at your place for a water issue, it's worth having the whole system looked at. An aging pump or a failing pressure tank often gets caught during the same visit. If your water has also been sputtering or losing pressure, our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can diagnose both in one trip, and we handle [well service throughout Cashmere](/well-service-cashmere/) and the rest of the valley.
 
@@ -128,7 +128,7 @@ Keep it simple:
 
 One thing not to do: don't ignore a high result because the water tastes fine. It always tastes fine. That's the whole problem with arsenic.
 
-If you want a second set of eyes on a lab report, or a straight quote on treatment, [reach out for a free estimate](/#contact). We're licensed and insured in Washington, we work on wells from Leavenworth to Moses Lake every week, and we'll tell you honestly if a $400 fix will do the job.
+If you want a second set of eyes on a lab report, or a straight quote on treatment, [reach out for a free estimate](/#contact). We'll tell you honestly if a $400 fix will do the job.
 
 ## Frequently Asked Questions
 

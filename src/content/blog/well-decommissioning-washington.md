@@ -33,7 +33,7 @@ An unused well isn't just a hole. It's a direct, unfiltered pipeline from the su
 
 Here in North Central Washington, most rural homes pull from the same groundwater. A single open or poorly sealed well can let surface runoff, fertilizer, orchard spray residue, septic leakage, or a drowned rodent flow right down into that shared water supply. The casing that once protected the water becomes the contamination shortcut. The [EPA's private well program](https://www.epa.gov/privatewells) flags abandoned wells as one of the most common preventable threats to rural groundwater.
 
-There's also the physical hazard. Old dug wells in particular, the wide ones from the 1940s and 50s, are big enough for a kid, a dog, or a deer to fall into. We've seen them hiding under a sheet of plywood with thirty years of pine needles on top.
+There's also the physical hazard. Old dug wells in particular, the wide ones from the 1940s and 50s, are big enough for a kid, a dog, or a deer to fall into. They are often hiding under a sheet of plywood with years of pine needles on top.
 
 And then there's liability. In Washington, the well stays the property owner's responsibility forever, even if it was drilled three owners ago. If your abandoned well contaminates a neighbor's water or someone gets hurt, that lands on you. Sellers around the Wenatchee Valley are also finding that lenders and buyers increasingly demand proof of proper decommissioning before closing. We cover that more in our guide to [well inspections when buying a home](/blog/well-inspection-buying-home/).
 
@@ -74,7 +74,7 @@ Why the spread? Sealing material is the main variable. A 300 foot well holds a l
 
 For perspective, decommissioning usually costs about a tenth of what drilling a replacement well does. If you're weighing both ends of that equation, see our breakdown of [well drilling costs in Washington](/blog/well-drilling-cost-washington/).
 
-A real example. Rita in East Wenatchee bought a 1962 orchard property last spring with two wells on it, the active house well and an old irrigation well nobody had touched since the orchard came out. Her lender flagged the abandoned well during underwriting. The well was 140 feet with a seized pump still hanging on rotten poly pipe. Pulling the equipment took half a day, sealing took another. Total bill: $2,650, and she had the Ecology report in hand nine days before closing. Compare that to the $11,000 escrow holdback the lender wanted if it stayed unsealed.
+Here's how it can play out. Say you buy a 1962 orchard property with two wells on it, the active house well and an old irrigation well nobody has touched since the orchard came out. The lender flags the abandoned well during underwriting. The well is 140 feet with a seized pump still hanging on rotten poly pipe. Pulling the equipment takes half a day, sealing takes another. Total bill: $2,650, with the Ecology report in hand nine days before closing. Compare that to an $11,000 escrow holdback if it stayed unsealed.
 
 Not sure what's down your old well or how deep it goes? [Request a free estimate](/#contact) and we'll scope it with a camera before quoting, so the number you get is the number you pay.
 
@@ -84,7 +84,7 @@ Most residential decommissioning jobs take one to two days on site. Here's what 
 
 ### 1. Site assessment and records check
 
-We pull the original well log from Ecology's database if one exists, which tells us depth, casing size, and construction. No log? We measure and camera the well ourselves. This is where we find the surprises, like the Hendersons' place near Chelan, where the "60 foot well" on a faded 1971 log turned out to be 240 feet with a liner inside the original casing. Better to know before the bid than after.
+The original well log from Ecology's database, if one exists, tells you depth, casing size, and construction. No log? The well gets measured and scoped with a camera. This is where surprises show up, like a "60 foot well" on a faded 1971 log that turns out to be 240 feet with a liner inside the original casing. Better to know before the bid than after.
 
 ### 2. Notice of Intent filed with Ecology
 
@@ -102,7 +102,7 @@ Bentonite chips or grout, or neat cement, goes in through a tremie pipe lowered 
 
 The casing gets cut off below grade, the last few feet are sealed, and the surface is restored so you can mow, plant, or pave over it. Within 30 days, the decommissioning report goes to Ecology and a copy goes in your file.
 
-One honest warning. We sometimes get called to "finish" a well someone already half filled with rock and concrete chunks. Clearing a botched DIY fill costs more than decommissioning an untouched well, sometimes double, because drilling out debris is slow work. If you've got an open well, leave it capped and call a licensed contractor first.
+One honest warning. A well someone has already half filled with rock and concrete chunks is a bigger job to "finish". Clearing a botched DIY fill costs more than decommissioning an untouched well, sometimes double, because drilling out debris is slow work. If you've got an open well, leave it capped and call a licensed contractor first.
 
 ## Should You Decommission, or Is the Old Well Worth Saving?
 
@@ -110,9 +110,9 @@ Here's something a lot of contractors won't tell you: not every old well should 
 
 Decommissioning is the right call when the well is dry, collapsed, contaminated beyond treatment, in the way of construction, or so badly built that repair costs more than replacement. It's also usually required when a well sits within the footprint of a new septic system or building pad.
 
-But plenty of "dead" wells aren't dead. Gary out in Quincy nearly sealed a 180 foot well that hadn't produced water in a decade. Everyone assumed it was dry. Our camera found the real story: a corroded casing split at 90 feet had let silt bury the pump. A casing liner and a new submersible brought it back at 18 gallons per minute, and now it irrigates his pasture for about $6,400, far less than the $25,000 a new irrigation well would've run. If the structure is sound, problems like a failed pump are fixable, and our [well pump replacement service in Wenatchee](/well-pump-replacement-wenatchee/) handles that end of it.
+But plenty of "dead" wells aren't dead. Say a 180 foot well hasn't produced water in a decade and everyone assumes it's dry. A camera inspection finds the real story: a corroded casing split at 90 feet has let silt bury the pump. A casing liner and a new submersible can bring it back at 18 gallons per minute to irrigate a pasture for about $6,400, far less than the $25,000 a new irrigation well would run. If the structure is sound, problems like a failed pump are fixable, and our [well pump replacement service in Wenatchee](/well-pump-replacement-wenatchee/) handles that end of it.
 
-A salvageable old well can become an irrigation source, livestock supply, or backup. A flow test and camera inspection typically runs a few hundred dollars, cheap insurance before a permanent decision. And if your current well has died suddenly and you're deciding between fixing it and starting over, that's exactly the kind of call our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) makes every week.
+A salvageable old well can become an irrigation source, livestock supply, or backup. A flow test and camera inspection typically runs a few hundred dollars, cheap insurance before a permanent decision. And if your current well has died suddenly and you're deciding between fixing it and starting over, that's exactly the kind of call our [well pump repair team in Wenatchee](/well-pump-repair-wenatchee/) can help you make.
 
 Either way, don't let an open well sit. Cap it securely today, decide its future this month. If you want a straight answer on seal-it versus save-it, [give us a call at (509) 300-5151](tel:+15093005151). We'll tell you honestly which one your well deserves, even when the answer makes us less money.
 
