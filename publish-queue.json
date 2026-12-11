@@ -726,7 +726,8 @@
   },
   {
     "draft": "drafts/uranium-in-well-water-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T07:20:57.638579Z"
   },
   {
     "draft": "drafts/well-water-after-rain-2026-09-27.md",
