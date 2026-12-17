@@ -741,7 +741,8 @@
   },
   {
     "draft": "drafts/household-water-use-per-day-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-17T19:25:39.968250Z"
   },
   {
     "draft": "drafts/static-water-level-2026-09-27.md",
