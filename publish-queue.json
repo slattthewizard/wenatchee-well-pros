@@ -746,7 +746,8 @@
   },
   {
     "draft": "drafts/static-water-level-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-19T18:56:07.824576Z"
   },
   {
     "draft": "drafts/well-recovery-rate-2026-09-27.md",
