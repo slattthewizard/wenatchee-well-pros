@@ -751,7 +751,8 @@
   },
   {
     "draft": "drafts/well-recovery-rate-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-21T22:16:08.064660Z"
   },
   {
     "draft": "drafts/torque-arrestor-2026-09-27.md",
