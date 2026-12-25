@@ -761,7 +761,8 @@
   },
   {
     "draft": "drafts/well-pump-soft-start-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-25T20:17:15.294748Z"
   },
   {
     "draft": "drafts/well-pump-curve-2026-09-27.md",
