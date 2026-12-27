@@ -766,7 +766,8 @@
   },
   {
     "draft": "drafts/well-pump-curve-2026-09-27.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-27T19:14:59.339134Z"
   },
   {
     "draft": "drafts/well-pump-breaker-size-2026-09-27.md",
